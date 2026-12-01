@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-01",
+  "checked_at": "2026-12-01T08:58:29.772063+00:00",
+  "status": "success",
+  "coverage": "unverified_rss_discovery",
+  "sources_checked": 27,
+  "sources_total": 27,
+  "errors": [],
+  "candidate_count": 9,
+  "review_status": "automatically_filtered_unverified",
+  "items": [
+    {
+      "id": "46e247eeaa3483c34584",
+      "title": "Pronis prevé entregar 14 hospitales y centros de salud durante 2027 en diversas regiones - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWVQYXVST2IzR1cybkhoSU42Q2Y1dXlLbXBab2tOT3V1VXllVzN2M1M1dmtSdlN3VGZYeW5hRDFLZzNYOTJWNE14OENHTkc5bThrMkdWQWFfZDBFNjFTRjZyeURnYUxPVGQ3NlBjcVdXQkdhcHBEekh1dmJIb2RFaXhuWGZwU2lMQnRSVk5IZ0RDNzgtaTFmdlRPajN4cmJGc0pPeTRyX1VReFRQOVdORmRtZ1hzajVQT3VfVHdaZWxoMzlXMXp2TA?oc=5",
+      "published_at": "2026-12-01T01:22:31-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "d8d2179cd8d6658fe075",
+      "title": "Perú puede registrar 83 mil casos de dengue semanales en 2027 - Prensa Latina",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTmVMdVlZak96ZFp5ME8xN1ZqRjJDY05fbGZORTVzajBRYmpPQXpYSGVpVnRzQ3pZLTdtQTBUM3RJZUEydkdkU1NQRlp5T091eHBfb2lBRDBqX21DR1ZXdTlLRkk0dFlZUFh5TUtuT1g5bFVDUWF6Qy1nWVpIS282VHR1RUE1M0NiNURYbl9qS0xscjBXRzQ0Y01PZF9NOWwwTTlldw?oc=5",
+      "published_at": "2026-12-01T00:27:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Prensa Latina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    }
+  ]
+}
