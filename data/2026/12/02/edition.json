@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "checked_at": "2026-12-02T10:56:18.976730+00:00",
+  "status": "success",
+  "coverage": "unverified_rss_discovery",
+  "sources_checked": 27,
+  "sources_total": 27,
+  "errors": [],
+  "candidate_count": 14,
+  "review_status": "automatically_filtered_unverified",
+  "items": []
+}
