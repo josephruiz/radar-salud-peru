@@ -1,14 +1,110 @@
 {
   "date": "2026-12-05",
-  "checked_at": "2026-12-05T20:31:27.274399+00:00",
+  "checked_at": "2026-12-06T00:58:01.353981+00:00",
   "status": "success",
   "coverage": "unverified_rss_discovery",
   "sources_checked": 27,
   "sources_total": 27,
   "errors": [],
-  "candidate_count": 55,
+  "candidate_count": 73,
   "review_status": "automatically_filtered_unverified",
   "items": [
+    {
+      "id": "708dda642322052aebe5",
+      "title": "Vacuna contra el dengue en Lima: ¿quiénes pueden recibirla y dónde están los puntos de vacunación? - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkV5WXdfaGVGQ1ozekJMWXNvMWVYa3hDMHVJblRBaUljLXNtVkVrVTgxOWl0R3EwMWEzV01qVElQOC1BaHUxUXp4SXdiY21lUm44aXNrRVBfQW95bDFfMnpfSWxpSFBwazZsblRaTFdpS2tZSHRYOW51WVlnb0QtNWdvYVhpS2FOS1lLNW1ScFJQdUV4MXVhTkc0TDdybGFva28yVFFoM3l1cExrdHhFWDk4RWV3bkk2TFdjTjBVYjNZUQ?oc=5",
+      "published_at": "2026-12-05T19:00:00-05:00",
+      "region": "Lima",
+      "category": "noticia",
+      "source": "tvperu.gob.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a5263433c519c502a508",
+      "title": "Chiclayo: sacerdote cercano al papa León XIV murió tras contraer dengue - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM0Z1U2NjSDZXUlgweFlIQjJoX01JUjUwSHFXeGtNLXlWQkkzdmZXOWdLdGlTbW9QZkxZa2pRV2pGVnNIMzJiemdrS0IxU1lDNUtpRjBNZDBOV3hrSXJpMXhwZU5tUlZmLTZxNURTWThBVXlqb3J4RG1iNGc2OTgwVExBVFc4WS1QT3JLWjJLS2d2Q2NWUWxBTmZSUl9qTFBpZzlhSkplanRQZHg2MzBzQ0hPY2o5dlRKV2FBWDhVODRCZlg4bENUQUl2Z0I3Z0p4ZkRSctIB6AFBVV95cUxOeFBpRGRHeUdESGFlNFBCczB3bE5CSnpyU0ZNMkJOZjQxbkxLMmxIaWNBWk5TOGVTaTVGaTVfOXhabnV0MWpILTNQNno1U2JjZ2JUdDZTaHUweHdVQjYwZDZwWVM5amFnWWlGQ1RzWnA4R05rTk8tZHhnb29mWGpIZVMtMEN1Z1ppODBnZ0pHTkVGZk5ua1RUaXNIa29fTkQ3VzgyNmhjLXRlTlBZMjJvSzRqQzdSeG1zbk5QLUlpWl9MN0dKeEVvdHJpRm41NzVJOE9UUi1qZTNNc1pSRmczRHljYTY4eG9J?oc=5",
+      "published_at": "2026-12-05T17:34:49-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a5dbb8bea52ca8af898f",
+      "title": "Sacerdote cercano al papa León XIV fallece por dengue ante el incremento de casos en Lambayeque - Perú Informa",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzJhXzFQcDNIOVJKa09VNHZROE11MXlOWE15cEpxRXA1Ym9BWVhQdjRhcFZMTUp3TlNLRGlQMlZSVTQ3TWh1Sm9oaDh0NnU3T0xwcWxhYVZsVTN3WmtHNEsyeVRFNVFfRkVUN2FpNjNCaU0tUU5Hb0NFanRpbDEzRDh5RlVrZFYzci10UzU0a01OSnpLaVVEbGM2OEJSNjZQemJiVk4ybjUtbnV1RnlnZC1qdFJkczFEQU1mX1Y4UnF5UQ?oc=5",
+      "published_at": "2026-12-05T17:19:33-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "Perú Informa",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "50fe2b875501da63dd85",
+      "title": "Presidenta entrega decreto que garantiza presupuesto para Hospital Lorena de Cusco - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUlISUVjcXI2aVdrbmkzSnkwVHJyWGdJcWpTejd6aTltVlFpeWd4VDQwaVljaUpOMW11Wld5dUxpamh6UmNGOUc2OUhEdEd0RWo2eTVZUXpZcWZWdVVGc1VwNkdoLWJPbWx6elJGcFFVTjlBQnhwUHJaY3ZXQmhycGlfV1diVlR0NHFMYUxWREFjUXQzVjZIbWFTRE9YUGhoVnc3Tk1vNWlNY1N5R1hHc0tsOUtkTk5YUUE?oc=5",
+      "published_at": "2026-12-05T17:07:26-05:00",
+      "region": "Cusco",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "c1dd76e6af44280ee31a",
+      "title": "Gobierno garantiza presupuesto para el funcionamiento del nuevo Hospital Antonio Lorena en Cusco - El Peruano",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV0xkLVMtRkw2c1duSVJoZWhvWXNIRTdnNERINW4wcTRMZ1FtUmpnQTdBQTZrZzhYZF8xVllPdWhiajZDTENoNGY0Y0Rpb2M0MEo2RzJLazIzWkhpY3JKelgza2NPTF9MUkVXUGxuN1VUY2ZQdlZYYVpNbF9pczhyNnQwNkxycWpKRjhZYlRzak04cnJ6VzFQZzk3REdmUGNNSm5KWlRabktJS0pOS01oRENkQng2Z0dLVGNKUUpmS3ZpSjBIRlB2YVVoNHo?oc=5",
+      "published_at": "2026-12-05T16:56:00-05:00",
+      "region": "Cusco",
+      "category": "noticia",
+      "source": "El Peruano",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "c43341d64f63983c033f",
+      "title": "MEF autoriza S/ 8.36 millones para financiar Hospital Antonio Lorena del Cusco - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ2lsWTc4ZGQzcXg3NGo3cGstbWhheERkcFEyZHhvcDJXWmJ6NXZNUDR0WTVtbC1nYm9EaTd6M1hRRlBRZHJfTVdJaFlqbEdEMHFvMkFkeXVxVGZWdlg2Q3RWZjluSlB1dTNtVVY1VlQzNmtZSlJEQzB4cHdQVnJVSGNobi1Ob3A1bEMwNnY2eTFURVFfRDRNdVlhbERROVMyUUx5M0kxemh1Y3k4SktnWGdUWDI0WUg4OUZyVXFjREw?oc=5",
+      "published_at": "2026-12-05T16:47:08-05:00",
+      "region": "Cusco",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "b57f43dba2f135652ad5",
+      "title": "Mapa del dengue en Perú: revisa aquí cuántos casos se han registrado en tu distrito - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2t3S2JCNmx3dDAtS3RiaFozZjlMQ2RrMXROdTVTUS1QOUpNT29PYldfNHVvUEJ4dGtPVkYwWjJvVnNwbU41QTZ5WkVvWENueEFhQ3h2WVhuNzNFZE0zQUlDV18wUXIwOEZkcC05TWNPTlNMSTZaSGRPR2dfNUlBUFhFTmRvQVM5Qk1kVnh4MHgybHdYdnNLbHhaeDRPb0xxODJjbFppajhFNjRBWWd4WHVYWEl5c3NoVllYWmdkdFk?oc=5",
+      "published_at": "2026-12-05T16:11:58-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "38cc939463b07244a672",
+      "title": "Dengue supera 140 mil contagios y 164 fallecidos en Perú - América TV",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX1A2M1dEVEQ4YjExTFNfYXpERHY3bnZseFBHbGxPWWlxNkVlZnNJVmRPNXRPbHdfWmVlQ1R4V0M2LWZTM2lVc1ZRcDVBOHNoM3Y3a3d4TFZZUGozWVhwYUV2UUQtY1NScUh5SFJEdE1xRFdGSUtzZndVSUtUdlFYYlV2WVJIc3lLa2RlYVVjUDdmcHJrLVkzNUhUbjBhSGpvdkZpYmxB0gGrAUFVX3lxTFBVMi1pMm5zTnVscGJHcFE3dldNMUItcDlydm51SExIN0w3djBBQjVWU3N3aThpOG5haldvZkN4YUx5QXV5dzkxVU4zV21QUUdueVFYU1FhbUVhYVdCeHdIRWlPYms2YTZQbHBwNjZXa2FvZUN5TG1XZUhjTmRUQTJGUFJVMVNBRkZyMzdfSWVhVV9XN3lKdXBSd1A5UEh4aG9GaklqcDl1YnVudw?oc=5",
+      "published_at": "2026-12-05T15:54:01-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "América TV",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
     {
       "id": "a1053962e98a1c1f345d",
       "title": "Dengue en Perú Enciende las Alarmas con Más de 125 Mil Casos y 171 Muertes - N+",
@@ -22,13 +118,13 @@
       "summary": ""
     },
     {
-      "id": "8bfa46a3a4d34e9ac0a4",
-      "title": "Presidenta entrega decreto que garantiza presupuesto para Hospital Lorena de Cusco - notiperú",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQzgxYWg0OEdqTnFtVm9aRmd0WGJuSHM3SFVGZ043YWR0Q0JWNzhZbmliLWx6Ymw5YlB2QV95TXI4UUxNZzAyaloxM1M4aWJSZ1FQY3dfeGVidlZfV2s5Z1ZxcElXSnp6bHdtVGpWb0tzeE9UTUxla0xMZDFsYlFxY043UUNVd3U0MnVablh2M2JSNkpCSWZFeWpxdTg4V05YbXJfX1ZCRjNuRkF5SzZJRWxrd3JiVXRZYmRyb1dtekpIZHhtRWtyUEp2QWdtNEdyVlE?oc=5",
-      "published_at": "2026-12-05T15:04:34-05:00",
+      "id": "2ebd8f661916c8c094cb",
+      "title": "Presidenta entrega decreto que garantiza presupuesto para Hospital Lorena de Cusco - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHVpd0lkMlFFXzlOVjFCTmR6bzZaY185M2ViMnJERjlQNnozcWpUeWc5Ykpja1M4NVN4amFiWmRCS3NLbVZHYXJZTEhnUXd0MFdwOU4yVnJyT1c2eXlnNnVOZGNqV0tIckhwVE9pNXlmaVdUeUYydnhNWHM2eUk2OTZYdlhiNlF2RU5wT1FqZzBHVm05QjBRS3BLM0tGSWRMNjRnZkJqWHRFeURHcS1UUWJUYkh5bUt1bmlYM3k0bw?oc=5",
+      "published_at": "2026-12-05T15:01:00-05:00",
       "region": "Cusco",
       "category": "noticia",
-      "source": "notiperú",
+      "source": "Agencia Andina",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -61,7 +157,7 @@
       "id": "873bf1670b90632e1906",
       "title": "Sacerdote y amigo del papa León XIV muere por dengue en medio del avance de la enfermedad en Lambayeque - Infobae",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaGxGMGsySUpMWFhBazdDQnR0ZEFtVl9zcVJYMFBCUDdYcDlLZnZkNm5HUlcyblNjNzFQWTNXaWlOcGZVUzRleTV6RlZialpRQlRIS0swRnNiUF9zbmdTTjREQVBTZXA2OE9PWXJ5VEtoQ2pOUjhFMGdUVlhySGg2cDVTejF6X1NhVzVWUHlETDh4c3hjeG9xT2M1aTRMdk9LejFaSG9vZ2VDWUJGYUFja2RaampZSHEyd25DMGdEQ2YtTl9iZGlHZWJpeGJOVmROLTNFdnhNdmZTUzg00gH3AUFVX3lxTE1kUlhTTFkxbXJQMzNnQnU3dExxQlZodVY1V0pvUWFKNlpQemFJaFoxNTdwMlVfaXZ0X0NFTnByNm9YVnlfc1JaYXJiR1BuX21KX2ZSaEpXd3hCeWNUcEw1LXZHMzRrbThyWnFIXzJacEtsSGJQQzJWdzFld0VTNjlPc25FSEIwckN0d1FVSDZqVWl6UGdPc1dLQjNCWTU0STZnTmQzcnJkYXJ3a2NpdGVNak8wTzFfTF9mWVhneFlvM2h2NU1Hc0xlNzhUOGc3c0d1UXZkMll5eFZGcWRqYzEyU2hlRzMzdm9KeUZORWRKdG9TeUYyTTg?oc=5",
-      "published_at": "2026-12-05T13:10:30-05:00",
+      "published_at": "2026-12-05T13:12:45-05:00",
       "region": "Lambayeque",
       "category": "noticia",
       "source": "Infobae",
@@ -70,9 +166,9 @@
       "summary": ""
     },
     {
-      "id": "07ae15f294f17e45545a",
+      "id": "a3af68245311f89d3c59",
       "title": "Chimbote: EsSalud derivará a otros centros a pacientes con dengue leve atendidos en Emergencia - Radio RSD",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYkp6MnV6SjBVVFJZRHNMbXdNaWRuRXVjU0RtRTVBSl9JdHVFWW1ZRmVQM0FUZlJQdm0tT3ZVeHVfcUdxY1dDXzRDZG1GeHJLQ24tSkktb0d6SlBGZnpkNkN4TGRodHpVb0U4Y2hxMjJwZk9kdmZaSExUS2h5c0FQN3BNVVAzcm1qY19ZWW5melo2RFpTQnJua0tvVlgtcmNmdzA2bUtaR3E2NW5pem1DeWNfbnh2QmgzbXc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT3JRN0xpVEY0TWhhTzVVcjNuTE1QbGV6eng2NUY5NHVIYVhDMWdBelZqdGs0WUFQMVptSUZWOFRaSU5zNzB5alY5TmRzUGJvYV90M1JJU0VvZTVSNURHMnJHX3BvYVFyMGNhRWNMUDVnU1hRYjYyaDVUb0s2WmhNc21TanpnbjgzLTFmY19JTDZhMjlyRjcwOEVZXzBGUEJwY0pGaDFSbnNWZVBXWmVzOHpDMHNnVmJPbGJkQ0FOWU5BbkdvbkJB?oc=5",
       "published_at": "2026-12-05T12:53:03-05:00",
       "region": null,
       "category": "noticia",
@@ -94,18 +190,6 @@
       "summary": ""
     },
     {
-      "id": "708dda642322052aebe5",
-      "title": "Vacuna contra el dengue en Lima: ¿quiénes pueden recibirla y dónde están los puntos de vacunación? - tvperu.gob.pe",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkV5WXdfaGVGQ1ozekJMWXNvMWVYa3hDMHVJblRBaUljLXNtVkVrVTgxOWl0R3EwMWEzV01qVElQOC1BaHUxUXp4SXdiY21lUm44aXNrRVBfQW95bDFfMnpfSWxpSFBwazZsblRaTFdpS2tZSHRYOW51WVlnb0QtNWdvYVhpS2FOS1lLNW1ScFJQdUV4MXVhTkc0TDdybGFva28yVFFoM3l1cExrdHhFWDk4RWV3bkk2TFdjTjBVYjNZUQ?oc=5",
-      "published_at": "2026-12-05T11:42:00-05:00",
-      "region": "Lima",
-      "category": "noticia",
-      "source": "tvperu.gob.pe",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "42eb562e8bbf9eee07ef",
       "title": "Huancavelica: contraloría detecta fallas en control de vacunas y atención de emergencias en Castrovirreyna - Diario Correo",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPT2Z1eGFXWUtfSkE3Qm5qcXV6emVIengxRW9QdlZ0WFlPZ09lVjJsWl90aU1lMk04QUd3Zmp1SEI5WDlUcTNIaTd6bHlDX3B1Y2ZOaUJoX0VzQUcxbF9VYkFEVjVNbm1XUnIyckJNY3paMENtSXhTbUNjeG5lSE10NzAyUDkzSE5ZNm9XdkxraFc1MWJWRi0xd0dBbG9CVVEtYVBJbTczRWpLVE1WZF9YMnFyanh3bFYtRkZobFgteTBsbmUzQ1dHNG16dTRaS1V1TUstQmttUVJlOUoyVGdnd2ZiYmNvbFVnaU9PSzd3ZlnSAYQCQVVfeXFMTnhvbTRIWktCclVoM1RyRTlMd3BwODJFN1d3OU9jc24tbzdxaE5CMUU0ck13TVpJUEktOFVhV0J0aDY0ako4NzhFQUtfZDM3d3RDbnVYSWJEWXZmNnVCWUZmbGVZZVdPSmVGdTNVUmNRTVdqZ0ZBWmx4cGhQRF8tZEtzb1NOU3RWa3JNamNCMDh1WDdSTlpXbnVFY205d2xCbG03VVBGSUxmdE8waVlpclBQZll0RXBaTXpXYWVOQWRDa0RhT2NSbTZQV1VudzdrWmk1Z3NlZmp0NVZLaGR0c0lVeUF6OFY2TzdONEdPYm02M0w5TExrYW5VY3dTdXFvUVI4N08?oc=5",
@@ -118,18 +202,6 @@
       "summary": ""
     },
     {
-      "id": "8208c6b33fc38ad3425b",
-      "title": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Vecinos del Callao alertan sobre el riesgo sanitario que representa una casa abandonada, donde podría proliferar el zancudo transmisor del dengue. Los residentes expresaron su preocupación y señalaron que las autoridad - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSWI2Y0hLY1R4V2Z5Y2lpZEllYlFlQlFNWFV0R3BhTVlVdnlYdzVHNjZPYl9GaVcycC1jcVZIdnF6TXUwRElkVXA0YjFxU3lhQlpldUdyeXpMSzRZN0hZRFJ2MzJNMkRVV3J5TzB5NHd4c3VVd0s4MnphdzJSb09JdnhKUkFYQXpFcllMRGVtbjBJYURiRnhTZjJsbXBHTUdRV2NJUVlyQllFS3lqSUFsWWtzNm42cU40LWNIVEstWG9rbF9oWXNudzdVdTZzMF9PMTUwRV92ZlBUNmxnV3NVWHJhZUYyalBuVFl3?oc=5",
-      "published_at": "2026-12-05T11:32:59-05:00",
-      "region": "Callao",
-      "category": "noticia",
-      "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "e7ce217b129ee069e2e8",
       "title": "Dengue en Perú: automedicarse puede provocar hemorragias, advierte el director regional de Salud del Callao - RPP Noticias",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbHQyMF9haERVUWRoRmJYaDlnQzhQc2NZUmgzemRaRHZpT0w3ZXBSWTRHMUdQZTFCVzB1YVM4bXUyQVpDc1VhNnIybl85bDl6Nkh2bzEtMkdFb0FLdjJCb2dxR1RsdVd3czhVMnJOYVNDdnRReVZTZHMyT2NfbVpGWXZpenkwbENJTUZHVl9SSFl3VXdOS0Z5LTV0REJBeTRfV1NfSUlJT29XYUtrSkJnUGpNVnV3cVNMTm9VM0NHNnhKT0lRbDVGeERHUzlUNDNJa3dzWVVndEF5WG9haEFISnRpNmRlMjJRUkxZ?oc=5",
@@ -137,30 +209,6 @@
       "region": "Callao",
       "category": "noticia",
       "source": "RPP Noticias",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "c43341d64f63983c033f",
-      "title": "MEF autoriza S/ 8.36 millones para financiar Hospital Antonio Lorena del Cusco - Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ2lsWTc4ZGQzcXg3NGo3cGstbWhheERkcFEyZHhvcDJXWmJ6NXZNUDR0WTVtbC1nYm9EaTd6M1hRRlBRZHJfTVdJaFlqbEdEMHFvMkFkeXVxVGZWdlg2Q3RWZjluSlB1dTNtVVY1VlQzNmtZSlJEQzB4cHdQVnJVSGNobi1Ob3A1bEMwNnY2eTFURVFfRDRNdVlhbERROVMyUUx5M0kxemh1Y3k4SktnWGdUWDI0WUg4OUZyVXFjREw?oc=5",
-      "published_at": "2026-12-05T10:43:00-05:00",
-      "region": "Cusco",
-      "category": "noticia",
-      "source": "Agencia Andina",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "b57f43dba2f135652ad5",
-      "title": "Mapa del dengue en Perú: revisa aquí cuántos casos se han registrado en tu distrito - Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2t3S2JCNmx3dDAtS3RiaFozZjlMQ2RrMXROdTVTUS1QOUpNT29PYldfNHVvUEJ4dGtPVkYwWjJvVnNwbU41QTZ5WkVvWENueEFhQ3h2WVhuNzNFZE0zQUlDV18wUXIwOEZkcC05TWNPTlNMSTZaSGRPR2dfNUlBUFhFTmRvQVM5Qk1kVnh4MHgybHdYdnNLbHhaeDRPb0xxODJjbFppajhFNjRBWWd4WHVYWEl5c3NoVllYWmdkdFk?oc=5",
-      "published_at": "2026-12-05T10:10:00-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Agencia Andina",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
