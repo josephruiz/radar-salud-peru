@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-08",
+  "checked_at": "2026-12-08T06:27:14.968478+00:00",
+  "status": "partial",
+  "coverage": "unverified_rss_discovery",
+  "sources_checked": 25,
+  "sources_total": 27,
+  "errors": [
+    {
+      "feed": "Apurímac",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Apur%C3%ADmac%22+salud+OR+%22Apur%C3%ADmac%22+dengue+OR+%22Apur%C3%ADmac%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    },
+    {
+      "feed": "San Martín",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22San+Mart%C3%ADn%22+salud+OR+%22San+Mart%C3%ADn%22+dengue+OR+%22San+Mart%C3%ADn%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    }
+  ],
+  "candidate_count": 7,
+  "review_status": "automatically_filtered_unverified",
+  "items": [
+    {
+      "id": "2ee28e2e07f370bf4341",
+      "title": "Últimas cifras del dengue en Perú: revisa aquí cuántos casos reportó tu distrito - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaFVOWEw2ZHFORTNfWGNLeHVMX2dpQm9ZZ01LcjZXUVI1bjBuM3R1M0Y0SDlOLTBPYjVtNFBfYmZhNjR5MkMtR2E0cjJVMVB4bFJNcnlJRDlmRk5PaGRqdnRWS2JnejdKeDN5dm51TXhsQ2tuZm1IaFRwazRGUVF1OWVGN0hjSWlrRXBpWUhEcmRHWlJnbWFPOXM2M3hJUmo2Q0RrbGZ6akhCaWZPQ2lHVXItSUt2ZmlGODViUW9yRUI?oc=5",
+      "published_at": "2026-12-08T01:01:52-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    }
+  ]
+}
