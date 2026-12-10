@@ -1,15 +1,27 @@
 {
-  "updated_at": "2026-12-10T03:04:52.565665+00:00",
+  "updated_at": "2026-12-10T08:17:33.584687+00:00",
   "limited_to": 8000,
   "items": [
     {
       "id": "7c8cfeeaf93dcdb2204b",
       "title": "Alerta sanitaria en Lambayeque: dengue deja 72 fallecidos y más de 15,400 casos - Agencia Andina",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnlOOUJpQndWWFNZYWRvNm1nb0l0ZFl6UkNiSmFLLXVwS3duV1JReEVfWDZ1ajZPaFptbFdLYUVlSDRNclNuZW1HTHc3Sm5aMThLd1NDaXUyYUxGbXZadG84S0ZqSWx2VHYyeGxTY3dQMnBaay1xTTY0T0JrcTBwX0VSMVQyOVluRzBzZFJHLU1mZlZWMG5WbDhzX1AwdFpvSklVNWdlOUwxUDU5X0NETUVwRmZXRFItSlE?oc=5",
-      "published_at": "2026-12-09T21:47:04-05:00",
+      "published_at": "2026-12-10T03:04:18-05:00",
       "region": "Lambayeque",
       "category": "noticia",
       "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "822407f774e99cacf039",
+      "title": "Dengue amenaza con desbordarse en Lima: Colegio Médico proyecta escenario crítico con hasta 198 mil contagios - El Comercio Perú",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXE5a2ZoMHNZRG81YUpkN1dheHF2UFJVaDZheUhJNHhhcXdpaTU2SVBtT21mNUJrV0VRRVp1bkNBTHM1czM5a2g2bm10RnBPa3VBNEJCLWJqWkFvd01hSVNaX0dlVjZ0NWZVc1Rud2t6TFF2SjFGdzVKcWRPY3UtMkVLdXJDajBJdE5HQ1U1UXVVMUFGTV9WYWw5d19zUFljRlNyY3VXd20yU1BMWnhjSl9JRkpnUnpzNnl4cFg4Ui11Tk5yaHYwNjNJckpvLVZ3M0RkTGo0a2RfYVc3ZTdTTXBqRDV4aUnSAfsBQVVfeXFMTW1mNjNPTnJvbG80ajZVbWp3VHUwSGNCSldKNXZzeE5HdlQ3eVNMaWNPcXdRcThTU3ExNXFuQ1hMaWZEZ080Z1Rzd1FyR1Q1RGFEQ1o3Mk1QWENxWC1Pc0VFbW1tMmZMQXpVQjMzTjZOcWQ4NWNMNHBzeG5fX2ppOUlzSXVpUmFmYnpQNGVKUTREVk40eHcyQzdFMWdNSE84NHpGSlJYbUxsbmlkRGF6c2RhV0VtcE5vNUJ0LVFJX0U5M1lySmR6WG05MWhvSGhDWE12cGJBQjl6VnFoMERhU2IwZTMya21IQWNpamc1X3lrR0ltRlJ4dU1mTjQ?oc=5",
+      "published_at": "2026-12-10T00:01:00-05:00",
+      "region": "Lima",
+      "category": "noticia",
+      "source": "El Comercio Perú",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
