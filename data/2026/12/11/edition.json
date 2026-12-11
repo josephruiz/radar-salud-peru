@@ -1,14 +1,38 @@
 {
   "date": "2026-12-11",
-  "checked_at": "2026-12-11T05:53:40.265508+00:00",
+  "checked_at": "2026-12-11T09:44:37.268785+00:00",
   "status": "success",
   "coverage": "unverified_rss_discovery",
   "sources_checked": 27,
   "sources_total": 27,
   "errors": [],
-  "candidate_count": 2,
+  "candidate_count": 13,
   "review_status": "automatically_filtered_unverified",
   "items": [
+    {
+      "id": "f329b22f7c0cfdfb5b56",
+      "title": "Dengue en Ica: Minsa refuerza la prevención y la capacidad de respuesta - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNWpkUHYwSWFpWjZhYzBjLVpsc01wYW1wbHFULWpjMWJfTTA3OFpvcUQxVTE4eHpSZGxtZ0hOcnV0QUpTcWtKM0M4RVVhWFNnVkh1UEZQXzRkYVhGNXRHbUpEaGpTSG1XZElHcjZ6eXJZSVhJaU5Xcjlmc3R2b1I2ekhKZFBSdWJlbjY3VzV0RHVOcHAxMzNjQURmRXZfRjNUNFZNd1d2OHU?oc=5",
+      "published_at": "2026-12-11T03:56:36-05:00",
+      "region": "Ica",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "d3b9b57eab5072cdf0fe",
+      "title": "Saludpol gestiona traslado de emergencia para policía herido en bocamina de Puno - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS0lfUlRUVG1NbjZ1dTV6SlEtRU5oU256M1FqMExSSHFKSHhPb21ESm5tcUVYeWRfZUZ2a0owS0s5OUVrUXp6Z3Fpb1l4TTdmUzdFaVY2S2hLcXB5TENFQWkxLXItSmxEdUNBQ2ZhT1MwRmw5d1ZkTGM4LTd6YXpWeUZPVjB4VWdub3VvQWd2LXc4UmVQSWFyQmNqRnJQQTA5d01QU3ZwLS1iMXpxZ0ZDRnREdUJuVG9sd0E?oc=5",
+      "published_at": "2026-12-11T02:50:47-05:00",
+      "region": "Puno",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
     {
       "id": "a9a384bc5b1924ce2ab0",
       "title": "Vacuna gratis contra el dengue: dónde recibirla, a qué edad y cuánto protege [interactivo] - Agencia Andina",
