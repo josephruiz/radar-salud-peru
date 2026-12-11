@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-10T08:17:33.584687+00:00",
+  "updated_at": "2026-12-11T05:53:40.265508+00:00",
   "limited_to": 8000,
   "items": [
+    {
+      "id": "a9a384bc5b1924ce2ab0",
+      "title": "Vacuna gratis contra el dengue: dónde recibirla, a qué edad y cuánto protege [interactivo] - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeXZINTdFR2ZRNm9nTFR0UFF2aVJmaE5rZm9NZm1BSTlsYzh0d1lJY0t5a2Y0SE4tRjVoUVBqaVVkQmZ3blJXTC0tUmViVTNlTkpWWmhaTmVuOHJzN3FrUV9iNjluTi1rc0pIb3p2SF9OdzBrMFJFcW1TTXNndXlyQWtHNnR2OXN2Wjd4NjI1NFFLUUVmbEZrSVJKVGg2M0dGLU03bDNJbVlCZlg0QTNqTjRqWm9tTThlam5SRzBiVENHeTFt?oc=5",
+      "published_at": "2026-12-11T00:37:29-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
     {
       "id": "7c8cfeeaf93dcdb2204b",
       "title": "Alerta sanitaria en Lambayeque: dengue deja 72 fallecidos y más de 15,400 casos - Agencia Andina",
@@ -142,18 +154,6 @@
       "region": "Tumbes",
       "category": "noticia",
       "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "a9a384bc5b1924ce2ab0",
-      "title": "Vacuna gratis contra el dengue: dónde recibirla, a qué edad y cuánto protege [interactivo] - Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeXZINTdFR2ZRNm9nTFR0UFF2aVJmaE5rZm9NZm1BSTlsYzh0d1lJY0t5a2Y0SE4tRjVoUVBqaVVkQmZ3blJXTC0tUmViVTNlTkpWWmhaTmVuOHJzN3FrUV9iNjluTi1rc0pIb3p2SF9OdzBrMFJFcW1TTXNndXlyQWtHNnR2OXN2Wjd4NjI1NFFLUUVmbEZrSVJKVGg2M0dGLU03bDNJbVlCZlg0QTNqTjRqWm9tTThlam5SRzBiVENHeTFt?oc=5",
-      "published_at": "2026-12-09T14:19:52-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Agencia Andina",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
