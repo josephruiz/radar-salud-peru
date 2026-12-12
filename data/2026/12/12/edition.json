@@ -1,12 +1,25 @@
 {
   "date": "2026-12-12",
-  "checked_at": "2026-12-12T05:53:33.164093+00:00",
+  "checked_at": "2026-12-12T10:07:28.494185+00:00",
   "status": "success",
   "coverage": "unverified_rss_discovery",
   "sources_checked": 27,
   "sources_total": 27,
   "errors": [],
-  "candidate_count": 3,
+  "candidate_count": 11,
   "review_status": "automatically_filtered_unverified",
-  "items": []
+  "items": [
+    {
+      "id": "b52396661189f19b06af",
+      "title": "Piura: puente aéreo permite evacuar a paciente de El Faique hasta hospital de Chulucanas - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa3J4bjI1aTdIUG9EVlA1Wk1aWnpZQ3FndXMxMVVkcm8waGctTG5kd2hseVhlMmVMUkxIMW1wTnZDb1FqVzdwZWx1NjdtR01lZ1pGRWc2NXc2VVpZQ21WMFF0bi1acjFtaVQwYnZ5WUFCWWpFNVRNZVFTM2ZpRGJJdWloQ3VrWEtlLVdzUGs4cndzX2VBX09iSnhxOGpPb28yWXJ3aEhZNF9yRUVMS2tqY3JZY0ZYRmMzT1NYd19NTnRMRmFnS1Jv?oc=5",
+      "published_at": "2026-12-12T01:46:27-05:00",
+      "region": "Piura",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    }
+  ]
 }
