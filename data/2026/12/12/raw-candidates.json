@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-12",
+  "checked_at": "2026-12-12T05:53:33.164093+00:00",
+  "status": "candidates_only",
+  "candidate_count": 3,
+  "items": [
+    {
+      "id": "22364b031a651dbc64be",
+      "title": "Perrito siguió ambulancia de serenazgo que minutos antes auxilio a su dueño indigente - Pachamama Radio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDJINnd4NFZJdURfbVhNaWR2VDlZS0xuMjNYQ09MazR1cm5NVDhXTDRjbHEwbmhlOTNMRUZxWHc2aGN4LXMyV2J2OGZlMnBRWF9rSDhVNWlYcWp2eWFUdzZNcXJKYXhWMkROY1pLZU16ZEpWcVdQTFpoM0RNTURjaDBJdmlJMkpyWlhfYVRXTE9MdGNOclo4ODFQUWU2YXc2Y010MU00d2pBYUJCVElZVk8xWQ?oc=5",
+      "published_at": "2026-12-12T00:34:05-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Pachamama Radio",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "d6f961eb7f687a9fb381",
+      "title": "Familia busca desesperadamente a trabajador del Gobierno Regional de Loreto desaparecido desde el lunes - diariolaregion.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb2x6aVRrY1BDVWp2c1dDS0Vvc18zR1pLamg5NGFickthOXVjZjN2X2dDWFVKc3dibm5sZ21FYW1Yc0Zrd0RNSmFiVDhpZ1k3dzlsOHZ3ajgwYm9fenFLZml1V2VEUDFFZ1ZGQWUwZERYYmJLZV95aldCWi1aaWRIWVVjUF9yN2R1M21mYkQtTlRaeWVWQ003WUVzcVFfOTRadWFBellBdnVmc2ljOVhtVEFYaHg1S3VpUDNmTlZmUjNpMi1xOW5tcFNRWQ?oc=5",
+      "published_at": "2026-12-12T00:12:32-05:00",
+      "region": "Loreto",
+      "category": "noticia",
+      "source": "diariolaregion.com",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "22cc28d24f25a03d57e8",
+      "title": "35 estudiantes de medicina iniciarán su internado - La Región: Diario Judicial de Loreto",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNmdaUnhJdk9WWDUyRldGT0lnZWEtakh5QkQ0WkhFcklSdHBFX3pVNDRMaTZSOTFhUlJ2cU5CMk92c1N0YVBtVFktR2pfV0MtM2ZzYVhlWDNPTndiamxWQlNodnVRSGZxdWJsS3N4dFE0UkthMzlqczNSdGNldGRfTHdWbw?oc=5",
+      "published_at": "2026-12-12T00:10:09-05:00",
+      "region": "Loreto",
+      "category": "noticia",
+      "source": "La Región: Diario Judicial de Loreto",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    }
+  ]
+}
