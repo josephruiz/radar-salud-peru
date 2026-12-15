@@ -1,39 +1,154 @@
 {
   "date": "2026-12-15",
-  "checked_at": "2026-12-15T10:06:21.141522+00:00",
-  "status": "partial",
+  "checked_at": "2026-12-15T14:40:44.944065+00:00",
+  "status": "success",
   "coverage": "unverified_rss_discovery",
-  "sources_checked": 23,
+  "sources_checked": 27,
   "sources_total": 27,
-  "errors": [
-    {
-      "feed": "Áncash",
-      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22%C3%81ncash%22+salud+OR+%22%C3%81ncash%22+dengue+OR+%22%C3%81ncash%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
-    },
-    {
-      "feed": "Ayacucho",
-      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Ayacucho%22+salud+OR+%22Ayacucho%22+dengue+OR+%22Ayacucho%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
-    },
-    {
-      "feed": "Ica",
-      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Ica%22+salud+OR+%22Ica%22+dengue+OR+%22Ica%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
-    },
-    {
-      "feed": "Piura",
-      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Piura%22+salud+OR+%22Piura%22+dengue+OR+%22Piura%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
-    }
-  ],
-  "candidate_count": 12,
+  "errors": [],
+  "candidate_count": 40,
   "review_status": "automatically_filtered_unverified",
   "items": [
     {
-      "id": "bd4c8a79a52a302c08e0",
-      "title": "Peru: Dengue cases reach 159,000, 147,000 recoveries and 203 deaths - Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaHpDQm9KdElfWUdyVWlFWDNpOFAwbXY3cVVpOTJhcHZDZnlCWUd3aERIei1jOE4zQUNfdGVDOW5UemYwTG9QMXQxOE15a1FpN3lhamx4eTItMlF2dVlTTEJBY1F5bEdmRjdQSFJBODhkWl9KSW5fdHNtWW03Wjc3a19DMzk2Xzd2MnhEY2lxWFY0dU9NOHdvSWZnRjhFaVEzQkRSb09QNXZCSGNOQkY0?oc=5",
-      "published_at": "2026-12-15T05:01:52-05:00",
+      "id": "56b5f28f9d62a056bb14",
+      "title": "Perú declara emergencia sanitaria por dengue y efectos de El Niño - Teleamazonas",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVmI5Z2RXY0gzSUpFZm9xZDJiUFRDUXA1Zk9xck9uSTZxdlowWHlrSjNzR2k4TVF6VTZJdGk5ZzB6ektnNGVKLVAtVFdydmdLWllleXFyc0dCWkI1cVJSTFh5MG45NWJZbkFoQWtBQ2s2TVJ2cnZyZ0xfcWZqb05UbGZkNXRLd3pneG8yTFlmaHRxQnJmZDJGVXdOWWlSeGFpaFpXOWg0V3gtNS1jQVo5bXUteGlDVTR5?oc=5",
+      "published_at": "2026-12-15T09:00:02-05:00",
       "region": null,
       "category": "noticia",
-      "source": "Agencia Andina",
+      "source": "Teleamazonas",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "18895ac08a42467e1a8e",
+      "title": "La Libertad entró en emergencia sanitaria: dengue Trujillo Perú - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWW5sd3hoX1dEbm02NlUxQ05Ub3RzREpkb2M4ancyd3RGYW5zLWxxWTZOMGtRQnZwZ0ZacGhSQnhIWDEtZ2FsZVpjRmpVVXhlQVVfUFRhdlBGb0pnYnVrb1U2UEN3c3JJUnFsbUxhNVFKTnZZZjR4R0J6elljX0l0UHl0TUptS2l0SnFKQTMxWkFnX0w4NndWY3I2SUZLeGJvTVRMaTNJbnlfNUhTNGFDN1FSa3ZYdw?oc=5",
+      "published_at": "2026-12-15T08:35:33-05:00",
+      "region": "La Libertad",
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "f01fca17e81dde18a50d",
+      "title": "Enfermeros del hospital Víctor Lazarte exigen más personal y un plan contra el dengue - soltv peru",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb1ZYNEJaWE9BSnVXN0hxYkcyMU5NbXVmVU5raVhwcEgxSzlfc29jUEs1dzVlUUtqR29ZMWgyZTJQYi1PbmVySGl3TE83S2ljcHNySkJfSExkMTFhNUNvcDJzcllOU0ZfQUJHLXJVQVBGa1JSWnM0STlrWEJoTzhsdDdTS3VRTzl1aDlKaFcxWlo?oc=5",
+      "published_at": "2026-12-15T08:32:09-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "soltv peru",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "4344ce2f69dfd8fb6ffa",
+      "title": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, John Joo, pediatra, salubrista y exjefe del gabinete del Minsa, aseguró que existen camas disponibles en el primer nivel de atención médica en Lambayeque. Asimismo, cuestionó la comunicación del Ministerio de Salud para enfrentar el dengue y señaló que su mensaje no es claro.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQd2t6NjdHbGM0T3BHNk1oV2pWd1dRZEdSOS1IY2M2WmkxTTJTbjhTQzRsVlpYQlFxaUk1WWU0WXlPS0VuYWQ1dk1Cc190RkdGVGVFZmNwamdMT3lhYWtBY25JUzdLNkdCcHJBZmVhVTQ0bzhGdkdkRUpnRkdGZW1SaU1SQktBVVltUktKVC0wVXpwb1FwN0hMVzk5bXpTMUs3cU5OSWNfdzdIYkZkVzZ0UElRaEEySzVLZDZnYlJvMnl2YVJSSE9sbVNWRlh6cHFodXFYYW1hNS00VUVDck9OVi1fdWVNa1M5VWg1MDYwLTBnUQ?oc=5",
+      "published_at": "2026-12-15T08:29:27-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "ee6325483d5d038cc47a",
+      "title": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, John Joo, pediatra, salubrista y exjefe del gabinete del Minsa, alertó sobre el incremento de muertes por dengue en Lambayeque y advirtió que la automedicación podría estar relacionada con la letalidad de la enfermedad.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVWZYYS04ZTdCa0JyWEdFTkx5SVBzWHBWaTA5ZmZxRUdacTRZdUF3Y0xrbmZJRjIzSmdBYVFXdHNQM3JLRUZqNFF5RVlTd1c5QnQ5blZ6dno0cV9oZHJDVlF4VjVSWHdob1l3enlBSUFZbVpTSjdsYU5YOWFrMVRkcXA0VEdlVTVBeGtYSXhMaVh2ZzFncHd1UGM3QTBiUHptRjZQRzFDSktuUzMwb0NBcmpGUXRETVMwWlcwSF9aM2VndnBsZE5DQlBfeFNsS0RUeng2RC03Z0lkNVFuRmdOVEZveklWdGw1RVFNRmJTNExXTms?oc=5",
+      "published_at": "2026-12-15T08:12:06-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "4597b81fe28a06e1cfcd",
+      "title": "🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | Un joven resultó herido de bala tras un ataque registrado en el jirón Loreto, en Breña, donde presuntamente estuvieron involucrados barristas. El afectado fue trasladado de emergencia al hospital Santa Rosa, en Pueblo Libre.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeVd6QVNuYTZmS1YydkRvbW1rZzJpYWxnSTYwZThzZGJ6eG5lQWRnVmQ2TlJKZmxrYkR4S2VjdU5zdmpGalJ1c3o4ekkxYTZGZTQwdlE5RDMzZWtlbXYzNkRZcVpUNHhoeTdxTFdfbDV6WjEzMzRBd0hlbmFxVjVOVHNEVDZOS1d4ajhzMHdEMXdRUk9hXzZ0VWJmY0xJempPa3A1SlU1X1V0YmswcFRPYjZaS19tVWQ3eWNYVGkzUlNaTzJUOVJrRXMyZmFfR2phR0Z3dDhFdVByQXg4bFpsaDc5eG1HRnhnVE5CdDNKc19KUQ?oc=5",
+      "published_at": "2026-12-15T06:53:54-05:00",
+      "region": "Loreto",
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "47eb105f8ad71646b614",
+      "title": "🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | Un joven resultó herido de bala tras un ataque registrado en el jirón Loreto, en Breña, donde presuntamente estuvieron involucrados barristas. El afectado fue trasladado de emergencia al hospital Santa Rosa, en Pueblo Libre.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSmprcHZSaTB3ZEtfV0tjMG1vNm5WUjlHVzFpTnlzQjFsdnNFcU0wVW9OQ3ZZZVg0Z1FDUVBvWVVXcGZlT1g1T0pET251b25MUUVfUDYxUFlxMi1Gc2xFdWhtQk9PN0dPVzhYUlIzczRTZ0NxdEc5eF9QTlZFekNxZk01NWpzZXlHSG8wT2VBTnlEdG9RQ3F1U190bGF3OEFtakVHYjd4ekVOTC1oZzQ3MmZLWTdRNnRYT2lwTmdKLWJ5UHhCb0pJejdWa3lEU2JuaDJVYjNuU25JaDltX1BVZGRMQ21SU2phR2lQNWdSS3lCbHM?oc=5",
+      "published_at": "2026-12-15T06:53:12-05:00",
+      "region": "Loreto",
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "54bba86d6a97c9397ad0",
+      "title": "Trabajadores de EsSalud protestan exigiendo cambio de director - Tu Diario Huánuco",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWJ5TXZnak1qSEhEWFZ2dXdFMzN5bkNtZjNMVXNlQWlja1VOWF9qcnhwQW40WmE1NnJLSFpmamtyLUtWYkxVdXNySWJRQ09qa2VOYzRwZUJWZmpUU2ZieUgtdHYtS28zWGdJcVdPaG5JTFZwMmY2Sk1MNkhlVkdkRFl2LW11LUh2d3hCcFdB?oc=5",
+      "published_at": "2026-12-15T06:40:25-05:00",
+      "region": "Huánuco",
+      "category": "noticia",
+      "source": "Tu Diario Huánuco",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "214e9e3892d9c29d66b3",
+      "title": "Dengue en Lima: estos son los distritos con más casos y la cifra de contagios que enciende las alarmas - El Comercio Perú",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0twRERISVJTNlVTY2xXM256SlBXTkxUVEw5am0ya20yMVhQRUNhWkZscE1SWUYzRXRiYnUtbjZvMmRKdVhHdm5zOTN1eUpPREFVcEhqY0d5eTh4WXhIZ0IyYW1MbS1EOVNlM0VPMXdwOG8wRzhPWExvMDZZQjRKRW5HeE90dUsybE5CeExwLVVmNU9oUjh1NFJheDc4UzNfdG9ORzl0bmluRElWNGJWRXJhdHV6VHQzY2M2MVZnLXZoMHo5QlJxWmFqZnM1RHVwZHhEQVpUX3pERDR1T1ZuVmFRdVJKOURWaUHSAf4BQVVfeXFMUHpaOEpZNHNQMEpYbl9PRkYzSnNUY0s5QXZLMkVEX0RZdGFWTG9SU24zZEdZSUQwUnFzTUg5Y3VNYnNranpTYXNVS2JESl95Q0xvYzA0U2ZUUVliM1h1XzhlcTk5Q2hZR1cxRkFWSG9iZlFmWmRoS0FWMmdZZDRWTEViY1FiQ0Iyc1pFRENUazRrMGFOMWRDRDdDNF9uZHM4WTREWEVXNnNqQXBMOVp5SnNxRzhOREdsWUhid1NNQ21yZ3RkUkNrUTA1amtTREhodTBJM2N2ZDBYblhFY180T0NmakFQQ3NNSlMwNmdDR1hvSGQzcmFtSnZSRGZfdUE?oc=5",
+      "published_at": "2026-12-15T06:00:00-05:00",
+      "region": "Lima",
+      "category": "noticia",
+      "source": "El Comercio Perú",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "204318b6b507379ffcdc",
+      "title": "¿Puede llegar el dengue a Chile? Lo que hay que saber tras el brote en Perú - La Tercera",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWnNUSWY0ZGlSLXppMkR0ekpUV3VGeG5OeGtzWUlJSk5PODNJWHRFTzdTXzg2eXdweVFtZHJ4X2Y2Zi1qVmNJQ3RabzdTdkZ6Zk1ILW5OSkM2Q1h6Sno0Y2ZSbDVyZFM5OS00REJXbmNpeXZmWmY3MkxvLWEyOWM3UXdkWlJyMFQybno2LVNGVTQtRXRIUm1HUkdueFUyZ2VlMXZKdGxHQ3NKcmNZcmFka2Uwc3NxaDhfU3Zz0gHcAUFVX3lxTFB5RXBXSnBxOEUwLUlzWWhLb1BaT2E2Rk1LQU9NLU45TENYZnI3YlZKeEpnNnB3Y1gwZUNPTGI0Z2tZN0Jsb29CQ0V2RWd2Y3Q4U2NHUk5TRkhJRl94Ylh6MmhFZVcwbWFvUTVReS11cDlyTW9QUlcyeEZ6YVdGV1VFWEowazdUS3QxTTR4dXZJUUx2TE1kLXdSLTdVYm1HU1NVNy1aclpiajJPZlQ2dTVzS0pXUm1sVXZ4ejNvQVlNNjYzNk5VVlM1eWxCbnkzZFRra0RZNFgtZXJHdDI?oc=5",
+      "published_at": "2026-12-15T04:03:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "La Tercera",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "82e9bb0c97323ab4f4b5",
+      "title": "Senamhi advierte que Piura y Tumbes soportarían lluvias extremas este miércoles - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbUdYdG1UbFBzTlVMOEhNMlZhbnBHVEprSFk0VzA5blBxeXQ0X2swWXZob0JacGFJbmpNYkhZa3FNWWg4UE9mUGhHbWsyRGl1c1RoZVk4aUhqNk1JcDZodm04SXpWS1dBQnE5UmF3UXhJczlGZ3ZoMWpXSFNwSmpnRENhZ1ZLRE82RkVHOTIyOWNYSkZsY0NZQVpmTGc0NXVqMExHWHNOU3gzVUZCdkplWktZMjhORHBER2EwbGV5OXhLVW8?oc=5",
+      "published_at": "2026-12-15T00:15:00-05:00",
+      "region": "Tumbes",
+      "category": "noticia",
+      "source": "tvperu.gob.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "7dc549cc7d901fc771f1",
+      "title": "Essalud monitorea respuesta ante el dengue y destina casi S/100 millones para afrontar a El Niño - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRktUUFNTT183TlhlOGpMcjdsd3NJblZid2pETkV3MDhpNzZRcWhsN0dBaWM0YkhlcWNFT2h4a0VLWjk2UWZRcVR5aGgtMkwwVEpJUl9USmthamVQOU5OMU9rOG02ZG1VSXpHYk1sRUY0VHF2Y21Vc05RMnctTlNqLTBsaXJhV090V29wYVRrdXM4cjA5dkMtcjltRzJxd2hucndlLVBGdGFFb2ZBbEJ2blBPWlcwZnVSQUdz?oc=5",
+      "published_at": "2026-12-15T00:00:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "tvperu.gob.pe",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
