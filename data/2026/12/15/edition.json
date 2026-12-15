@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-15",
+  "checked_at": "2026-12-15T10:06:21.141522+00:00",
+  "status": "partial",
+  "coverage": "unverified_rss_discovery",
+  "sources_checked": 23,
+  "sources_total": 27,
+  "errors": [
+    {
+      "feed": "Áncash",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22%C3%81ncash%22+salud+OR+%22%C3%81ncash%22+dengue+OR+%22%C3%81ncash%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    },
+    {
+      "feed": "Ayacucho",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Ayacucho%22+salud+OR+%22Ayacucho%22+dengue+OR+%22Ayacucho%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    },
+    {
+      "feed": "Ica",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Ica%22+salud+OR+%22Ica%22+dengue+OR+%22Ica%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    },
+    {
+      "feed": "Piura",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Piura%22+salud+OR+%22Piura%22+dengue+OR+%22Piura%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    }
+  ],
+  "candidate_count": 12,
+  "review_status": "automatically_filtered_unverified",
+  "items": [
+    {
+      "id": "bd4c8a79a52a302c08e0",
+      "title": "Peru: Dengue cases reach 159,000, 147,000 recoveries and 203 deaths - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaHpDQm9KdElfWUdyVWlFWDNpOFAwbXY3cVVpOTJhcHZDZnlCWUd3aERIei1jOE4zQUNfdGVDOW5UemYwTG9QMXQxOE15a1FpN3lhamx4eTItMlF2dVlTTEJBY1F5bEdmRjdQSFJBODhkWl9KSW5fdHNtWW03Wjc3a19DMzk2Xzd2MnhEY2lxWFY0dU9NOHdvSWZnRjhFaVEzQkRSb09QNXZCSGNOQkY0?oc=5",
+      "published_at": "2026-12-15T05:01:52-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    }
+  ]
+}
