@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-16T05:58:00.292588+00:00",
+  "updated_at": "2026-12-16T08:56:04.080700+00:00",
   "limited_to": 8000,
   "items": [
+    {
+      "id": "2ad3305d85c712cb7976",
+      "title": "VIDEO | Perú Enfrenta Brote de Dengue Derivado de El Niño - N+",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2cyZkNjaG1xd0YtWFI1Wmd1UFdlaFNkRU1Sd0RicFhoLTZ4enBPOGN4TmlveGZOS2xhLTM1U0htOG1JOVFKM0RkX3pCOWhlSXd1dm9vbEFXdXlzZUxPdDRqUV9YTFRseXVGYUpjSFVsdlM4akROdEFuT1QyR2xGaE9BZUJMMDQ2aDlHN1U2VFVPd25LWVdR?oc=5",
+      "published_at": "2026-12-16T01:19:26-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "N+",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
     {
       "id": "56b5f28f9d62a056bb14",
       "title": "Perú declara emergencia sanitaria por dengue y efectos de El Niño - Teleamazonas",

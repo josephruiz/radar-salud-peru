@@ -1,12 +1,34 @@
 {
   "date": "2026-12-16",
-  "checked_at": "2026-12-16T05:58:00.292588+00:00",
-  "status": "success",
+  "checked_at": "2026-12-16T08:56:04.080700+00:00",
+  "status": "partial",
   "coverage": "unverified_rss_discovery",
-  "sources_checked": 27,
+  "sources_checked": 25,
   "sources_total": 27,
-  "errors": [],
-  "candidate_count": 0,
+  "errors": [
+    {
+      "feed": "Lambayeque",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Lambayeque%22+salud+OR+%22Lambayeque%22+dengue+OR+%22Lambayeque%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    },
+    {
+      "feed": "Lima",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Lima%22+salud+OR+%22Lima%22+dengue+OR+%22Lima%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    }
+  ],
+  "candidate_count": 5,
   "review_status": "automatically_filtered_unverified",
-  "items": []
+  "items": [
+    {
+      "id": "2ad3305d85c712cb7976",
+      "title": "VIDEO | Perú Enfrenta Brote de Dengue Derivado de El Niño - N+",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2cyZkNjaG1xd0YtWFI1Wmd1UFdlaFNkRU1Sd0RicFhoLTZ4enBPOGN4TmlveGZOS2xhLTM1U0htOG1JOVFKM0RkX3pCOWhlSXd1dm9vbEFXdXlzZUxPdDRqUV9YTFRseXVGYUpjSFVsdlM4akROdEFuT1QyR2xGaE9BZUJMMDQ2aDlHN1U2VFVPd25LWVdR?oc=5",
+      "published_at": "2026-12-16T01:19:26-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "N+",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    }
+  ]
 }

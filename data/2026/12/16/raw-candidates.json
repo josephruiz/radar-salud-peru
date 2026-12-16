@@ -1,7 +1,68 @@
 {
   "date": "2026-12-16",
-  "checked_at": "2026-12-16T05:58:00.292588+00:00",
+  "checked_at": "2026-12-16T08:56:04.080700+00:00",
   "status": "candidates_only",
-  "candidate_count": 0,
-  "items": []
+  "candidate_count": 5,
+  "items": [
+    {
+      "id": "10fa494455fc1e575d6c",
+      "title": "Moquegua presenta Radar Joven para identificar brechas de población juvenil - Revelación.pe",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM3MwenZSOTdMQ180TGdNd3RzbEZrOUNSbTVMYkhIaGZ6QVVfTVRRbEo3aWdBWHR2R1VPYVZUd1d2dnoxWVk4SWJvWDE0OERTY2wwMUVSVHdtczNqaWthQW1td2JEWFE3SnRDRERqYXprVGNtOW1ISE9GV3NTRjJldnV0TFFfOTk1QndSMHFVYklTN2ZXQnpwQnc0VEVFRlhRUTk3N21lTlBmSWlrMzZfeVlBbHFlVGNMUDZ2djYtTzQ1YU9WTmZkT3pUdmZHOWpV?oc=5",
+      "published_at": "2026-12-16T02:33:41-05:00",
+      "region": "Moquegua",
+      "category": "noticia",
+      "source": "Revelación.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "4fed14f43db278775f50",
+      "title": "Fiscalía investiga a Pascual Güisa por agresión verbal a parlamentarios - Revelación.pe",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM0cyNmNPUzUtQk5vUHFZT2l6bnMtWWFhVmJYNW9tX0tTdFVlMGJJNU5IeDR3MGxMMWJnZl9sMnRYYnpqY3NFalVYRjVTWFl2UXNhRjV5bGtVRmV5NVA1Z2FQM1hZc2l6OWh5TW9jUUd1M0hKY2FpNUFqVHpHUXM3bGRTOGthQWc4VTFkX0lmNWhVNEtxZ0M3NGFaRnEtR2xfeXZaODE3MlRybXVPSXhUcC1JUl9CNEVxQXlJalVRdU5lV1FWLWh6X1ZB?oc=5",
+      "published_at": "2026-12-16T02:33:39-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Revelación.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "662a08b46522da1c77cf",
+      "title": "Hospital de Juliaca exige transparencia antes de firmar millonario contrato - Revelación.pe",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLUljUjdFS1hLNUxpSmY0QkpCWnlsc3pvM09FcWx5VjFDYm5VQTlqN00zdktxdWtzQWxDSGdyTDBScVFUYVJCVjBWbHh4V29oaG5JMkYyTmc5akh0ODBNeEpGZjRQSjlXTVF5MlBQdlJUZTdtbmI5WlBRWV9wQng2elBERjNZNkl5WUM5YlJacWJkV0kwUjJpaXV6S2FqdEcycWZFM29NNEU4WktJTm9rYXBWQnJoTW9kVFhJWGpQY1pRelhfMnJuZTRjcw?oc=5",
+      "published_at": "2026-12-16T02:28:43-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Revelación.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "8649f225882dd6c122e7",
+      "title": "Moquegua inicia obra oncológica de S/13 millones para atender pacientes - Revelación.pe",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkwwWjhnMWxpSnQyUFYwZ0hpTFdaWjI2bUQxcmRKamxQUVJXTWZWc011bWZDYUdBajdobTBydmlFU0tISVAzQ01mMkx2LWJxWVNGYjdDWE1TTjNubWZqbm5iUVJ0YXlBekR3MzNaVkoydGtWMWt5dFpiQUJlWGFYWUVwWnhsSFFpQ1U5WXRmZzdhVjdXRlFxZTZDSlVuYmwxUGxXM2U5c1VkZmlNRWxrc0JCZzl1NmFGY1dqaURKUDR2ZWU2VEs2dnFDZw?oc=5",
+      "published_at": "2026-12-16T02:18:35-05:00",
+      "region": "Moquegua",
+      "category": "noticia",
+      "source": "Revelación.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "2ad3305d85c712cb7976",
+      "title": "VIDEO | Perú Enfrenta Brote de Dengue Derivado de El Niño - N+",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2cyZkNjaG1xd0YtWFI1Wmd1UFdlaFNkRU1Sd0RicFhoLTZ4enBPOGN4TmlveGZOS2xhLTM1U0htOG1JOVFKM0RkX3pCOWhlSXd1dm9vbEFXdXlzZUxPdDRqUV9YTFRseXVGYUpjSFVsdlM4akROdEFuT1QyR2xGaE9BZUJMMDQ2aDlHN1U2VFVPd25LWVdR?oc=5",
+      "published_at": "2026-12-16T01:19:26-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "N+",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    }
+  ]
 }
