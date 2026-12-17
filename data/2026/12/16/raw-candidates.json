@@ -1,14 +1,302 @@
 {
   "date": "2026-12-16",
-  "checked_at": "2026-12-16T21:05:32.908314+00:00",
+  "checked_at": "2026-12-17T00:56:36.670374+00:00",
   "status": "candidates_only",
-  "candidate_count": 80,
+  "candidate_count": 95,
   "items": [
+    {
+      "id": "4b0d60af8e75e8082440",
+      "title": "Se reanudan lluvias de gran intensidad en Piura y generan aniegos - geniostv.pe",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQejM5RHh1TUx0Z3RpdGNjQTl5S0tzS0tzbm9aWTU4UUgwaFpfRkNYWm1oWnptSTZWWFZkcFdPdmwxV2pWMTM5LWVnS2JxT3h3MkRaMkpzZ3dXOVd1T3NfSlM1MXRZVVlfVVltLThjLVBkSnJQdDVXT3pFU1dDVmV6aldPT0loWm9sVFI4Zm9IRkozR29BRTluREdGMHFmMHdUdlEwMWZlQQ?oc=5",
+      "published_at": "2026-12-16T19:41:04-05:00",
+      "region": "Piura",
+      "category": "noticia",
+      "source": "geniostv.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "b36b3322712bcfc5b04c",
+      "title": "Chimbote: EsSalud habilitará camas adicionales para dengue desde el lunes - Radio RSD",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2h0MW5RUEtQUTJhRk00UmtocnByT2FYbUxQZzdaaHYtLWtVejR2a2NUTDktQ0tWS0R1QTM0UHR0UDhrd1lHbHZHUmRmRzZhYnBDSER3b2VOXzR0U25wMXc4U3p5S0dlN3ZiYTg2allzUkRkb3RFWnBBMHBrSWYzWDh3dVRSS3lFVEthVFhaTFVIdHBGbS13a1JFSE1CYjgwSUhR?oc=5",
+      "published_at": "2026-12-16T19:32:40-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Radio RSD",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "ff54e55906e3e998d870",
+      "title": "🔴🔵  #ElInformativoDeExitosa📺📺 | El Centro de Operaciones de Emergencias Nacional (COEN) informó que la granizada registrada el último lunes en Huancavelica afectó a 20 viviendas y 10 hectáreas de cultivos.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMUFtV0VjRmh2UDZWREl2Q0xMUzJLdHFBUEgzbXBibzI2bEtPRW1WSG9NSFAxeWlVaTRhVGNEQVVnLTBHa3FLblZoMi01T3ZQdDBWOGNxRS1GbWNqdDlrYklPbGtIYW1NV3lsVGpuRUtoeFB2ZFcwTXBQNUdrdU9ua2xLLWZxN2REaEEwdHhZRk5oVnh5VHZDMFQ3VHJQVGNRLTJFWVdSRFhqV01VaTJxdU1kYnM5aElDbHFrc2JsMXJ0R1pvamZQaG5EcEZoVW1qdUV2TkdCX0FXMDVwcEE?oc=5",
+      "published_at": "2026-12-16T19:20:43-05:00",
+      "region": "Huancavelica",
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a6526a360f6c58d75c4f",
+      "title": "Minem inicia proceso para que el gas barato llegue a Ucayali - Revista ProActivo",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOC1FLS1xc0FiQ2VISFMwQWc5c0tBQ2UtRHRDVFRGclpBNkpCeVdPU3VZdHdEWlYyOVJVcjl1T2ZPQUdlbzc4cmdsQkZWRnIxUWY4UUcxTWJZTldSSlVCVWFRSXF4ZjFIUU8wTzN0TXN2VTJJUmhkQkFKZGZOMW0tUmZaTTFHUWhQYjdoRW10NA?oc=5",
+      "published_at": "2026-12-16T19:20:27-05:00",
+      "region": "Ucayali",
+      "category": "noticia",
+      "source": "Revista ProActivo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "f7628686138baea320b1",
+      "title": "🔴🔵  #ElInformativoDeExitosa📺📺 | El Centro de Operaciones de Emergencias Nacional (COEN) informó que la granizada registrada el último lunes en Huancavelica afectó a 20 viviendas y 10 hectáreas de cultivos.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTlZPRXdtbmZINEJpMXc4b0NWd2JXV0NVcWZvR1lRVWtOVDZtOGpxMkdRMUFrM2FrTUNjRktQaUxkNFcwUGFjVXlLQkU1T2NKNmtDT1BoMXRreDlKZGV0OEprRTBHWUZMRlY2ZERvbURPYk05cXB0b1FlMTFxMUE2V1ZUQ2lPOVc2TlVtcWg4ajhUQUlFaFpQU2VrX2o3N2ZsM3lyZUhTMlRJamVPRFhMaVBzSFNOOXlEUVNsQ25jX2NTcWk2Tmc5OHJvTmVpVU1MalJYUkJYLUpYaTg4QkI4?oc=5",
+      "published_at": "2026-12-16T19:20:11-05:00",
+      "region": "Huancavelica",
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "b192ff4ea6748a853afd",
+      "title": "PROINVERSIÓN: OXI Raymi 2026 reconoció inversiones en hospitales, colegios y carreteras de todo el país - Revista ProActivo",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeWhFN2ttWE15N1ZuYUpvcjZ0NjE0WTJTbWJmVWJzWjA5clo5a0VCdGhQN19wTWFJbEFXUm5yUVJsdEdKZG9TbVA2OG5ldkNILTNfeTFYWGdCR1J2dk9Kc2wyc1B5ZkJSWU01ZkRfUkJySHFqNU5FbkFBQUNsaWVqSlp5NTgwVkJPc1ExaHpZWm1faFQxWVE0YzJZTklEaEFmalJnb2szRTRLMUt1aUJjX19RRTF1b1U5azJ1LVhMT1JDZGtTaGc?oc=5",
+      "published_at": "2026-12-16T19:12:07-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Revista ProActivo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "fca8f873aae4e0f736ae",
+      "title": "Ministro de Salud en Arequipa: Seguimos trabajando en la ejecución del Hospital Goyeneche - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN3ViSkd6eEY1TVVIc1pXV200eDV6dHgzTFdHd2lMNW1PVE94RE1iQTN0bVBZRmJoaThaUGk0c1pJV282QzJnZDEyd3hFOEVaN2ROT3piR0VYaWZ2ZjAxaXVDbHI5S0FmZTNIbFF2eXkySkJIZmxMVmFXX3h3ZWZyV0xZN080VXZqMmNHMEVlZmppUmRPRzZ5MFFiVl9xMmpZVVY1U0hMcFVDY1dTUjUzNkg1Mk5TTjRtNElIZF9Sa0FjLW1x?oc=5",
+      "published_at": "2026-12-16T19:08:00-05:00",
+      "region": "Arequipa",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "18c29fcf5f4a0bc4e3bd",
+      "title": "Ucayali: crecida de río afecta comunidades y sembrío - Epicentro TV",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GZjIzRTJPc3J4bEx2RHBrV0Y0cTQ3Vm9oLWZvZEJpc3NjTllNanRuV2RqMUZqYm0tbk0ybUJHb1hZU3pfMGhFODN6RkIxSFNGU25DMV9HSGQxSFNuYm1MSWZTazhpQlF4TXdkc2R0MW0zbzVnRTB4eFMxU0kxdw?oc=5",
+      "published_at": "2026-12-16T19:00:00-05:00",
+      "region": "Ucayali",
+      "category": "noticia",
+      "source": "Epicentro TV",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "c7323251ae7baeb8e06e",
+      "title": "La Libertad: Hospital Perú llega a atender a pacientes en momentos en que el dengue avanza - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGJSOERQc1l0RF9nTmpEelBCdVAyUGxkcjFHeEN5VmF6UGgxUXNoZDhOQWtLZTJwYlU0ZVBINlludk04d1BBUUZzU214aHYtNng5TnBBb1FZSWVaZjVRTXFnblFrVnhwUm5Xb1NEM193ZDRsRENDenNuc0Nxc0V5OUJUT1h3N1FLOHBwUXAydnFtQm02dUZvemxTRkJCYUJGa0hDUDAtTDc1Q3hJNUwxWS00RXYyRU1PdHNjeW9mTG1qNVh4TkE?oc=5",
+      "published_at": "2026-12-16T18:56:23-05:00",
+      "region": "La Libertad",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "1cb36a4fac75c776ceb1",
+      "title": "Las Bambas y DIRESA Apurímac capacitan a coordinadores de salud - Revista ProActivo",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDBSV1dpbndQQlp3Tk9CaEZNVno5Q3RUbUVYaUhOV1psZEFqY25UZXliLXY1RmZLM3lGbWVCSmdybXg5dGQ3QlMwYXZLOEhTZXdZTmg2alJaTFI1dVQwdjRjNGl5cGRZejY3b1hhZjEycmlia0lmWGQxRkkzSURvdnkxYlMzNmhELVliVFpmNkpSc00?oc=5",
+      "published_at": "2026-12-16T18:50:54-05:00",
+      "region": "Apurímac",
+      "category": "noticia",
+      "source": "Revista ProActivo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "f8d65d6230f916587b3c",
+      "title": "Dengue en La Libertad: Essalud moviliza a 20 profesionales para reforzar atención hospitalaria - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTctRmp4YXliYVc5UzhEc2xsZkM3RXFmek43RlZHNmdjZFpRQjNWOTBWMG1UaHhPTHJtTGlaR0tidmMyemdsUDlqamxnOWJKVkZJUlFYdV9nX0R4a0VvVzcwbkYzM3pwcW9hS2FZc0VtLWZMb0E2YmxMc01fTWZhWnRCRUY3a0FtLWJRLVlYazZLMExZZUtMdm9zY0k0bGc1dmY5dldLSEFCZEdoSk1Tcm5sZGprS0xRT0E5dXFvX0tyUQ?oc=5",
+      "published_at": "2026-12-16T18:50:00-05:00",
+      "region": "La Libertad",
+      "category": "noticia",
+      "source": "tvperu.gob.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "fa2ce6871746619f9537",
+      "title": "Perú compra nuevo insecticida contra dengue tras informe que alerta ineficacia del actual - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSk1wQktCeWZ4STJ4elNWZnBZazlzZmtYSEhiRjV3VzJXa3pMVHo3aXVuWXpTeFpubW1mNTExT21iQkZQczJ1OHlfMzZlY3k5SzRUbDNYUThYX1RVRERBVl9zZEpLZVZJMkRLbDA1RmwxcFg1TEpNaGpzMXo0c05UTEFRaHJaNHB3Y3g3MFlMeG5Na3NpWHU5RzQ4TWR6eDlyMnFLaHRSZUNPQU5VQXd5R0F4djE0YUVlWG1WczJkdmxpSDhWWnBxVl9MdllSeUdILVFmTTh2NldrZ9IB9AFBVV95cUxORm9xdEJMaVR2WThqX196dmdwNmtOQldNZHRMS2VSUkgxSDM1S0lKWlQ5bXBJZzA0TzB0S1BBQWNRalRJaE0zSDZIVHB2NnYyb2ZOeHpYVlBOWUNEN0VfOUFNS0RaWGhTQTVIUTloaFBVTldtVHJlQkJ0Y2x0cGhmWHlNTUpJcWFFamkxR0VRT2lPMnA0OXozRDFFd2t0VlExVW5aNmlPLTVENXZlMkNkX2ltT25TMVZNOUpUSHppaFM0VTJaUXhnOEswN21EeUJyeE5UQlFPWHpCLTRZZ01RaVNMWW54azd5QV8xVE9ScThUbGtz?oc=5",
+      "published_at": "2026-12-16T18:16:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "84a81c24035c34258845",
+      "title": "Piura: Senasa fortalece vigilancia y control del caracol gigante africano - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcU1nUUZDWlhiaXNfWThOVDNfeUZwdnRDZ3c2MUdKRjgtREFybzZkNE9OR0cxdXZCT28zQl9PWWJrUTU5Y3NBQWQ0X2hsNjFDS0c0T2hxVG9MeTlESGVUbVltMWhydDhLU0laNGdYMjBsbkJJclRWZjJTRmI0X3A2WjRyWmduOW8xaXpHb0duUU5NS1RmT2lxZWg0cFlNQndPSVpuVWhqMG9oczRsS1R5RFhRQWN0NmxWR3c?oc=5",
+      "published_at": "2026-12-16T18:13:00-05:00",
+      "region": "Piura",
+      "category": "noticia",
+      "source": "tvperu.gob.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "70c6d091331b7ac0acdf",
+      "title": "Diputado Olver Peña cuestionó Gestión saliente del GORESAM - https://geniostv.pe/",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN3RKNk5VX1Y4SXpoTzRCNU14UFpVMV9rNTFiS0o2UjVBc2RKSFprUnFzUWFfN050QmxrOGRpb1pteDNCRlNjT2dLTVgtcEZTdmZ5LWxldndLWkwzQzFlSjdnSFlRTDNha2xwZ2dLNG1WLTBkWGYyQkFhTG1ZSE9nQU1vT3V4Y0Z4TUpxUjl3WnRJNWcxaTBSOTVnUF8?oc=5",
+      "published_at": "2026-12-16T17:45:59-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "https://geniostv.pe/",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a0bd0231b764a266a5b9",
+      "title": "Nueva gestión regional anuncia revisión de actos administrativos ante denuncias de presuntas irregularidades - Diario La Opinión Ica",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZzRXUEVYelhUcFRaSGpuZG9Jc0lwelVpNUdmN1FIa1loTTRJbldzNnBhRThnTU5fUHhEMFpDanVpM29GZGdrV0MxSVBWb2VWOU9yOGVPeWs2WjFXaVI0aUg3cHRDMW5KcDVOUGE2VC03YmZBVzAzN3o1UVQ2RWVFaVhpVnVMcFkzOG5zeFJES1E2SGdfWWZ3RDlSRUZoenBrQkxsejhjekNTeGZwWE0zWkNLb0NDRW9jck1oWTFCMXJhTjBOVl9LdjdZSUg1eERKZmNhdFc0MnY4cWRmcld0cA?oc=5",
+      "published_at": "2026-12-16T17:31:05-05:00",
+      "region": "Ica",
+      "category": "noticia",
+      "source": "Diario La Opinión Ica",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "9c3b6fbf8301535684be",
+      "title": "Adulta mayor denuncia falta de atención en el Hospital Regional Manuel Núñez Butrón de Puno - Radio Onda Azul",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT0xrZWFlRGNlTUx6RlV1bHNmYXltQ3drb2d4cld5dWVlMzdJXzIxU1lvTzN6bmVBZGV3TXJZWmZCQlJFbWIzOUlMRzVjUWN0NktwNXEzS192dWNjRGtGaDl0eWJMUEZiRXdoU2xmdks2RDcwMGhTaXVFWXE1YjRVdmh4QlBxcDRSTWhmdGNzVF9HNUdXTV9hZXo1Y1NaY0tqNV9VMDVLYmVMV2hZclFoamhncVQyWG5mUUE?oc=5",
+      "published_at": "2026-12-16T17:27:29-05:00",
+      "region": "Puno",
+      "category": "noticia",
+      "source": "Radio Onda Azul",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "11e1d736109c1a5bff70",
+      "title": "🔴🔵 Rímac: Asesinan a balazos a trabajador de construcción en jr. Cajamarca con Trujillo.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc29KakZ4TWNreUN0NlM2cEUzU3dWUmdTYi0zUVpfZGxpQVFRTF9GRVBvUDVHSlpSS3RqemlPZGJxSWRRR2lGbWprNVBJak5CR1IyZ2dlU0NFZFA5Mi1Fc2F2NHRnRVI3blA4d2Zzd3c0MkMtSy1mRGZKLUNPbTl2N0R1eU5JV3ZFTXQ1YWdYM0g1ZHFlUDhKR2UyQVByTEpWdk0zM19meVRYaHJkNmVsOVVxOHZseHlHMzFLZXZHZnJvUDFWclAyY2tDZUVnMnpYUDNWaE1TZ3VkTUx0emFqbkRyNmRrNmR6ZUkw?oc=5",
+      "published_at": "2026-12-16T17:24:54-05:00",
+      "region": "Cajamarca",
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "aa32015384734d31b91f",
+      "title": "Gestión de Joana Cabrera terminaría con más de S/ 392 millones sin ejecutar en obras - causa justa",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0F6Q081azNNT0pZdkM4QWNNZ2NnNzMxcnQ1YjFuWU9qem5ybzFscjFQRHBES0xjblJhREhUNFNzNzJGa2U3Q0Z5RWloajRkalc2SVh4cllCdmNKbVA2eE5vU1lxb3A4dDl3YjBsRzRubHQwTDg3THVYSXFiRktvWFVzTE9IaHpuQVM3RFBlUUhObjJIaEtBbXBDakxfbU5OUDFXR3pmcUtWUQ?oc=5",
+      "published_at": "2026-12-16T17:24:37-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "causa justa",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "c287155d51ee1cba68cb",
+      "title": "Arequipa: Minsa impulsará proyecto del Hospital Goyeneche y el fortalecimiento de los centros de salud - El Peruano",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbXV1azJ1elBGZnNWbFBsSVdrejVVYTJiVk9mYXRMc0oyd2ZRQ1FrYVVHbk9uX0RPQktjQVpIZnh4QXVOS0VFZ0pEZHB2MkhyMVF2Q2pZM2FiRkJvZ1FqT1dJQmRTQ2FfVE9QRnR1TVRqRU5Ia2plUDl6ei15ajcwWmZOTjJSdXl1V3BhdGdMVlUyQ093RjRUWnY1U3ZEVktxaXFIakdMS3NjRXNUM1NJamlQQURSLXJyOEtEZUNoaVFqTzZvZnRpUWVrd1YyOEtMbkxr?oc=5",
+      "published_at": "2026-12-16T17:21:05-05:00",
+      "region": "Arequipa",
+      "category": "noticia",
+      "source": "El Peruano",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a250f16b6c818300e27d",
+      "title": "Fenómeno El Niño: ¿qué enfermedades pueden causar las lluvias intensas y cómo prevenirlas? - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZDJ3VU1SalRYTzJ3U25rNm1fVUhnU1BYTld6NzB3ZThIS0p2NTM2ajVWZjNuNEVjOXVjMHRYWFJ4SjBzVEFnZG5RcjRhcGo4TDJoT2JLX1JDdGVpNndhSUM2azl1VnVtbTBUUTRPeHIteG9lUWZlZklEVmVRLTJzUUtVVWU4RUZycjFVX2ZUdkpPWHJBVXNqNWhQTFlPY2VkbFZ5MVBybVprVmkyaWs2TnNfRVFTZ3N1ZDREcGE0V0dUUE1CS3c?oc=5",
+      "published_at": "2026-12-16T17:07:36-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "22a1d73a1ff95c66da8f",
+      "title": "Perú advierte que las muertes por dengue podrían duplicarse y refuerza la atención hospitalaria - AP News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ0Y1VGlFRUducFItRmpPVENMSUQ1OThjSlJrbnFmOG9IX3h5Q1ZxZkwzVy1qclZBYUcwLVl6VjFpREJuMUdFNFI4X1lYd3pWLVM1akRwMEhwNVE2S3Y4bjFTSXMzVFJPd0FOZVBPU0M5VjdDY2ZqS3luRGtCbzFwY3ZYSmZjZ3U4OUlRQm8yd3p3N2hPLXZ2Q1phMDdQQ1E?oc=5",
+      "published_at": "2026-12-16T17:02:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "AP News",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "44b64d04c2326a0436b3",
+      "title": "ALERTA TÉCNICA EN EL NUEVO HOSPITAL IQUITOS QUE RENÉ NO QUIERE ESCUCHAR - ProyContra",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUGpJXzBqaDRwbHlqLWgwclNaQXg2ZXlseEhEVS1oX0xzempqdVV4TUk5M1FDU0xRazQzcm1DQmNsckptWFk4WW44clNVSnNPUEpvVG1jdHp6bGtibHkyenNXRXhDX2dBRGZPZnZha19fbk9PdUljcndGZS1EMkphYXR3c0pINFhNYWpXR1E3MjVNc2loZWVzaUFkejF6aWxmY1FzV3NRcnlDWHVveGc?oc=5",
+      "published_at": "2026-12-16T16:33:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "ProyContra",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "e7f0a96ddb250020ac14",
+      "title": "Pasco: informes técnicos del Serfor contribuyen a sentencia de ocho años de prisión por incendio forestal - DIARIO VIRAL",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZjdfbkxha2FtcDJWVmo2dDNCcnh2amFiaHRtVEJFYU9TMkd3T2w2MEFSSUlDbEdQd2F2R2VsQmlmT1JTcWswMlcyb3Z4Z0dnZzB5RWZOOThYMkYyMzE4eW5Sa1RCTGdBVlp4TzVZVWZmb1pYcGpnN01XOVRaLXVKUE1PbGtRUG9SRGEtLXpsS09UVHpsdkg1aGRLcEVCc09raE55aVMwRDdlODR2X2ZtUFpfRWFtWlZKcXQ3ZnlWLUhvVElzLTB4TzA2bkJ1M1U5?oc=5",
+      "published_at": "2026-12-16T16:15:49-05:00",
+      "region": "Pasco",
+      "category": "noticia",
+      "source": "DIARIO VIRAL",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "eef2215c00bad322cc0d",
+      "title": "Perú advierte que las muertes por dengue podrían duplicarse y refuerza la atención hospitalaria - Seattle Post-Intelligencer",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWdQd25IS0xHeEtuUlV3b3lVSkJRT0JDNF9Gc2E5UHFHTUVUbGRDWWNGYkhvN201ZjdUS1BPbGhnZHNYN3VNRktDVnczaUQ5dlU3dkx1ak5EcHVOb2hfSWpha0F6ZkI3OXh2d2hMc3BMbUY0QU1BVVNyVEZpTVhVMF9rbVpEcXhMUC1UOUZQTQ?oc=5",
+      "published_at": "2026-12-16T16:12:38-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Seattle Post-Intelligencer",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
     {
       "id": "4015454835f54f6d125f",
       "title": "Contralor y equipo múltiple de Lima realizan operativo en Tacna - radio uno 93.7",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUVdCREtNdzYtRzJONTRLNFVKa0RXaFA3QzhDZTdKdzdMckI5WEsxdGRsbDdwSDBfbGZ2RV9HQUI1WUFpbUR6N3dBTkM2X2VOM2ZvQmlWXzVGV3RSZVh5VEdSblpMTE9Pb1JQekM1N3pqdU5OYnB4YjVRTG9yZDJEOXNqajF0Q3VDZDB2Tjh2emtmc0NQS0VqWjV0UnJXNlVpNWc?oc=5",
-      "published_at": "2026-12-16T16:02:28-05:00",
+      "published_at": "2026-12-16T16:04:30-05:00",
       "region": "Tacna",
       "category": "noticia",
       "source": "radio uno 93.7",
@@ -29,6 +317,18 @@
       "summary": ""
     },
     {
+      "id": "90e6aba1bc0027500b12",
+      "title": "Bebé de Chiclayo con dengue fue trasladado al Instituto Nacional de Salud del Niño San Borja - RPP Noticias",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORUJmeHlDR3l1NDZWSWhOWVlhd3dDZnRlb0d1TW5EWkJGUkk1WVFScjh3Z2F6bHRXanZZVEhYSjRhWUNqcEJ1Y1JNazNYYVM3WlR6U2llQ3hFdWctdGduSTNSVGVXUlJHMTlzTGN4TGpNbFBTVTM4RWhyYmw4TmtJWHlUaDVFMTNxMGlSREM2c1VRcDRxWjU3MjdaeDRCNGI2NFhNeGxMZUNpNmdnZWNqWVIxZEVOU0xmRlo4aEZXN0V0aWRNMG5fNGZJVVdWYW90cXQtTXBEbWVSQ3pBZ0dtQw?oc=5",
+      "published_at": "2026-12-16T16:01:11-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "RPP Noticias",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "8dfeaa3d571a8a6065da",
       "title": "Gobierno Regional de Cusco gana arbitraje y recibirá S/24 millones por incumplimientos en Hospital Antonio Lorena - DIARIO VIRAL",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbHpsRVdJa3UxWHFsZjl6eFJVRWRuNnFxQmFPZUQxVDVXT3VUQ3VkQWxuSmxRNF9MQXYwWmxETnhnaTBiV1VOeVQzYUdibXhWenQ4NHJQSnRTVlhrMEtjVG5aZ0hMNUxybE1SeUZIS3pzcThrd0lBRnFhanNTcnhIaXJKWTR4Z05FRTJUckJFUzM1Wll1TDlDbHhfa0Rlbm96Ym41OUtpZzhYT3pGZXNlNm9LUDZrQlN2WU1WdFZYd3JwSGVBYWtIOW9DNUNYaE1maVp6R296dkdKQ2l2Ync?oc=5",
@@ -36,6 +336,30 @@
       "region": "Cusco",
       "category": "noticia",
       "source": "DIARIO VIRAL",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "0f990937218eb42b3a3f",
+      "title": "Contralor vuelve a inspeccionar hospital de Tacna y anunció revisión de gastos ante El Niño - Evidencia.pe",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRkd4dDBIY1AxUGZTWVUxNWxmNEh3SG9MbGRsMlc1NXNfNU9FZWFfNFJhOXpFaHNoWUVyUld0YUpXNHNidFc0NHpEOEp3bkJsd2VrWEVseGpaWjNZMHJBMlZ2a2lTZ3NqLVMzUjhFckJKTTRrVjVsMWp1MXJlOWZ4aFVkek1JeUlIQ3lyb3NrbE1aTjVtMldiRzdtdTZlUDM3LXpuX19YWk_SAa4BQVVfeXFMTkRlNVlYUTdUaWdFMl9yZlhYYm5tcElfc2xqYXo5MXF5bDJxNTdWU1h6b2NkSk9QaTctYUd4VENsMS1OeFluYzlHem5QTUlZUUxENERiQVc3WmVNWWktei1zcjlFZ2tqRko3SGdmV3Zpa1hMTWNQS2R5Y01jZXpHQWh4UlNGV19oQUEzR3RjMkV1MzQwaWF3RDY2Z1pESmJtZjcwaWNHSENGSTJSUHln?oc=5",
+      "published_at": "2026-12-16T15:28:24-05:00",
+      "region": "Tacna",
+      "category": "noticia",
+      "source": "Evidencia.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "0b7235d58ed27661072e",
+      "title": "Nación reconoció al hospital San Martín de Paraná por su trabajo en procuración de órganos y tejidos - www.examedia.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBESEYxckw3Y1RiMFdkczJZa3dJaWxZcVBHTF9ERUU3V2k4Z0ZmMkdMM0U1V1dJRmRvcU5GWjVwYmhVTndZM2cwa0JkaXdlMnlNWVBLZ0hPN1hBYi1XcVE?oc=5",
+      "published_at": "2026-12-16T15:18:12-05:00",
+      "region": "San Martín",
+      "category": "noticia",
+      "source": "www.examedia.com.ar",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -53,6 +377,30 @@
       "summary": ""
     },
     {
+      "id": "4896f0e27947c0fa1410",
+      "title": "¿Se cumplen las obras en Tacna? Contraloría fiscaliza la frontera sur (VIDEO) - Perú 21",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUtvVzNIMlQyQkc3RHBUcVl0ZWljVFVobFFTMmFrRm9RaWdhSDBLNXhUNW5mYmFKQnJZZkhENVVLbmZOU0pVdmlTUWNnMWlWOHRFU2djU2JBTF80OTBEcTVGZFhfYmIybmIzU0UzbE9GdjFlTngzcE9kSm91MF96UmlBR3ctelp0WUhjYURMekJJNU9XUGZfclBKeDhNUTBSR3VZ?oc=5",
+      "published_at": "2026-12-16T15:17:38-05:00",
+      "region": "Tacna",
+      "category": "noticia",
+      "source": "Perú 21",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "1d8161c4c5186aee13c5",
+      "title": "Senadores de Juntos por el Perú priorizan fiscalización de obras paralizadas en semana de representación - Congreso",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbk5ITjNoVmVaYVFraVpobkx6RzZTWVNfQWJfRzJIWGVNV2kxeGhjZFVlX0tET3dfSjlYS0sxSW45eldrOUR0NUdPWjZRVmF6bFVXOUJLR1JGRjJxYTluUkdvMEhySThJLVJNWnNrT0I0T0JpYTBvWk1XWnhuU0VvOE0wb2NGN2lYSGpzZTBETFRjMXBHSG1iV1RQaWRWMDNTS1pKaVVVaFBHR0lGNVdsWENWWGdFWEZ6SEo5bGgxQ1J1bWJfN1RuY0VMQVJzLXVIZkxCaWRVNldUT2d1RUctdHNEc0dCbmhS?oc=5",
+      "published_at": "2026-12-16T15:11:49-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Congreso",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "6d30158ddcbdf67f5451",
       "title": "Denuncian presunta coima de S/ 16 mil para direccionar contratación en el Gobierno Regional de Puno - Evidencia.pe",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRU96Sy1pR2VQV1pfRXFkUmt4Q096R3o4TVdUQmg2NkRYZzJnX0stOUUzUkFOY2hHWVd0TEU2dVVCLTdMWnJuVlZGbWFGU0NLY2tjaElLR1dTM1F2RlJBMDNZVThyV3MwWGRxbk16SGRpTkE1WE5pYldadzVWNWhoSmRLNHZjaGFGQXdnTG91NVR5S2I10gGaAUFVX3lxTE1xdVdHY0NaZ1hYMDBNYzd2VnJXOHp5aktCbVlsUU5uNzRRUVpLRVN2Ynd3aGt6cVFscnVycEMtdWVYNjlZSWJUaVJFVjFRYnJPQUJETWtzRUZiNUJEOEZ2RW94aXA1STF1RkttaFYwaXlFeUVIR19xSTVER1FjYzZUTWtRbndJdi1zRDUxSWR3VGhFcTJvcXh3d2c?oc=5",
@@ -60,6 +408,30 @@
       "region": "Puno",
       "category": "noticia",
       "source": "Evidencia.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "6e764d5daeead9566737",
+      "title": "Arequipa: 6 millones de historias clínicas se pierden o deterioran por falta de sistema digital - DIARIO VIRAL",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSnB6V2Y2SVpTSmpMWmw1VjFhZHZySVpOaUtOeWd6STNXcnFfclRiTEpUZDlOVnZfczhadTR0NmZKS0J0WXA1OVp3U3pVSWh6M1BFMGl4bkF6Z3dfYXZfSHIxWDYzem1sTG9sdDI1YnR4NDM3NVM3emlKcGtpOXp2cWtQN2hIWmRJM1VnSzh3Z25oVGYwN2lsMlJKRmxEZDl5VnFNRnZ3Ty1NeGl5RHpidnlERWRlb2QzbHFQd3k1bTZObndCOEFSY1hwSVNNbWtqVG5Vbg?oc=5",
+      "published_at": "2026-12-16T15:06:56-05:00",
+      "region": "Arequipa",
+      "category": "noticia",
+      "source": "DIARIO VIRAL",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "13ff6aed994fc01493e8",
+      "title": "Ica: motociclista de 21 años muere tras accidente en la carretera a la playa Carhuaz - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjNmNm4wMG9yZ24wc3ZnWXg0YmlNaTdoM04zM2EyZDNQTlI1RjNzUzRrN3pRSHd4ZDFJWEx6RGppMGg2enBObjMtNWluS0VlRXZ1MV9zQkdXcnB1QjZ2bDJvV1N5VFhQR2dRcFhTd2wyWm1UclFxOUxIN0tpZmFLSW9pRnZVeGVSS1hUTjF1WE85cWtVclhlODJiclk3V3NNUGNUbE5zQ1IyMjIwZTIxQkMyU01yd1c50gHMAUFVX3lxTFBrQlpld2Q1eGZkSFhVM2FDVzh5NXZMa0hCR0FXOGhyYmNvZWFxbFNzTFNSNlF5T2NfeEx5ckNNdkxUMmRkTHEwYnRDZGlvZExwdURJQXFJeE9FYm9MT3hhQU5kaHV0UjJod3VnUV9CR1g0VEJNQnBzcEdiS3RYTERzS09rMkNKQ0JGZ3B3dzBfc3dUWlppdHB3VVNNaDhidGdXa1JzY2lHUVp4N2lUc3VCZVR1VlhFWlNlT2hqaWx3ckF6VkE2czR5bGwyZw?oc=5",
+      "published_at": "2026-12-16T14:51:00-05:00",
+      "region": "Ica",
+      "category": "noticia",
+      "source": "Diario Correo",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -101,47 +473,11 @@
       "summary": ""
     },
     {
-      "id": "7e9fa0a51f8da487d1e2",
-      "title": "Temperaturas en Ica podrían alcanzar los 36 °C durante el verano, advierte el Senamhi - Diario Correo",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNGlpZ0FkWG9sSGxUekZxSWVJYnNWYzFicWdsZUJGVko3ME1malZsUzd2NWwxTFdFTlF6Z29ncTM3TXdnSXdCZHdQVWNRM295UnBnMGVNWmJveGhCbVQ5bWhQYUVVclNLTndMZ0gzQzdtVVRhM28tVUVzM3Bua2dwd2hNNmxOWk40cHVRdlpzc2c4aDM5alpOS0VIaFZvR1hzSFlSZl84X3JacWQ2bEt0NUVjeWdsRWJHTE1wQXV0blZWNExxd203M2VQQXDSAeABQVVfeXFMTnlWbDlIYlgzdmZldUltMGN0Nko0ZTJBeVVSOHRONUJWdjFhLUdPM0ZoRlp0STdhRl9HcmhxdnNHZE9wdVFLZ2k3cjk3VjN2OTNrVE8zV2hyYjZHY3ZHckEtTEZ4NFk4YllXNDhVR25WQ1YwZFpxTzBQTGtTVWFNQ1VRczNiZGM0bkllVVZWcFkya2Z4WUxrQmNXN1RXSDN4c25hUVRaRXFKUDk5T09tU1U2SWtYNFc3Zndwa2x1aWNWUUtsZEJMTDE1WGRhdGt2aF9zZ1VmYjVHbkx4OFNyM2M?oc=5",
-      "published_at": "2026-12-16T13:21:00-05:00",
-      "region": "Ica",
-      "category": "noticia",
-      "source": "Diario Correo",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "a250f16b6c818300e27d",
-      "title": "Fenómeno El Niño: ¿qué enfermedades pueden causar las lluvias intensas y cómo prevenirlas? - Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZDJ3VU1SalRYTzJ3U25rNm1fVUhnU1BYTld6NzB3ZThIS0p2NTM2ajVWZjNuNEVjOXVjMHRYWFJ4SjBzVEFnZG5RcjRhcGo4TDJoT2JLX1JDdGVpNndhSUM2azl1VnVtbTBUUTRPeHIteG9lUWZlZklEVmVRLTJzUUtVVWU4RUZycjFVX2ZUdkpPWHJBVXNqNWhQTFlPY2VkbFZ5MVBybVprVmkyaWs2TnNfRVFTZ3N1ZDREcGE0V0dUUE1CS3c?oc=5",
-      "published_at": "2026-12-16T13:19:35-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Agencia Andina",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "ed0d2a0b2c2cd5a3de3f",
       "title": "Hospital Perú atiende dengue en La Libertad con veinte especialistas - Gaceta Perú TV",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmpvSVRqdWljZGlqYUZHaThaR0Jib2pzUXpiak9zbEZHS09QWlA3VXo0WWFtdjl3OVFFZFdiM3huSk1sRkZwUEYtS0pobEV4Q0VCQy14Nmd1NUhlc3k1NklvSHlVYzhzRlYyVFBoTERoc2ttb2JIQ3lIdE1wTDd6Q29XLWgtT1ZuaE5rRWlidlNTMDNRQ0JWWW5XZmNka09PYTB2WW5zN08?oc=5",
       "published_at": "2026-12-16T13:07:51-05:00",
       "region": "La Libertad",
-      "category": "noticia",
-      "source": "Gaceta Perú TV",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "375dd12eb417029292df",
-      "title": "Essalud ampliará a 1,000 camas Uviclin en enero ante dengue - Gaceta Perú TV",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUkJaek03TDhJNG9zbkN3aEg2NklyRFB0YzVnN3MxWlJlbkU0Y0ZsRGNSQnVQaFNvRE51R0xLNTBXUDBwMVdwZ3JtUGZRdW8teHBUb3l3ZE5CWUVnQUhXbmpGb00yajBvaVJ4QnZGRlJYcDR1TFo1RHUxTTNyZFFSWHpVTzN5RTFYMk5wWFRPVUJ6Q3JsY1g2MUp4TQ?oc=5",
-      "published_at": "2026-12-16T13:07:51-05:00",
-      "region": null,
       "category": "noticia",
       "source": "Gaceta Perú TV",
       "origin": "Google News RSS; fuente original sin verificar",
@@ -161,30 +497,6 @@
       "summary": ""
     },
     {
-      "id": "e204a96ccd6a89e51b61",
-      "title": "Diputados de Juntos Por el Perú fiscalizan obras y demandan atención urgente a necesidades de la población - Congreso",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSWVDNkphNW9xemZRVy1oN09UZmdHMmo4ZXRZckNVb184N1BvZWJYMWNJUklqbHkxWjA4T1FTVWJZLXBsZkNmTTBqanIxeWhtcmdWZmdVSG5ucUFWdUZpcFB4M2MyMXk3RkpkVUxuQTJ2VmlSTTFQZjJ2bVAtSC1LbVV3aTNlMFBJNmF5aFdhLUpmMFhKZ29mdXBUcmRZY1BQSHlRX2lPYU96Q2xqOF8yX3d5QkV5RjF4dlFFNy1vQmo2b0FJQVpLTi1Jdk9QVXRSb09Ha2VSLXFFRFVIbjJscnNhQk1qWHBtVFlZ?oc=5",
-      "published_at": "2026-12-16T12:58:29-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Congreso",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "7ac6c6aaa8668731bb89",
-      "title": "Perú refuerza los cuidados intensivos ante El Niño 2026-2027 - consultorsalud",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3c0F4WmUyQjlSU1RiSmVyMjFFWDVyZ0pDbEdHVGRoUkt4SjFNWVRrVFpvOWhaTHlNaDB1Mng5VFFpc3NNRFVIaVVmRWoyTDIzb1J4X2RkajhoUXFFTXJwNXBXaHZGWW9waHFzbg?oc=5",
-      "published_at": "2026-12-16T12:56:30-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "consultorsalud",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "2c8b0cf2cf907857c772",
       "title": "GORE La Libertad pide maquinaria pesada y advierte que lluvias en Trujillo no podrán controlarse - Diario Ahora",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXgwNktXUncya3B4aUxJRk1hSC1fVUdLa180ckp4dHpNLUZsRTRIWXFoOVEtekZlV09xUzF0VVJuZS1fWmYydkFEcEZram1MWW1CeVk2cVNPN0xHUlNaVzFFZkFHVDVJd1V5d1NfNEVGbTBMY0s4djg5R3JwVGJvZUFB?oc=5",
@@ -192,18 +504,6 @@
       "region": "La Libertad",
       "category": "noticia",
       "source": "Diario Ahora",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "c7323251ae7baeb8e06e",
-      "title": "La Libertad: Hospital Perú llega a atender a pacientes en momentos en que el dengue avanza - Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGJSOERQc1l0RF9nTmpEelBCdVAyUGxkcjFHeEN5VmF6UGgxUXNoZDhOQWtLZTJwYlU0ZVBINlludk04d1BBUUZzU214aHYtNng5TnBBb1FZSWVaZjVRTXFnblFrVnhwUm5Xb1NEM193ZDRsRENDenNuc0Nxc0V5OUJUT1h3N1FLOHBwUXAydnFtQm02dUZvemxTRkJCYUJGa0hDUDAtTDc1Q3hJNUwxWS00RXYyRU1PdHNjeW9mTG1qNVh4TkE?oc=5",
-      "published_at": "2026-12-16T12:54:00-05:00",
-      "region": "La Libertad",
-      "category": "noticia",
-      "source": "Agencia Andina",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -221,18 +521,6 @@
       "summary": ""
     },
     {
-      "id": "bd383dc4f3f7de3976b9",
-      "title": "FISCALÍA AMPLIARÁ INVESTIGACIÓN POR RESONADOR MAGNÉTICO - DIARIO AHORA",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlRUSXFHTjRua1JDTW1SMmZ5UnNyN1p5QTRsSW9nRTRvQndGVmt4TDdpN2QtVGNvbFlibHRxaF9VNUpSTUR5ekFTVkprSnY5dUVDbVVha3h6SVNlcEc0cFFmSHU3OTlSU3dwZE1sVGFGc2l3Q2VTd2k1RzdSSmVEa1JWZ0VmT2lkQTlqal85cGgzdFNBcHdXMTI5THM?oc=5",
-      "published_at": "2026-12-16T12:47:07-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "DIARIO AHORA",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "3561a72a033ff52122cc",
       "title": "Colapsa parte del cielo raso del Hospital Antonio Lorena a menos de un mes de iniciar operaciones en Cusco - Evidencia.pe",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFVQMFJ2cVNqRzFlN1JVU3NUY2VuQ1FyZzBIZURyTl9NaEs0T0dINHZZaTVNcVIxQUxMV3F3Mjc4RFo4elNVeTNYWGNaUWNlcUdaYnRPa1FwbkhSbEhRb2ZEbGd2MEdBTnMzNDJDN1ozQWxYYS1LcmdXQ2tSN2RGVnE5azA1NHlWTHhSV09TcDh0NmltTWNVTksxMUnSAaIBQVVfeXFMUEM3UEhwMEJ5dEw0azFRVUx4VmxpYW5GSW1ZWmJ3Y0dXa2s4dWxPM0V2NGdWOWRDWnhxTjlvYTZMaUF4aElNNGRPbEVfcHJVSG5QcFlzQXdiQ1JNWS1XMlhab1p4cXBuN09vWkZ3Ukx3QWFnWFQ0ZHBFS1pTWjZzV1dCcVlxNmxSTExHdkc5dE8xREtrNE5IbVpwbVhWc1dOQ1h3?oc=5",
@@ -245,18 +533,6 @@
       "summary": ""
     },
     {
-      "id": "84b764fa4f517e55a4d7",
-      "title": "Arequipa: 6 millones de historias clínicas se pierden o deterioran por falta de sistema digital - DIARIO VIRAL",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTGlSR1BfSkhzdVB5Mk1HVjhudFNTYkd3YzRWQWpFOTlwX2NNemdPMG1CRG0zYnpSUE1Ea215OGhZd25BUGF1V2tGa1dEQ0dWME9xOU5vYzlHa2NMaVluTUNCSUpPZlF5NDlSNGJ1VTBkQmM1MU5HdTV4RWdBdmVTUnN2YjJfY09Oak81b3ZXTzN4T2E4aUpzTWJlVkU4UVNLWXNqbDhsczNMMkJwN3NlRjZmSTRURFg5aUZucWxuV2l5Q1ExY3hQWmUxSnU5cTB2clAxckFn?oc=5",
-      "published_at": "2026-12-16T12:33:34-05:00",
-      "region": "Arequipa",
-      "category": "noticia",
-      "source": "DIARIO VIRAL",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "4fa2d0e3f67e1a65294d",
       "title": "Puno: Ciudad Jardín rechaza que destinen 10 mil m² de terreno reservado para un hospital en Jayllihuaya - Pachamama Radio",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQzJMdnVmdWMxX2l4dkxZQUxoZzh0M3RSekVIeDcyMDVKczFpMW5uUzBWcm0yZ3R5YjBReEg2MzhKclhaUHhibS1Ldm81Uk9ITzFZaVVZR2hMbVhJbm9sWWRjcjJqUTF5NUVPc2JUSzNoUGJsMEo2Zy1wZU1MNEFtN3lQam1BYXFyZnlPakRtLU1CUmw2akpIdHNwazdOR0FVR2RfMk5JWmw0ZkxoT3VNZXFjRGx1ekFiVFhVeG04YzlhdlFDZGhkSnhldUlmV0Ny?oc=5",
@@ -264,6 +540,18 @@
       "region": "Puno",
       "category": "noticia",
       "source": "Pachamama Radio",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "219baabba523bdf65c19",
+      "title": "Clausuran centro de revisiones técnicas por impedir fiscalización en Puno - Evidencia.pe",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTktFZXRVeEtVc1RnRTc0SHp6LUkxOXM3eXc2d0xLSXVYUGlOR1hzQ1FGUVNDQU0wTzg1T2xtQzUycmU3MkEtQ2hOd0ZWY2puOF93dV9MNUZHT1Nvd1lubkVzN0VFREFjNl9wUnoyR1pXNDA1UTU3MWx4S2tlQWFQYjlSNHV0d2N2SWRJX3ZYaFUzaDlrTGfSAZsBQVVfeXFMTlU1OXdCV3plcmtfUXhRLVF2b3JJRlNEMTNfcG0yRXJrMk11cFMtVVNxS3FBamlSTUdxUHNqZ3hkVmVIelkyOXhaR2xuNWlSRFMyZ1RLQ0N1amFmc0FvWXBqVHBibDVEV3VCSGRPUHY3MFpGYmcwaXNNN0hXV00yUzJaTnRBeDFsZzhhWXJSLXJsZFVsUzBxUFFhX2c?oc=5",
+      "published_at": "2026-12-16T12:12:56-05:00",
+      "region": "Puno",
+      "category": "noticia",
+      "source": "Evidencia.pe",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -288,18 +576,6 @@
       "region": "Ayacucho",
       "category": "noticia",
       "source": "Noticias Ambientales",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "aab850e86b4ffdea3271",
-      "title": "EsSalud anuncia que en enero superará las 1000 camas de vigilancia clínica frente al dengue - El Peruano",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXFTWmtEcGR2MDN1VjlnMW01ZzYyckFYZWluRklZVmc5aVVhOV95VlhDb3ZyOFJGWnVWVDlUNmRsb1lJYUNOLVpDZ0xMNWU0aEltM0JST2tLMGlaTXI2NGQ4blJCcS1XZG45dzVzSVQ4YW02aFRXQlJ2cEZiWDkwMVk2U2phazZHZTZLVUJIY0hzNUNQOS1RZmJnSVktT21PbllhR3RVTmZBTHpUbW9leVduVGs0RkswSnI3RFZzMEc0MUhZUVE?oc=5",
-      "published_at": "2026-12-16T11:56:00-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "El Peruano",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -341,30 +617,6 @@
       "summary": ""
     },
     {
-      "id": "11e1d736109c1a5bff70",
-      "title": "🔴🔵 Rímac: Asesinan a balazos a trabajador de construcción en jr. Cajamarca con Trujillo.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc29KakZ4TWNreUN0NlM2cEUzU3dWUmdTYi0zUVpfZGxpQVFRTF9GRVBvUDVHSlpSS3RqemlPZGJxSWRRR2lGbWprNVBJak5CR1IyZ2dlU0NFZFA5Mi1Fc2F2NHRnRVI3blA4d2Zzd3c0MkMtSy1mRGZKLUNPbTl2N0R1eU5JV3ZFTXQ1YWdYM0g1ZHFlUDhKR2UyQVByTEpWdk0zM19meVRYaHJkNmVsOVVxOHZseHlHMzFLZXZHZnJvUDFWclAyY2tDZUVnMnpYUDNWaE1TZ3VkTUx0emFqbkRyNmRrNmR6ZUkw?oc=5",
-      "published_at": "2026-12-16T11:18:17-05:00",
-      "region": "Cajamarca",
-      "category": "noticia",
-      "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "e082e38f3be7df00f8bd",
-      "title": "Temblor en Ucayali hoy, miercoles 16 de diciembre: IGP reporta sismo de magnitud 4.5 - tvperu.gob.pe",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYjNJaWM2Z01zMUNGM2hQdFNsQ2tCQlV2UGtzOHNYS2dlSXZCLUEtMzlKZVJWS21wRFRneXZaT0dxb1V5cDBjRmowR0xWbG4tdlNudzVGY1dVdFNUbmtWWEp5cllKdzZZaFVpcEo1dENWQnlnQ3J1c3pGM0dTWkFjbkRpeEdCa25nOGd0LXhoT05DZjdQTHA0Tm5tZkR3VFpPNDJZaXRicmJYRU9JdVhVcDZ0S0R4dU1QTGx4dXZLM19Sdw?oc=5",
-      "published_at": "2026-12-16T11:08:38-05:00",
-      "region": "Ucayali",
-      "category": "noticia",
-      "source": "tvperu.gob.pe",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "325daf11c954ad772703",
       "title": "Piura: De 24 muertos por dengue ocho son menores de edad - América TV",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTFuTUxpRUNfemt4MU16NVlCOXRDbFg1UHRTMkd3djBFNG84RlowOEVuVnZ6NzN5TGpIVXlseVdJZFNnWmlZa1dldWNiSjJISUswTEVKSWREaXBMT1RlbVh6N09aV3g4Sk4xNE5UOWQ2MUhjQklieG82emRpS2RTOGowc2JvekFfWVZCYXlrMmdMOTJJVi00TlhXdFhOYWdkUVRMbU5aY2VTdGU5N2k40gG0AUFVX3lxTE5wTWhaRkJCU1FQMFIwZTNMS29VMFZ6WFVCWWktX1hPRkN1cmt2dElrWUU2RV9udDd6RkI5WG5tZUt5ZWc2a0ZpazUzUFZ4QmpiSnpaZTJDaDRQUUpQM0pHTFhJLXhyckJwRFJ4QnJFNmRsRllXWDlDaXd3WXkzZkltRGQwNHNZRWxQblFGTUtfMC10emRUUGZKMVBJWFB5TGUxX0xzcEpXTFI1WmdwbHl2cngwTw?oc=5",
@@ -372,18 +624,6 @@
       "region": "Piura",
       "category": "noticia",
       "source": "América TV",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "30eed5ad981284c11add",
-      "title": "Hito médico en el Hospital San Martín: los especialistas destacaron el \"esfuerzo en conjunto\" detrás de la intervención - Elonce.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TVVY4NXFoeUpDNzZ3WTBHb3I1cUdTUVNDWHYzMkwxc0FDbl9mSFFSczNJZ2FHYldkSnRqYUxBNXU0bDlIV09fR2kzZkVDQXl1Nnl6YktTazIxeThNYTNoeEVfTGd6RUhHbFQ5VWN5UlpaUTFxTF96cEZoMEHSAXhBVV95cUxOWU9FOTBObWhta1M0dmhPWXZNc2JERDZNV2pReGE4Ul9SUzctUElvTk9zc2tHYlNoTEpTelZ4emdlNEpDMl9sQjlTQm1zc1Vxbmx6bC1yeDlJSEVOOVRUMWlBVm9wUzRDU1pfNG9hZThqWi12TkVENmQ?oc=5",
-      "published_at": "2026-12-16T11:05:17-05:00",
-      "region": "San Martín",
-      "category": "noticia",
-      "source": "Elonce.com",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -485,18 +725,6 @@
       "summary": ""
     },
     {
-      "id": "27ed8b9f4c9bfb2f63a0",
-      "title": "Escolar del INA 91 fue atropellada cuando cruzaba avenida - Pachamama Radio",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaWFPWm03NDlmWEJQQ3g3NFg0ekdSQ29fS05GZnZEajNtYlZ3YUtfWTcyWmd1VmhJek9rd1BXVE9qYmFoQWRkOHYySDZETl9KMFlSQk10U0hTaDhVOVpUa2pzcjhOdVBLckkzTXFia2twRnZtQUh4WGFKZUpDR3RuUFhtb2ZJUXJpQ0U2Z1VR?oc=5",
-      "published_at": "2026-12-16T09:34:49-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Pachamama Radio",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "4f040f3e1d9b9a8ac070",
       "title": "Puno: DDC investiga modificaciones en el templo San Juan por instalación de columbarios - Pachamama Radio",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXVTUDFyMXlNOHZfTnJidEhrY2pDQ1ZlcS1ZMFVtQWlxRkt4MTR2YnUyU05yZlNYaEl4akFONnBpRGdNSW1qUHQ1ckt6SDhyUXZIY3pxVUNRbHdQblBXbGF5Q25TSVl1UFF6djhRZkhVNVVFMHVGWHAtQV9IMWR1clJaUUk0bXpyM0tzWWFHOUJkaE9zOWFrNl90Ny0wbTNHNEc2V01uQW9VNUVPb0VqR055SGY?oc=5",
@@ -528,30 +756,6 @@
       "region": "Arequipa",
       "category": "noticia",
       "source": "Instagram",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "15fd555b683d9352e0a7",
-      "title": "🔵⚪️ Un recién nacido y su hermano de 9 años fallecieron tras una deflagración en su vivienda, en Arequipa. Sus padres y otro hermano de 17 años permanecen hospitalizados con graves quemaduras.\n\n📸 Foto: Difusión\n\n📲 Visita nuestra página web:\nhttps://www.expreso.com.pe/ - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWnI3R2Y3NXE0YXhCZ0o2WlRGMzJFMVpneTFoeFNqaFlHbjVlbjhYbElKeFBEV1h4RFg1RFpfVmdlRXpjQkZ5U094V25mWXp5Wi1WLUI4SnlSam1aOEhZbkQ1UG1BNVR1cGhBZXFkeXI1M1g2emlSaTNxdmJOMWdEc3V4R3djZ0cta3JFbGlmZWZJaXk5Q2tNT3JmYTF4TnI4RjZlaUk5eE5jSER6VDNLTS0wSlFDanozM0kxXy1jb1dBY2hrMXNIWGMxMmgwSFVSYUp2a0FEQVBmc2tTWW9xN3Eyajc5WkVjYVk4cnozaw?oc=5",
-      "published_at": "2026-12-16T09:24:10-05:00",
-      "region": "Arequipa",
-      "category": "noticia",
-      "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "6ac84e90c78196a2720a",
-      "title": "El hospital San Martín de Paraná, entre los 10 destacados del país en donación de órganos y tejidos - 9 Digital",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVU5qMDRjTEd3XzdYYWcwRVd0MjNOc2lOYllmcVhQLWZ0NmFmVjdFNmtvbVNXRGwwNFYxcFJmME5ZaC1lZVR5WTRFdUJpSUVnTW52LUtpbW16Z2M4RnlfM2xJNlBicFNkYTdpenc2cDdydDJncTNWMEdwWnRsWmZSUHlYa1l5SjNvTTNwbnJVUzAyZnBUczZWX3NBWUVTcHJycU5jS2kzRTVuVFB5ZnVoQ05teHZ1b3RjSzJrWnFHdlg?oc=5",
-      "published_at": "2026-12-16T09:10:36-05:00",
-      "region": "San Martín",
-      "category": "noticia",
-      "source": "9 Digital",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -629,58 +833,10 @@
       "summary": ""
     },
     {
-      "id": "ea0e64d793309487882f",
-      "title": "Un menor herido tras chocar con un contenedor en barrio San Martín - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbTd5azdmZTZTVVFqWVR0TDZkcUQtZmhNNEd5ZmJQNnRNNUxyUG5EN1hqSDBCLThJcGdTenB2Um5sNEhscjdwWkROMWdVOWJSUHRYenEzY1ZxMktUNzlMTUtyM0ZZZkprTVFvOThwd3lGRXZQOFVWM2tFQ3pTS2VoVVdVZWdNV3NZVFVXMWllckl5dnZYRTJDZVBBM3BLdVc5ZGxGN2F3TDBxWWhoVGZMeEwyX3hRdU9fLUFsdXdFVklBaGV6eEoxY2QzSHRRdw?oc=5",
-      "published_at": "2026-12-16T08:40:02-05:00",
-      "region": "San Martín",
-      "category": "noticia",
-      "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "399125790177df6c6642",
-      "title": "Dos vehículos colisionaron sobre la avenida San Martín de Eldorado y los conductores fueron trasladados al hospital - Stop en línea",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSWxvYUhkUUdkRFhwNUFCN2tFajhRRUw4NFdBQUY3M2diSmZoaWU0azNZbW12QURIRmZjTVRHVHItWGsyS1FqNzIwUFVOVHVBSDl5VXlyektlRDI2ODJnMGtVbTcxVHBCWXZwME9tdFZRLXZiOElrOG9XZ0hqemRORE5aRmtoUzdib3NEQ3owb01SaFhVaUF4LV83Nl82b1M1YVc1aDNVUzFmZ2Q0NjNMeWFITlRQS05EWTJFSV82QmVwMVkzMHdMSXpJaV9uSEFrNFNGUzY5eVpXaXFyZ0FHUHlCeU5jM1RDZkFkSzR6ZnFVTmxZMHhuNVJNR2J2bEVFQTBr0gGIAkFVX3lxTE9zdHpUcU93Vl9ZNmhtU0pMbnFJd0ViVVI4c1Z3Qm82eW1jOS16ajh3cW1TU2J6WTc2U0x1QlZQQlRFMFFEaDFMbkl2RjVvZ0xBMl9rb1lnTTZvd1JibFFUNnlQcWplN1MxcEdTTzZDNFQ2R3FZZHZSWW16SVU3Yjh0TXdUZ0lDYV9NYnJiUTZISUYwRFQzTzdfa082bDJENnNhSkNfN21IT1NnWUFucXl5aG9uZXlIckpwSm8wVjNhdjBIaUZzbEEtU052cnB3QU5PdDl1VlZ2VE9MYmdDMnVKaFhEcEhHOEowV1A2TW5XQklYa29qYmVQX0xoN1VXb3B1TU9CVmc3bg?oc=5",
-      "published_at": "2026-12-16T08:20:34-05:00",
-      "region": "San Martín",
-      "category": "noticia",
-      "source": "Stop en línea",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "fe023119055a75bc9dfc",
-      "title": "🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, el decano del Colegio Médico de La Libertad, Rafael Poma, alertó sobre la falta de personal de salud para atender a los pacientes con dengue, en medio del aumento de casos y fallecimientos en la región.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcHFzc0xKVFdvaTM2NmRLNXhoNWswSk1TOXZlZXFhbDlSdmVmR3RzbkYyV243cmZtZHpWWFZMOVJpUHE5SE9XOS1hRkF2NWJDdktUSGZoTnktLWFrLVVuclBSVUlxcnN6UWM4YXZmaW5jWUZoaXB1SVdudzFRY0t2OVlXWU9jaG5rai1BU205SGhhZlIzeWptdXhWRm5NWnl3NXE5SEZWVU54Z21USUZYdkZBdFgtaXJhV21zSXpzNlVhdjluX0xIaXQxUHZ3N2QtZXNaUGxpZERLdDF2ZW5PN3NTb25EUVcxNXNrazBPNWd0TEVxX2t0NA?oc=5",
-      "published_at": "2026-12-16T08:19:16-05:00",
-      "region": "La Libertad",
-      "category": "noticia",
-      "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "75ba3f70c63d039362ad",
       "title": "Exitosa Noticias. . 🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, el decano del Colegio Médico de La Libertad, Rafael Poma, alertó sobre la falta de personal de salud para atender a los pacientes con dengue, en medio del aumento de casos y fallecimientos en la región.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWEJPUlpiZWNETDlqNGpSMkxvU2ZmdVg1LUtzd09jYmFONVRDUmg2TzNNazRBRWdFa2Z2eE41YUpNNVFlZ1ZyeTlXUVhhaG5yUTdCZDQyRHZBWXdSUVhZS09FY25ZRGVjc0ZYZnVfRXdMWkhyeWRWNEp3TUQ3cG1raW9nU3FSVS1xZm43RUdHQ1I3c1RPd29aVzRoNnpoUDB6bUpzVDI1ZTV3dGRncGpFZHJLdjhwZkcyNXBlUkc1UlFyZmtMQTFERnJSQmtKRGo4YXdpekJQeXVvazFLTjFPUGdSSk83SE5GTjBTR252QzJqNm0tVE1LM29n?oc=5",
       "published_at": "2026-12-16T08:18:01-05:00",
-      "region": "La Libertad",
-      "category": "noticia",
-      "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "8a4a5f572e7dda851b79",
-      "title": "🔴🔵 #ExitosaPerú 🇵🇪🇵🇪 | La Libertad fue declarada en emergencia sanitaria por el dengue y el riesgo de una epidemia ante la llegada del fenómeno El Niño. La región registra más de 31 mil casos y 38 fallecidos a causa de esta enfermedad.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐http://exitosanoticias.pe - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPY3FLZ0VhVFBWdkRRQWhxNnBDYnZTWWNVYjJEcU5fQll3UGUwYjJhR0RHcU52aXJQRDgzcmsxRXRMZUNoYUZQcjB5dk00bGFHd1ZUeWltUm1JcTlOZ3B2dkRrNEtKRV9FNTIzMHl1SllYemNsUUFjVlhKbGJBZzY0ZEtwVmZaZmIwZF9VSTJQZFExZ2F2ekNDLW1MU1ZOQkx6ZkJjTzZ0bnlYUlRvaDl6VDZKVWdUckdOTUdYZTIxSVBWVlNqbHpvdUdVM3VCZHZUNjRXUTQweXMzT244eUVjUnFtMWM?oc=5",
-      "published_at": "2026-12-16T08:15:37-05:00",
       "region": "La Libertad",
       "category": "noticia",
       "source": "Facebook",
@@ -749,6 +905,18 @@
       "summary": ""
     },
     {
+      "id": "f88357655b6aefc850eb",
+      "title": "Ministra de Salud: “Hemos transferido más de S/ 50 millones a los gobiernos regionales para controlar el dengue” - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY3dhVWFaTFNZU3B1UDZrUHBOb21BbFYyYldVZGtjX01qN1IwWlE3NmQ4azRPenlJbUgzMDA3YWx0MzAzdW5oNGNZN0stc3oxRGlWMDhIbDEyQkhCVUo3ZkI0OWtCRDAtSGRKUkRuTkFzMnFCZHhzNC0xd0VlRXlKOGh3UjY2UGhWY1pjOEZNUnNxaGNPUWNfNEpvQTM4QWUyZXJsX1pFSGJHVVpWT2U1VlZtN1QxN0U?oc=5",
+      "published_at": "2026-12-16T07:49:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "tvperu.gob.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "d6f97dfb628a78112fe0",
       "title": "EsSalud Ica y FISE inauguran conexión a gas natural en el hospital Antonio Skrabonja de Pisco - Diario Correo",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUpRZEtYWnRoNmNaNzYybmtXcWZ1XzhOUFpEdU1QUlBCbFluUmloUmFQSkt2bUQtYnZDYWJfS0QyZkdBeXF4Ylc3XzByajhsS0s3VjZRWWhuaFJZS2pnVF90SWM3dXhpUWlCR2NCNnE4S0pneVVpTnFJOTJaVm1aU3BtbzRPQVUtSnVlbDVsU296UHNHZFVwalhhSG0wVGI3OE5LcEpqRllUUHl6VVBjcmJ5amIyeVBGZmxBREJxRHVHQXZ3d2ZJMnAyclJWTGo5NXBBOdIB6AFBVV95cUxQaExXR1ZJRjloLV9tcmd1bEM3Y1FRMmJpS2dwS0tyQkFsY21EaUR0dGdRZUhWaUc3WDdwYlRnWS10YkQtcHpyTmk5Y01nQ2V6MDlBQW8tWW5zZlFtQ3kyREYxS21RTzdIZ1Z6RXpCMWZ0eVNtMGx4SXRqZFBPN1VMQkVkbTV0SlctRFp3U1JrMW9TbEgxNmFjako2MFhOT1FqdlQyMDRiLUJoTW5EVFhDT2J4Vy1Dd2VTRm5lU1J0UkFFRjg1eFpoMDNoenV5emY1NEtDR2hVZG93RUU4a084NU8wZjY3Vktu?oc=5",
@@ -768,6 +936,18 @@
       "region": "Áncash",
       "category": "noticia",
       "source": "soltv peru",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "6a527ee6d388721bf5a9",
+      "title": "En Yurimaguas: Hospital Santa Gema confirma citas por WhatsApp para recuperar turnos médicos - Diario Voces",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSDFOdFB5MUVjQkRiMjd1VkVmT1BaQ0trZlAtemRBQmdKWXNqUUtuRGxDbUw5b3YxMUNWVlR1MUF2TzBlR1BTeWl0NE9DaTJyNl8wVUQ4bXBKbjBvdzRGNEo4VnJ6UE5SYkQyVWs2OTZ5UmQtMWpQRVBRMEhpZFVzdWw5MUhGYlVfSVc1WFFwMlhIV2FXYlV0eUg2TXBzaU8zRmRjU2k4M3dtWkllLVM2bmZRbzBVWWJDaW80?oc=5",
+      "published_at": "2026-12-16T07:16:59-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Diario Voces",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -869,6 +1049,18 @@
       "summary": ""
     },
     {
+      "id": "a80b77519a4f7d0c19a6",
+      "title": "Vida y muerte en el río Marañón del Perú - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT3p3TEY2Ul9nb3NpWTRMUVVaRGtleE1SS1NqaDBMcUozNFVxQWVBYUpwbjBvZ2kxdW1NX2V4eUI3NlVDS2Yyek14R1lURC1VSEZNMFA5cG54UTJmalo2aUxESkpyMDRZbS1mcDJrZnpsOXVFcng1TnkzbTlTcW96c3ZwbDRDVHlqRXB5amhlNXN2MGdGU3BKWQ?oc=5",
+      "published_at": "2026-12-16T05:18:11-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "DW.com",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "dfd630488d097b9d626a",
       "title": "Iquitos: policía que casi fallece en asalto delincuencial se recupera y contrae matrimonio - Agencia Andina",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMlVxaU9XRmpWT2ZNSWNuZ09WWURzcXJHd1gyWWFlV1pmYVFNVVJYMFpWWnRPNkxxUkg5YWNabmk2eVhlRzhCUVJDOWFHXzE1LU8wbTR5a1R1VmVjYkg1cmg2YjZwc0dmRlRDajMxY3FWQ1NmMS1WOGpfdVJHSk42U2t5cVVBYVAtcGdDZTZYelpjQjlkMHZDc2hROFNFVUh5cTFrbThtblVITG1PMk5rWll1Y0FBc3VQUEdMcjZoR0tWLVp4RDFNMw?oc=5",
@@ -900,18 +1092,6 @@
       "region": "Huánuco",
       "category": "noticia",
       "source": "Diario Ahora",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "89107e3cc98b805f2588",
-      "title": "Ataque con explosivos deja más de 60 heridos - Pulso Diario San Luis",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORXhYQWF3UUp1dEpOdXV0YlMtUjVEZWlQdFZfekgzb01QUHNEVVRPcFg5S1BJU2RhUlZVSUcya0M5N2xWTzRoVldZVW1yTmxrOG5CTGxSSEVxU05zUWZvV19OZ3ZUYlY5dDdKcVJGZDUzTWlldVRMWkR2RGljZTRIWGlUTDdhQzNQUmfSAY8BQVVfeXFMUER4QXlsbkNraFgtRm4wWWVuSjlNZ3pjdnV3Rk5pZEF1UVNWc0phUEU1SEdTRVAzTFRleVVWaFlnZ1Z5em1TRzBnNEVzQ0k0M2xQelAwanVjNDM5X3MxdTMwYUZyZWxFTFB0QWV3OXI1T0N5amhSX3VrMHYxUXBha1VnbEplaV9HblM2aFNrVEk?oc=5",
-      "published_at": "2026-12-16T03:00:00-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Pulso Diario San Luis",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
