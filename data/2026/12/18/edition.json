@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-18",
+  "checked_at": "2026-12-18T17:44:00.800430+00:00",
+  "status": "failed",
+  "coverage": "unverified_rss_discovery",
+  "sources_checked": 0,
+  "sources_total": 27,
+  "errors": [
+    {
+      "feed": "Nacional",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528salud%2BOR%2Bhospital%2BOR%2Bdengue%2BOR%2Bepidemiologia%2529%2BPeru%2Bwhen%253A1d%26hl%3Des-419%26gl%3DPE%26ceid%3"
+    },
+    {
+      "feed": "Riesgos",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522fenomeno%2Bdel%2Bnino%2522%2BOR%2Binundaciones%2BOR%2Blluvias%2529%2B%2528salud%2BOR%2Bdengue%2BOR%2Bepidemiol"
+    },
+    {
+      "feed": "Amazonas",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Amazonas%2522%2Bsalud%2BOR%2B%2522Amazonas%2522%2Bdengue%2BOR%2B%2522Amazonas%2522%2Bhospital%2529%2Bwhen%253A"
+    },
+    {
+      "feed": "Áncash",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522%25C3%2581ncash%2522%2Bsalud%2BOR%2B%2522%25C3%2581ncash%2522%2Bdengue%2BOR%2B%2522%25C3%2581ncash%2522%2Bhosp"
+    },
+    {
+      "feed": "Apurímac",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Apur%25C3%25ADmac%2522%2Bsalud%2BOR%2B%2522Apur%25C3%25ADmac%2522%2Bdengue%2BOR%2B%2522Apur%25C3%25ADmac%2522%"
+    },
+    {
+      "feed": "Arequipa",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Arequipa%2522%2Bsalud%2BOR%2B%2522Arequipa%2522%2Bdengue%2BOR%2B%2522Arequipa%2522%2Bhospital%2529%2Bwhen%253A"
+    },
+    {
+      "feed": "Ayacucho",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Ayacucho%2522%2Bsalud%2BOR%2B%2522Ayacucho%2522%2Bdengue%2BOR%2B%2522Ayacucho%2522%2Bhospital%2529%2Bwhen%253A"
+    },
+    {
+      "feed": "Cajamarca",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Cajamarca%2522%2Bsalud%2BOR%2B%2522Cajamarca%2522%2Bdengue%2BOR%2B%2522Cajamarca%2522%2Bhospital%2529%2Bwhen%2"
+    },
+    {
+      "feed": "Callao",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Callao%2522%2Bsalud%2BOR%2B%2522Callao%2522%2Bdengue%2BOR%2B%2522Callao%2522%2Bhospital%2529%2Bwhen%253A2d%26h"
+    },
+    {
+      "feed": "Cusco",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Cusco%2522%2Bsalud%2BOR%2B%2522Cusco%2522%2Bdengue%2BOR%2B%2522Cusco%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3"
+    },
+    {
+      "feed": "Huancavelica",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Huancavelica%2522%2Bsalud%2BOR%2B%2522Huancavelica%2522%2Bdengue%2BOR%2B%2522Huancavelica%2522%2Bhospital%2529"
+    },
+    {
+      "feed": "Huánuco",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Hu%25C3%25A1nuco%2522%2Bsalud%2BOR%2B%2522Hu%25C3%25A1nuco%2522%2Bdengue%2BOR%2B%2522Hu%25C3%25A1nuco%2522%2Bh"
+    },
+    {
+      "feed": "Ica",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Ica%2522%2Bsalud%2BOR%2B%2522Ica%2522%2Bdengue%2BOR%2B%2522Ica%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3Des-41"
+    },
+    {
+      "feed": "Junín",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Jun%25C3%25ADn%2522%2Bsalud%2BOR%2B%2522Jun%25C3%25ADn%2522%2Bdengue%2BOR%2B%2522Jun%25C3%25ADn%2522%2Bhospita"
+    },
+    {
+      "feed": "La Libertad",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522La%2BLibertad%2522%2Bsalud%2BOR%2B%2522La%2BLibertad%2522%2Bdengue%2BOR%2B%2522La%2BLibertad%2522%2Bhospital%2"
+    },
+    {
+      "feed": "Lambayeque",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Lambayeque%2522%2Bsalud%2BOR%2B%2522Lambayeque%2522%2Bdengue%2BOR%2B%2522Lambayeque%2522%2Bhospital%2529%2Bwhe"
+    },
+    {
+      "feed": "Lima",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Lima%2522%2Bsalud%2BOR%2B%2522Lima%2522%2Bdengue%2BOR%2B%2522Lima%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3Des"
+    },
+    {
+      "feed": "Loreto",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Loreto%2522%2Bsalud%2BOR%2B%2522Loreto%2522%2Bdengue%2BOR%2B%2522Loreto%2522%2Bhospital%2529%2Bwhen%253A2d%26h"
+    },
+    {
+      "feed": "Madre de Dios",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Madre%2Bde%2BDios%2522%2Bsalud%2BOR%2B%2522Madre%2Bde%2BDios%2522%2Bdengue%2BOR%2B%2522Madre%2Bde%2BDios%2522%"
+    },
+    {
+      "feed": "Moquegua",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Moquegua%2522%2Bsalud%2BOR%2B%2522Moquegua%2522%2Bdengue%2BOR%2B%2522Moquegua%2522%2Bhospital%2529%2Bwhen%253A"
+    },
+    {
+      "feed": "Pasco",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Pasco%2522%2Bsalud%2BOR%2B%2522Pasco%2522%2Bdengue%2BOR%2B%2522Pasco%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3"
+    },
+    {
+      "feed": "Piura",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Piura%2522%2Bsalud%2BOR%2B%2522Piura%2522%2Bdengue%2BOR%2B%2522Piura%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3"
+    },
+    {
+      "feed": "Puno",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Puno%2522%2Bsalud%2BOR%2B%2522Puno%2522%2Bdengue%2BOR%2B%2522Puno%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3Des"
+    },
+    {
+      "feed": "San Martín",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522San%2BMart%25C3%25ADn%2522%2Bsalud%2BOR%2B%2522San%2BMart%25C3%25ADn%2522%2Bdengue%2BOR%2B%2522San%2BMart%25C3"
+    },
+    {
+      "feed": "Tacna",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Tacna%2522%2Bsalud%2BOR%2B%2522Tacna%2522%2Bdengue%2BOR%2B%2522Tacna%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3"
+    },
+    {
+      "feed": "Tumbes",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Tumbes%2522%2Bsalud%2BOR%2B%2522Tumbes%2522%2Bdengue%2BOR%2B%2522Tumbes%2522%2Bhospital%2529%2Bwhen%253A2d%26h"
+    },
+    {
+      "feed": "Ucayali",
+      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Ucayali%2522%2Bsalud%2BOR%2B%2522Ucayali%2522%2Bdengue%2BOR%2B%2522Ucayali%2522%2Bhospital%2529%2Bwhen%253A2d%"
+    }
+  ],
+  "candidate_count": 0,
+  "review_status": "automatically_filtered_unverified",
+  "items": []
+}
