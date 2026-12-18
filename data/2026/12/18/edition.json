@@ -1,121 +1,277 @@
 {
   "date": "2026-12-18",
-  "checked_at": "2026-12-18T17:44:00.800430+00:00",
-  "status": "failed",
+  "checked_at": "2026-12-18T22:46:51.629171+00:00",
+  "status": "success",
   "coverage": "unverified_rss_discovery",
-  "sources_checked": 0,
+  "sources_checked": 27,
   "sources_total": 27,
-  "errors": [
-    {
-      "feed": "Nacional",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528salud%2BOR%2Bhospital%2BOR%2Bdengue%2BOR%2Bepidemiologia%2529%2BPeru%2Bwhen%253A1d%26hl%3Des-419%26gl%3DPE%26ceid%3"
-    },
-    {
-      "feed": "Riesgos",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522fenomeno%2Bdel%2Bnino%2522%2BOR%2Binundaciones%2BOR%2Blluvias%2529%2B%2528salud%2BOR%2Bdengue%2BOR%2Bepidemiol"
-    },
-    {
-      "feed": "Amazonas",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Amazonas%2522%2Bsalud%2BOR%2B%2522Amazonas%2522%2Bdengue%2BOR%2B%2522Amazonas%2522%2Bhospital%2529%2Bwhen%253A"
-    },
-    {
-      "feed": "Áncash",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522%25C3%2581ncash%2522%2Bsalud%2BOR%2B%2522%25C3%2581ncash%2522%2Bdengue%2BOR%2B%2522%25C3%2581ncash%2522%2Bhosp"
-    },
-    {
-      "feed": "Apurímac",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Apur%25C3%25ADmac%2522%2Bsalud%2BOR%2B%2522Apur%25C3%25ADmac%2522%2Bdengue%2BOR%2B%2522Apur%25C3%25ADmac%2522%"
-    },
-    {
-      "feed": "Arequipa",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Arequipa%2522%2Bsalud%2BOR%2B%2522Arequipa%2522%2Bdengue%2BOR%2B%2522Arequipa%2522%2Bhospital%2529%2Bwhen%253A"
-    },
-    {
-      "feed": "Ayacucho",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Ayacucho%2522%2Bsalud%2BOR%2B%2522Ayacucho%2522%2Bdengue%2BOR%2B%2522Ayacucho%2522%2Bhospital%2529%2Bwhen%253A"
-    },
-    {
-      "feed": "Cajamarca",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Cajamarca%2522%2Bsalud%2BOR%2B%2522Cajamarca%2522%2Bdengue%2BOR%2B%2522Cajamarca%2522%2Bhospital%2529%2Bwhen%2"
-    },
-    {
-      "feed": "Callao",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Callao%2522%2Bsalud%2BOR%2B%2522Callao%2522%2Bdengue%2BOR%2B%2522Callao%2522%2Bhospital%2529%2Bwhen%253A2d%26h"
-    },
-    {
-      "feed": "Cusco",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Cusco%2522%2Bsalud%2BOR%2B%2522Cusco%2522%2Bdengue%2BOR%2B%2522Cusco%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3"
-    },
-    {
-      "feed": "Huancavelica",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Huancavelica%2522%2Bsalud%2BOR%2B%2522Huancavelica%2522%2Bdengue%2BOR%2B%2522Huancavelica%2522%2Bhospital%2529"
-    },
-    {
-      "feed": "Huánuco",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Hu%25C3%25A1nuco%2522%2Bsalud%2BOR%2B%2522Hu%25C3%25A1nuco%2522%2Bdengue%2BOR%2B%2522Hu%25C3%25A1nuco%2522%2Bh"
-    },
-    {
-      "feed": "Ica",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Ica%2522%2Bsalud%2BOR%2B%2522Ica%2522%2Bdengue%2BOR%2B%2522Ica%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3Des-41"
-    },
-    {
-      "feed": "Junín",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Jun%25C3%25ADn%2522%2Bsalud%2BOR%2B%2522Jun%25C3%25ADn%2522%2Bdengue%2BOR%2B%2522Jun%25C3%25ADn%2522%2Bhospita"
-    },
-    {
-      "feed": "La Libertad",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522La%2BLibertad%2522%2Bsalud%2BOR%2B%2522La%2BLibertad%2522%2Bdengue%2BOR%2B%2522La%2BLibertad%2522%2Bhospital%2"
-    },
-    {
-      "feed": "Lambayeque",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Lambayeque%2522%2Bsalud%2BOR%2B%2522Lambayeque%2522%2Bdengue%2BOR%2B%2522Lambayeque%2522%2Bhospital%2529%2Bwhe"
-    },
-    {
-      "feed": "Lima",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Lima%2522%2Bsalud%2BOR%2B%2522Lima%2522%2Bdengue%2BOR%2B%2522Lima%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3Des"
-    },
-    {
-      "feed": "Loreto",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Loreto%2522%2Bsalud%2BOR%2B%2522Loreto%2522%2Bdengue%2BOR%2B%2522Loreto%2522%2Bhospital%2529%2Bwhen%253A2d%26h"
-    },
-    {
-      "feed": "Madre de Dios",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Madre%2Bde%2BDios%2522%2Bsalud%2BOR%2B%2522Madre%2Bde%2BDios%2522%2Bdengue%2BOR%2B%2522Madre%2Bde%2BDios%2522%"
-    },
-    {
-      "feed": "Moquegua",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Moquegua%2522%2Bsalud%2BOR%2B%2522Moquegua%2522%2Bdengue%2BOR%2B%2522Moquegua%2522%2Bhospital%2529%2Bwhen%253A"
-    },
-    {
-      "feed": "Pasco",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Pasco%2522%2Bsalud%2BOR%2B%2522Pasco%2522%2Bdengue%2BOR%2B%2522Pasco%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3"
-    },
-    {
-      "feed": "Piura",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Piura%2522%2Bsalud%2BOR%2B%2522Piura%2522%2Bdengue%2BOR%2B%2522Piura%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3"
-    },
-    {
-      "feed": "Puno",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Puno%2522%2Bsalud%2BOR%2B%2522Puno%2522%2Bdengue%2BOR%2B%2522Puno%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3Des"
-    },
-    {
-      "feed": "San Martín",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522San%2BMart%25C3%25ADn%2522%2Bsalud%2BOR%2B%2522San%2BMart%25C3%25ADn%2522%2Bdengue%2BOR%2B%2522San%2BMart%25C3"
-    },
-    {
-      "feed": "Tacna",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Tacna%2522%2Bsalud%2BOR%2B%2522Tacna%2522%2Bdengue%2BOR%2B%2522Tacna%2522%2Bhospital%2529%2Bwhen%253A2d%26hl%3"
-    },
-    {
-      "feed": "Tumbes",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Tumbes%2522%2Bsalud%2BOR%2B%2522Tumbes%2522%2Bdengue%2BOR%2B%2522Tumbes%2522%2Bhospital%2529%2Bwhen%253A2d%26h"
-    },
-    {
-      "feed": "Ucayali",
-      "message": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Ucayali%2522%2Bsalud%2BOR%2B%2522Ucayali%2522%2Bdengue%2BOR%2B%2522Ucayali%2522%2Bhospital%2529%2Bwhen%253A2d%"
-    }
-  ],
-  "candidate_count": 0,
+  "errors": [],
+  "candidate_count": 77,
   "review_status": "automatically_filtered_unverified",
-  "items": []
+  "items": [
+    {
+      "id": "039d734db2ea85a586d5",
+      "title": "Dengue: ¿cómo influye la alimentación en la recuperación del paciente? - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZlhlaElGR2VlTms3Q0NSMFNQYkc4QW93RE5rLVdKaUpJR1EyZ20zWkNOQnBiRUFiWi15RUdMUEYwMlFZbnpHbEU2M29LVVg0WkdHM19zeHB6d2lDVlBZRnZEeUIwcmNjNzIzNnpUNDBIN3J1d3JrNTFTTUdmVnZZVU9BeGlvTHJ0VTdQN1ByRUYtUjBjRjVieDd3TnJfRFVyMlctdUdhYkdaNmZC0gHHAUFVX3lxTFBLSGdfenhzNzFlM2dWTmpFQVJib01VRWpFUzdtZlpkazJhTXpDd3R2enpBTThYQW1NdmloQnQtRzE4VlJ5N21EOGpFV0g3Z3FqYXZwWHJwS1JTRUxVd2pKanR6MUFXbmZ1NmxkRkRiSkhxbzEzMlQ4cE9rYzk1ZFNLWFJYY0Y4a3BIMVB5Mi1uQWN5Z3E0OGpZUW5CeVJaTVpDSzdQa1hhX0VreFFLLVV1VkRIMmlNSGJrZmRhUXF3MU9lekdjTGs?oc=5",
+      "published_at": "2026-12-18T16:29:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "692a71211782eb7c2898",
+      "title": "Trujillo: Realizan seguimiento a pacientes con dengue - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYVNjaDl2S2tUcm1HdF84RENRRlk1N2RGLTdDRGstTnJiR01JNGRHTk8yMHhSODNWMVpGSXM2U25GRk8zUjlTZUZSNXh5Y0RkYlNoRU15emU5blVzTVl1dDNaU2Rua2NHc25RRDZGRXd4WXB6NElXQncycGx3SU90VDdDQXFOMUFzTjBxWER0NV9kanBSS3VzUTBja0hUT1hjbTZCSnM1Ynd0X1FlU0dUTklpY0xvT09PRHQwS0RlRdIB0wFBVV95cUxNd0duVEJYRDQydDdTa09ScXkwN2dwSmplbUl4YWJUSndvSVVJWHhHdHVjMnJGY3pJSGF2RFlYYkpudlgzM0JtZkFfdm5iUzNmUDRSN3ZtVkhVOGJvTk0xZ056OG05MTFLVG9CVWViakdwU2hpUGJQY2JHVU44SVhRYlJFSWgxLWFheE5TX050cHFPVEI4TXRqdnpJR2IzTXRCR0JGRV9INWpzUU5HSmtNbUdGejhZUEp3aGFHZ0pqbXpqQnllMnNfQl9vN1R5MzUxZDZz?oc=5",
+      "published_at": "2026-12-18T16:28:05-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "98e7b89eeea12033b59e",
+      "title": "Dengue en el embarazo: ¿puede transmitirse el virus al bebé? - Perú 21",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMnJrbjlrbERRYmZmSlQtaEUxYkdrUnlZZ0VvQkltNW0xd3M3SUpZb3RhckZhQVlGdWh6c1hEVUo3MlNET1Bpa3RNdTNNbmp3SVRiczJoT1QwRW1GWlJEa05yN1FvODZ6OER4Y3VZTWhjZGdRNjlJRWFFeFZQclBhcDlMSmdDUE9CY2VfUg?oc=5",
+      "published_at": "2026-12-18T15:32:14-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Perú 21",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "60d50291e0faa6a4580a",
+      "title": "Leptospirosis en Perú: advierten que el 10 % de infectados puede desarrollar complicaciones graves - La Razón",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk1jdWY4ZndnNms4eThKc2FQcXU4czUxQWFscm5SYkRPMmZVTnpaa3pvUnNBWGdaRjdsWEdpQ0pOYjg3aV9SUFpET01UZlItbnhNOVRnODdVSEZuQkRSZFdVczBpbzhUazRKeTdZNDFmdnIzaV9lWjd1RXFtQS0wTGpfN2I5LU5mdHRBRnRVQl9HZ0tJOXZCVFFJQjk3VDFrT1BkQVkzUHN3ajV6Y0xlZE1oU3lDZw?oc=5",
+      "published_at": "2026-12-18T14:32:15-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "La Razón",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "7c5e20d0242ba6d3b487",
+      "title": "Dengue: proyectan hasta 8.400 fallecidos para 2027 en el Perú y advierten que abril sería el pico de la epidemia - altavoz.pe",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNkVxdktBR25ydnFFVkJUMnpudWpqZDNla0pFR1lTR3pLYlQ2MEs0NEFqZGQtSmFZcnh5MkFmcnRBcjdpeEl2MVZvckxFcTVWVG1mcHdpcDVzdDA2LU4yWTRPRHNDUHhCb0pPT3JoVmN4bmhjdHZOb2dHaGRaU1FETEtsM21DZkZxTXNfS1NfVTF4TDBiSWFqc1ZERHhoRTZvT0NSRExiUXNNcjhxUTczaG1KckJSX1pwdFp4RG9POXM2elB5YWwxeGNMSHkzQklsR2NZWURB?oc=5",
+      "published_at": "2026-12-18T12:35:34-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "altavoz.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "9b075a3a77427ed12e4b",
+      "title": "Amazonas: agricultor de 73 años que sufrió un infarto necesita ser trasladado al Hospital Dos de Mayo - RPP Noticias",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOUJYT1lsbE1FSE9raXp2VGwwUGFhbHNkcmhHUkVJTnkzOHJhZVNBdF9Rd1BGVTJYZ0FlMklNdUp5T0xqcG5jWkJvdmVzcFlXdUxscEFjRFFsMHhIaldLaV8xWDhZUUhUNXFUOFc0NWVZQ1pjM0htbVI5RmJBYzBIY0pZSWJGQUtid1RRQWM0ZzJxSWQ1bzlWS190UWZrSHdrYy1Qb3B2RVAtaG90eWFqZHZYZThWTEttU0tkdjRaY2hwbUVacnF4SE1aNDhtaVNiWUZSemlaTVA5dVotTWg2Sm1zODR2Z2VyLVdxRmptWUE?oc=5",
+      "published_at": "2026-12-18T12:29:47-05:00",
+      "region": "Amazonas",
+      "category": "noticia",
+      "source": "RPP Noticias",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "cbaad6267e50d993effb",
+      "title": "🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | La atención de pacientes con dengue en el Hospital Jerusalén de Trujillo se encuentra desbordada. Ante la falta de camas, algunos enfermos vienen siendo atendidos en el piso, evidenciando la crítica situación del establecimiento de salud.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTWxKV21mSklHUjdIYjNJcnlYd2VRQ19mdmpDSy1rLXZKMUxoY3p0blhrYndQVHltTzZSSnVqdTc5WmRmdndJckM2SlJTVVEzWFg3bDZvOEsyMk1rX1phREVQSUdLa2o1U3RUWklxWkE4dE5uWEJ6b05SSnVIVlRyVjF4bXBQMkRRaG40Mmd4TlVCUWRoOTBpak9oZEtrV0Z6WTktWjA4YmtFUGVocmlueUQ3SFdUZ21qR2RUSjlxYTFIS0pqS1RMQU00Sms5aUZtQnBSdDdSTU5jNHZTZjdoNWZzUmtZQWdWcnBvd2xEWEhfdXZ3cC04NVhib3VVTkpuYmdJa1QwNmsyNGdVclE?oc=5",
+      "published_at": "2026-12-18T12:17:16-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "d4d027e6235c405820de",
+      "title": "🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | La atención de pacientes con dengue en el Hospital Jerusalén de Trujillo se encuentra desbordada. Ante la falta de camas, algunos enfermos vienen siendo atendidos en el piso, evidenciando la crítica situación del establecimiento de salud.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOFdISWtEdXRsVkxWOG5HcDVabXlCU3lDUXRZVXRqSk5JS0FmbkQ0UUhpdHdtMVh0aVJWY1NyblBGSndYWFE2dXl1bmZmM1FSckFJNGJ0XzBLM0Z4Uld1Y19RbkYzSjFGT2ZrSmRIZzNPTGl1ZTFIUS0zZmxxNklyWXNlQXhwNXVFT3NUbVF4ZjQyaWx0dDRlWGFUblViVldCTy1EMEFQczJFeGJaNGNNb0FnREI0V2h2MmM0Z3RuOHEwVjAxVm44Mkg3dW9DbEZLQzFyYm16SzdRZXdDakxIc3p3bzZfLUZLWG9WRFJyMVNCVjAzRTZxaA?oc=5",
+      "published_at": "2026-12-18T12:17:16-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "06fab642eaf9d3f91f1e",
+      "title": "🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | La atención de pacientes con dengue en el Hospital Jerusalén de Trujillo se encuentra desbordada. Ante la falta de camas, algunos enfermos vienen siendo atendidos en el piso, evidenciando la crítica situación del establecimiento de salud.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM0ZSeXNVMmNqa29xdUlMMWhGNXdJVTE3YkhsNW00Yzh5UXNMLWNRRUtxczVTTzNHcDdraEd5cnRFQk8wTUM4b2dvRmFKdHlhWE1CM25yU2E1Y2MzV1d1c1lSd18wNTBxVGtPY0QtY3ZObTkzczI3TlE1eUdxVXQwSThNalJ2UlpkTjdyampjLTRzbDJHLVVYdkY5QmxYOGRGbFVfM2JGQldaOTJzblBlVUlZYzBlUUpzZzktVWVTUlJLUlBRa1hYWGVPbzg1R0dYMVktTkM3MHd0VVA3WXJIWkNpVGpGWlN6OXJHSEJkRGFjOFJSejFyRDd3?oc=5",
+      "published_at": "2026-12-18T12:16:34-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "30f42a26e0f49b0b714e",
+      "title": "Huánuco: Futuro hospital oncológico La Esperanza completa estudios de suelos y avanza en su diseño - Peru Construye",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV1ZKTTVzTS1ET0stVG5vMEFnRUxINWVSNXY3R3pGajlOTDBfYW01WkdPQTNtc3Q1eVhOOEFkTjdBYXZkcHh1ZWdyMVJwTmFNNHluNnA2WGctVDh1MDIwY3U0LU43ZTh2MWNVM01jRnJZekx0SEp5eWZ3VE0tSUNjT3JqckVVT01ua2doVy1PQXBsWGVWbEFBSVE0ZG1YMG9DdXZ2RFBETQ?oc=5",
+      "published_at": "2026-12-18T10:04:38-05:00",
+      "region": "Huánuco",
+      "category": "noticia",
+      "source": "Peru Construye",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "da5611ea2894da96f691",
+      "title": "Trujillo: EsSalud comprará más de un millón de vacunas - soltv peru",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlEwTjFvc3Y0OWJYdjVYbEZiSGtpYUxqeW5zRlU1dk9FN3FBSTFUZEptYUJUMHNJdHpvd2xsNlktS0VWelNCYTJheXEwQm1oRXBiOEhWTG9ZUUM5NElDZkdtWnNWVzBYeUdad053OERWMjlKVnd3c3VsUDdpSk1qcjBQcTR6UGpQT041Mw?oc=5",
+      "published_at": "2026-12-18T09:49:36-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "soltv peru",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "fecb60f22de857172a93",
+      "title": "Proyectan más de 8 mil muertes por dengue en el Perú durante el 2027 - Noticias Piura 3.0",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ1RSQ2thSHF1THZYT0RfVUM1M0dwV3E2ZU80OVVzeVhIM1ppUEI1Q0huSnQtcnZmSkV6WldmTlItWlhGTTUyeExOWWU0Zk1TY1B5VUJ0eUhrb0RNbmxTQzQtcDJmRERqQXRvNl9YTmZnaXZGR2pxOER5ZTV5T1B4SG51OEFCaXkxMUhaWTNHVXJ2VGpHbUxKUE5RNjA?oc=5",
+      "published_at": "2026-12-18T09:19:54-05:00",
+      "region": "Piura",
+      "category": "noticia",
+      "source": "Noticias Piura 3.0",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "4d51b67de2177a3cef36",
+      "title": "Minsa Móvil completó tres días de atención gratuita en más de 20 especialidades en Tingo María y Aucayacu - Tu Diario Huánuco",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUU5DN2NFVnhxckRMbEpRcWp3cl9KZGYwYV9ndHg3eDA1Z0M2RzFHdUZsVG5rLWNDb2lnYVo1ZWNJNHNjeWtUeHBYRDNZZWlfbENrZDJmbkQ1NFRaS2tGSnd2Qm9kQ25VMVVyMVlILThka3hEbXJ0eWdmSzNSSWhQbU83X2Frc3FFR2R4VnJVbDdQTENUb0NlcGtCclZ1ZEFZb0s0b2lBelRPY05TbXVLdEdPUWs?oc=5",
+      "published_at": "2026-12-18T08:34:37-05:00",
+      "region": "Huánuco",
+      "category": "noticia",
+      "source": "Tu Diario Huánuco",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "cf069aa3ed842264fdcf",
+      "title": "La Libertad: Essalud reforzará hospitales con más camas y personal ante aumento de casos de dengue - Macronorte",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWVBEcVNNVEdxVVJKTGhNa1l2X3NjRTlGLVQ0cUJ6OHZLc3o1Z2VEZjRpOVhJRklZS1pqWXh4Q0prblZPZ3RLSGI1Um5NaW9xZ2U1V2NoOUQ5MmtTLVIzajRGOFljcFB6UEh2azV6WHQ0REpYOWExekpxOEZ1Z0h0ZGpldHNRTnk4MUJrYW5rYXhENDc5LWwxRWxXcXM4ekJ0bHhrZU1pUzRIcEMwNDh3TkpiLXpLS2xVZ2EzQWl5NFFjd29oYXNuWGI4WQ?oc=5",
+      "published_at": "2026-12-18T08:33:27-05:00",
+      "region": "La Libertad",
+      "category": "noticia",
+      "source": "Macronorte",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "7c6f1b4a564d22573458",
+      "title": "Minsa habilita camas UCI en hospitales de Lima para atender casos graves de dengue del norte - Perú Informa",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVG9EdWpwZVc2bnVSU3plbnN4VGdXZ2U5YmJUdHhma2hGZktkY1dCVzB3NE5jcDV1XzJpQzl3SDMxb1BSb1IwcUVNYUFjSmYyMml1clJxWE1VOWNteTh4TXk3SVgwS1JDc0ZCNXctcDBCWnkwTVYxZ2plLUFHMTBZZG5tZGs2SUlyd1d4ck5aa1ZDakJmNFhxek5fTnV4Tzg3NUF1Sk9kM1FuSGRhWDRPM2RjNWp6T0VzZGtNMUhB?oc=5",
+      "published_at": "2026-12-18T07:28:09-05:00",
+      "region": "Lima",
+      "category": "noticia",
+      "source": "Perú Informa",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a0f8d665c50fcae9099d",
+      "title": "Agenda de trabajo en Chincha para fortalecer atención y equipamiento en el hospital René Toche Groppo - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM25vV2ZKVHc0TUdzeVdqMTJRTV9ZTkxQQURrRmJfZUkwdzRhb3VfTWExOHVLcjZ5b1NnbGREaHgxYkpQZ09LQ1luTVRMZVVPYXRrVVBUUy1nV0d4eHJmb2lOSUVCR2JyeG1FSkNzT1VRM3AtMlkzeXpEVFUzZEticHJsQmlYTC1mZFFXbDN2c0dVUkYyMWVrekZpZFBiNjV1akl5QWtuU29BamtIbWlrQ3MwVkRLWlBLRUtyZ3RDYzJjQmZXUkFTU1ZmNkxmS2I3MVQwZWpUOFQ3YjZQclU40gHzAUFVX3lxTFByZC1aUW1fM3VQcFpqaTIwcW1uaWlkYmJna0RIZVk1TFdkZVloNFRXODR6cjV1QUZvV01HcjE5bEJSbUZSdGY2a0c0QlMxN05weU9PRXl3VmZjdUt6R3I5WHFVLXdhejFiQTJ2bU1CSFQ1d0NKeXpxdmNJd1pGSGk3dGxPcGZSOGk4VVU0aHBUb3ctNzIzc2pHRlJjSzJPbmFqMVlfVjVvVjFZNFBxN0lYYW15LWRma0IySW1jWkw5Q1JjdEJtNnF0NjEtbmZKV29PUGFLNVFMN2ZtbTdYWmpTazJlakpzRzd4UXczQU5yUDdOaw?oc=5",
+      "published_at": "2026-12-18T07:22:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "dda4b4e5a040187ea22e",
+      "title": "Minsa evalúa contratar de Estado a Estado el Hospital Goyeneche de Arequipa - Serperuano",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWlEQURyTXZFclF0bjRtUTA0bk84WEVrWWtkMnBMN1c1MUUyb25ja0YzYVhDNlFfM05ldGloRnBKRFZmMHF4Tk5ESjNMbXI4TG1BM0haeS1HRXlGX2xqclc0cjNmN01VRlhWV3VaR1NCa0V6VGhRQzAxemV1WU1kTEVFZXludktUV29WYlNzVnVUZnZZOFBOS0VhVUFRUGVNc2ZSWEljcWtFVTA?oc=5",
+      "published_at": "2026-12-18T07:15:03-05:00",
+      "region": "Arequipa",
+      "category": "noticia",
+      "source": "Serperuano",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "5fce89d6787494b72ce4",
+      "title": "Minsa alista camas UCI para responder al avance del dengue: hospitales de Lima se preparan para recibir casos graves del norte - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbnB6eUgwX1ZzLVlsZzZ6YnlZQjlEbGU3RWhqN0JzRjQtUUpMS0ZvN2U0OGVoTUgwSUNVU3JIOUFNZXdnRFhMazBMWmJ2UlZ1SlFILTNBN0pyQklwRmpvR1NSTVQ5TFFYOThEdGxvSGFxZV92T0xNeUhnb3Q1Zk9BUjM1RFNxVWRLN2NtREJvZ2tIWEFPUl9NQk9GV09keVFwUzhIZmptM3otTjdIZ29oVGRHOEhka0FxU2M4ZlR2M0FJVEp2bGl3bWYtQ01SZ0dobnpxWmNRLUpaLWIwT2dBQXNEa29XY1IxOUlUdno3WVk3WmowTm9kcE1R0gGUAkFVX3lxTFAwNENqUi1ISTJhcFZIeW5nNFBoN0NULUlPRVZ6NlkyLWZoYkkwVm5HVWJtQ1FHb1h6MElkZVVmaXF1ZVhmV0ttZy1vZzVXQ0NfWWVPOWllSlNITzQtVXRTYVp6a3U5X0ROS2hzMlZQaWVfZkw5U0lESy16bVdhVmM4RF9IT21vSVUweVdaM2duTWtGOVFPTFpmRVR1UlE2T19qVnlJQTBUaXBQUVhfV3lLYU8wbWV5RFY3TlpYZEY4aXdZV3hEZG1SbWE1eHFWd0ctOFJWakYzaW5mbjZBT1ZyeFhkVkJSMHdJNV82Vms3NFlFT2xra0Y2Q01nSUJHVUlRekZ0bjRVdlVsc3BKeEFmUUdYcQ?oc=5",
+      "published_at": "2026-12-18T07:07:57-05:00",
+      "region": "Lima",
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "16ca6df4a11fee2ee661",
+      "title": "Dengue y lluvias en Lima: ¿Cuál es el escenario que le espera a los limeños ante el desarrollo del Fenómeno El Niño? - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNk9obVl1YnJkUC1qM0JyUldaRTYyY0RTb1kwZUR3SjlwQzItR2M5aC1hUzRsVXlRbkF4VFR3bFpjT1hoSmRCaDZ1TUxLaDBDME14SmJkbl9PRVMtc3hTeG1nX3lDelNVdXE4d09YTkpRZGRBTHdZNDZiUHc3d2x4SWo1aDJsN191V3BRa2lSdWFnNnJMTE1JU1M0MlMzcFlEWDZ0WnJKaVgwNEQtZXdPTUM2ZG1JSVdMbVU1WWdRWFNQbzY1ZlNRU0JyS0xpZWdGTXM1TV9RWWc0RzVKbzdhdmtraWI5bmJQY2fSAYQCQVVfeXFMTXV4dVVHVzBNUm9wTDBEWTI2al82RU1QdWoxaEthUnpCZEhTYk9ZOEJnaXJJWEN3cGVNbkM2U3hmTWlRdm04Q2hab0VqdC1BYlZXcmFQNnBJM3pzY1lIclBYZ1BuS0RyMXZ5YVpDd3JJcjd5LTZQTHJOR0F1Skg3WFF3TTNlMVU5MG9LX0hPal9yN1Q4VnVZbEtQWURVOHZhSmdjSnBhdGtfN0RhSm1DWVljUXptaTRZbUQ1N2xnRW9BZlpISUJvV2ZxTGV3Y2NISDJMQWlkWC1pTk9TMWdob2otYUtPOHV1VmRsZ1pZNndVTG9tQ2RSOWFldmpKODJOUzM4amk?oc=5",
+      "published_at": "2026-12-18T06:59:00-05:00",
+      "region": "Lima",
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "2cb52b8805b259f373fc",
+      "title": "La Libertad: aumentan camas y especialistas en hospitales para atender casos de dengue - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnU4b19GMDF2TVhGMEExVElvZUgydTZEX25ET1A4d2VEejFqQmdfbzJ1SHJfUEx1Zno0c0xWRXcyWHRTU1prZ2ZURUxQZXlWLU5lZzVrR0hQa0ZmdFIwYWR0Ny1nN2ZvU0IzbkJ0ZzgzZ2Y3WFY4WS1WNWRwRDU0eXpHZTBCeTUyNXk5VEdHc29SR21KZ0pzQlloMDI4NEh3Q1FOa1hhUWswQ1ZNVHZwd2tIZUhSTEtMVUlqY1ZqbHBKVFZ3?oc=5",
+      "published_at": "2026-12-18T06:35:04-05:00",
+      "region": "La Libertad",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "01c2fc11057206c2f4b3",
+      "title": "Minsa alerta sobre ocupación del 86 % de camas... - Panamericana TV",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUnlyUlNnNmJrY3RPRjUyT2pjX1QwWl8yWnNwMGRIU0ZuZmp5R3hITXdCR0VNMWRTOXF1VTFyaHJxaU01UnltOGt6YnJBQ2NZVDFZRDhOSXN5dk9pVzl3c25GZHFrSEZFYl9qVG43RmhGTU9SUmkzRGdnQk81LU81d0hmdFZIUl9CS3pGTlFFMDNHeU5aakEyU2dsQWhsSXlt0gGmAUFVX3lxTE9vSmpNRGxzZmttY1F1SjZCNmRyaGpVcWIyejY5ZnlTX3VTb1loYlJjZ3NvZlJMby1Xa29KZU0yZHRMVi16SjJNTkE0ZEktMS13S09hTDkyX1lNUHdNQXhjSHVPc2xVZ3kta08xR2lJSzRpaVV6Z0o2VHpjR3A4R20wc3U5VWVNaTZOLUhDT0hfVUhXemhpSXRVdGN0Yk52cFJkVG5Fd3c?oc=5",
+      "published_at": "2026-12-18T04:25:12-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Panamericana TV",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a9f013c76c92b7a418d6",
+      "title": "Dengue en Perú: «La posibilidad de brotes autóctonos de dengue en España no es en absoluto remota - Gaceta Médica",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZVJZMmY0eDZOMVlnV0xaZVNObi1FV1VQNjlVTC1vRU1kSHNacmo2R19ITWdnOGdzbUpXZHdubkpSeXpoM2czMkxIdmtLYnlqVVFEbkhINkRxWlR4LTRhU0hIbkpWUFlqbmlsaXdrMk05N3Q0cUdUVnQ5emp4RHJTbE9EbjRfQTlWYzZ0V2JURV9LQVRnS3NpUExXVk4?oc=5",
+      "published_at": "2026-12-18T03:14:33-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Gaceta Médica",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    }
+  ]
 }
