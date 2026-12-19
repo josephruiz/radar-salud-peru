@@ -1,7 +1,79 @@
 {
-  "updated_at": "2026-12-19T17:07:35.559418+00:00",
+  "updated_at": "2026-12-19T22:07:24.529174+00:00",
   "limited_to": 8000,
   "items": [
+    {
+      "id": "f6a70d59719394c24ad4",
+      "title": "EsSalud recuperará infraestructura del Hospital de Pasco tras inundación - El Comercio Perú",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnViSWw2ckozM3lQVWVBVm1yX2pkRHg4R2JCaDRXX28wR1dPbmVSVXJOZ0NTNkU3NmJ2SC1SeXphTWFVd3IxRkxhX19kVDJEWVhtT2RrQ2NhbE11WGFKVEhBTGFtRjczYjFCNDdEeEwzNGxtcEFlcTllWjVyd1hXcTVXMS1xelFTUTRaWXJKMzYyTUVnRkZVX3htLVg1aGpmTElvSS1VMERWTjRhR0haMGl4NUZMd3PSAcsBQVVfeXFMTS11dFpDLUIwVWY4MkVMMFZsaGNaYW5VUXU0X0M0S2VXTzFzZEFvZVJRbVV5R0dVeDhkT0lNR1k5ZXZtM3AyTEQxdGtMS3preGIxQkdGTDluX3I4WlhCQ2RkVnFqdWxfeUdERTF6MElCVEtFXzVfcGRLYVBNRk4yVGdzUFZPUlJOOHBMSXQ3OXNjMWpha2d6bHVxbE14VldVTFZSU3p0NWVWaG81OFltV1JJNDVHeU55UWNkUzZNN3hvQWxvbjNfNGlhSlk?oc=5",
+      "published_at": "2026-12-19T14:39:51-05:00",
+      "region": "Pasco",
+      "category": "noticia",
+      "source": "El Comercio Perú",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "e2f1766df382675e90ac",
+      "title": "Dengue escala en Perú: 154 mil casos y 229 muertes revelan las fallas que ponen en jaque al sistema de salud - Expreso",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZUNoMllweTZ6MmJockJ3SFRKck1HeGZZMjh3TmpTeGpBR0tWdWk1LXZ3YlJZS25kMmhUT2FvYjhYVEp5UlBNaXRhZEV2MnZfanh1YXNfUGRpZlhCaVMyaGVjZ0UtWTZRRm5OY3MydVZhN0VQbkpwT2NCemNtUFlGemlROU13clJSdFQ1X1dGWXZfdWh6aW55dWdZNGJtQWdya3VNam9tZl8wU3Q0aTBWOGx5T055RThjN1RKYk1zd3JncHRGeHBhTi1sT3JjamI2MTNMWnBRQVBXX1RFM19aQmtTOTF1N1RtcHhmamNBMzM3WkVCTV9ETGpRYlBRel9MRkdfUXhGMGpHRTNvOVpNZzd4RWFTVm9DVm5YSjV1bGpvcmtoMFlGbFAtNVJhb3RIQmo5VU5lNV9IdUZBc2pHMzN3?oc=5",
+      "published_at": "2026-12-19T14:24:27-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Expreso",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "3b457ff14a42eb79c822",
+      "title": "EsSalud anuncia recuperación del hospital afectado por inundación - Gaceta Perú TV",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWjZGNUxzXzF3SXFjQ3dDb2VINzNEa0d0N0Mxd0FGeDdYMlA1ZVJwRWVjaHA0alRYWUtaWXpQMGhKeWJrZk5PcTFabm9CTS1BQXd6cEYwaGo3TGJTcGVrMTR5dldEWHl2OVpyYy1jM3B1cE1TUWZPZ0dvZ19WT1d4TncwajBxQ1czLTZJVmtpeWhiNHk5aFB3eTJ6aE5CQzM2dkdzcg?oc=5",
+      "published_at": "2026-12-19T14:17:17-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Gaceta Perú TV",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "ca1a5a6ee109e6744492",
+      "title": "Campaña contra el dengue llegará a hoteles y restaurantes de Lima, Piura, Tumbes y otras regiones - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZDV6c0dvaFNpaTBZUFVqem1NTmh3WHF0WDMtU1RiSUxxVVpaS0g0Q3I3QnJWQUdCZE9nNVVMU0pQZG9UekFDd2lKZklQelBsYmhGbHh0MGphdmtMakViSVhoYUpBQTFXOE9oM2RRbnVuQVk4T2FoMnBzVTFoQm1pS0pNQTBKNXhzM0hyLXJKTXZKT2tpTmtBSGpFM3dnU2h1NXNfUDZvZ2gtYktZUHNfSXdPN1RwWEpzNERJZEFWMmE5ZjEwbTJnRGVvcEVUd9IB4gFBVV95cUxOMzdpYW9YR3ltSDBzbkYxc3NYbUtmdW5fSUF0ZmFRSEpCME9uOGJINUg0cTF6U0xoQkVMZVdXTWM3Rk5tamlvSnFzRFhfRjNRcmlJSDU5SUJ3TDVwbnhia2o4OExBNHlYUGlnUXlfUzVSLXVtd3duV2dIT3YwcjQ2bzE4dGxCVkVlYTg3ZUJ4RFdHSWZTM2k0SVo2NTJsY083SXBQakI4dEVIbG9HbnpadDk0bzh4QU0zYndSUnN1WWpTRXl1d3A3Wk90T1Z1WnA5Q0x3UGJQZ2ZOTUlWcnJlQ19R?oc=5",
+      "published_at": "2026-12-19T12:59:28-05:00",
+      "region": "Tumbes",
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "d7eb65ccaea8de300ba2",
+      "title": "Minsa refuerza atención de afectados por deslizamiento en Huancavelica - Radio Nacional",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeTFGMU9LUXJjdV9yZEgzOG1YSWpPR0dJV3lIY2h6S0JpNnVhX3RfOS1Tc1RIRzdodExLSndYaVIyZWlZU252NHVQc1NDUEM1bHo5Y0VMWDJ3VVpEbHJNakZwS2JBSV84MWlJVDVBTkNQT1VqWE5mb2NCMDZDZFVRZnBRZzJDVkV2SlkyN3ZDbWdxVmpOSl9tUy0xb2NUZDFHd2JlREd2dG56dW95M1JrSUNyTXpJS01FNGJXZ3RtbjlMdXdSVDBWcg?oc=5",
+      "published_at": "2026-12-19T12:12:03-05:00",
+      "region": "Huancavelica",
+      "category": "noticia",
+      "source": "Radio Nacional",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "17e73f4a76b8352e1575",
+      "title": "Denuncian muerte de paciente mientras esperaba tomografía en EsSalud Cusco - Evidencia.pe",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdndCd04wVjQ1UGlLQ3dkbGo0R0VPb1RsLTZxWkltZUFoMmVkNVB6YllrVmhWNmhZQU9iUV9hY3BQRW5VdElYMW80Q1VLcW9PYjI0azJGNDB5bVNkMENnUGN3cndveDRnMzUtcHZZSDhnR193RzY2cHhJTUh3bUJOV3ZNb3hHNFQya3hV0gGQAUFVX3lxTE5QcjdlVEd0WTJMbi1TTVdudkhCa19QMXhLdWF3X1o4R0FWOU1hS2ROcWdUS0ljSS1kTk1rUE5IN0MteFJkaW5QSVdzR3Q3RV9UY3JyRHNwcGFoNnhKWFdmMTExRHA2MWtiUk1vM1hSOGJtWlFwWE93ZFlaNzBBNEdRaTR6WVNxWkZtV3F3MVhrTA?oc=5",
+      "published_at": "2026-12-19T12:06:47-05:00",
+      "region": "Cusco",
+      "category": "noticia",
+      "source": "Evidencia.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
     {
       "id": "4a0b31e837db3db1bebf",
       "title": "EsSalud Ica fortalece su capacidad asistencial con el pase de 39 trabajadores a CAS Regular - Diario Correo",
@@ -15,10 +87,34 @@
       "summary": ""
     },
     {
+      "id": "e49e83932e2d47950b0a",
+      "title": "Gobierno crea Minsa en acción para integrar servicios de salud y ampliar la atención especializada - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2ZJcmVvYXpsaVBibWdTalQtdUpiMHZxRXZseGY5LTR2Ry02bF8zY2M0Znc2RzQ2cHBBcHZZc0M4d2EyZjJMUHVqTlJSRlgwNTdqSkxJUUprdTdna2RNMlJVWTh5NFhaSHNLZVREaFdVZUJHWVAxVEhpa2I1UkVXZ2h2eXI3SmxBcF9jTnQzU004MUJYTGZDcXhONU5Tc29yNFZza1ZBbzY4ekZIekwzU0NFRDBMZjJTUGNybzln?oc=5",
+      "published_at": "2026-12-19T11:38:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "tvperu.gob.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "dce6dfd635965a194995",
       "title": "🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, Fabiola Torres, periodista de investigación y directora de Salud con Lupa, señaló que el fenómeno El Niño generó alertas epidemiológicas por dengue. Además, advirtió que esta enfermedad no es estacional en el Perú, sino que representa un problema de salud permanente.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOalExVTBERXVHNHc2ckVibWRnbEFPNEJvWS14c2dFa2RPcVlkNFV4ZlRmNnljLWtlek1jdW5RUllvdmFOcEllSlJMUXR2Ny1zTEtkbWdYOE9VX3U1RGsxOTlSUU1COVlJNy1oTk5SenJvTWIwazMwQk8zM0h1WXZVRGRDU2c1U0xFNWdQOVdDam1WNG5JcS02VFEyV3Nmb0pjczJZWWlzelF3cWJ6eXMzcDlUbjhCeUgwamlBTlNxbTVhdkRSRDZNS2xkbDJzem1yVG5BVEw1eFBaeF9iWUwzZDBhX3dXNVVxSnN5NmZZUkVlaE1qOTdCOGhvd3E3ZHVCZGZhcHhlaw?oc=5",
       "published_at": "2026-12-19T11:12:18-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "6c47a2405b3382808449",
+      "title": "Exitosa Noticias. . 🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, Fabiola Torres, periodista de investigación y directora de Salud con Lupa, señaló que el fenómeno El Niño generó alertas epidemiológicas por dengue. Además, advirtió que esta enfermedad no es estacional en el Perú, sino que representa un problema de salud permanente.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPT1BHMnh3QXRTblNzbmppWlpmMjlzbmNKRDF6RkE4Y0hUOGR4Y21KUUc2VzVMZlFocE53ZzVxenJyRmh1UzVtc29LdXJaUlpBWVRya3lzTHRiWkRBMlZmRVBKREtmbUlrUkI2eE15MzVzLU9iMThWV19UdVk3akszLXdKeEZ4LU1BV2x0Q0ZTd25qd2Y0U01WbGF2RnFtU05ZVVd3M3JnbmcxRlY4UERpenVRdGdpOG83M0tDdXQ0TFNjRTBlaGttdGFiZTB6bklkZ1dJc0MxaVJCcWNlRVV3S1lKUHN6UWdSTjNPLVloaFJBRk5pbERaQVBaZktzVGxHM1ZSU2NIalM?oc=5",
+      "published_at": "2026-12-19T11:11:10-05:00",
       "region": null,
       "category": "noticia",
       "source": "Facebook",
@@ -51,13 +147,13 @@
       "summary": ""
     },
     {
-      "id": "3b457ff14a42eb79c822",
-      "title": "EsSalud anuncia recuperación del hospital afectado por inundación - Gaceta Perú TV",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWjZGNUxzXzF3SXFjQ3dDb2VINzNEa0d0N0Mxd0FGeDdYMlA1ZVJwRWVjaHA0alRYWUtaWXpQMGhKeWJrZk5PcTFabm9CTS1BQXd6cEYwaGo3TGJTcGVrMTR5dldEWHl2OVpyYy1jM3B1cE1TUWZPZ0dvZ19WT1d4TncwajBxQ1czLTZJVmtpeWhiNHk5aFB3eTJ6aE5CQzM2dkdzcg?oc=5",
-      "published_at": "2026-12-19T09:07:23-05:00",
+      "id": "93ebcc61502eb5965fd2",
+      "title": "¡MINSA SUPERVISA AMBIENTES DEL PABELLÓN DE ONCOLOGÍA DEL HOSPITAL REGIONAL VIRGEN DE FÁTIMA! Y asume compromisos para fortalecer la atención oncológica - Reina de la Selva",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMjlfLTNCeGJjbmtVeVNINk5idmVNbHJGbUx0YmxDc0cxWmdWOFJSZ0dwcE83TGpQXzUzeUJxVy1nb3BSVUhiMFZDUUdaS3hzUmJERHg0REI2M1E5YmxkbUN2UEVMdjBIcTNXa0VkNVAzRDJ1Y1h6WVZRRVJ4LVBmakRYZ3pYVTYxY09qXzktMFlnTjFnU3BpczNaSmVwSE8xZG9UTmt2MDN0YUZ0S29TSElESExmT3JuRVE4c0UwRUFFRG80cEZnYVZ1dkVXck82ajdfa1A0XzJINUtrMjhOSnlvT05yY0hHdTBJZENOOUh3ZXhfdzZwcHBtZWotUm53NnFYQ2owWQ?oc=5",
+      "published_at": "2026-12-19T09:50:13-05:00",
       "region": null,
       "category": "noticia",
-      "source": "Gaceta Perú TV",
+      "source": "Reina de la Selva",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -87,8 +183,20 @@
       "summary": ""
     },
     {
+      "id": "60e3c6275128194c77f8",
+      "title": "Lluvias en Perú: EsSalud anuncia mejoras para hospital de Pasco afectado por inundación - Exitosa Noticias",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjItdTVPMnBmeVZETVBVWGs2UWF0M0NmYWEyUDVTLW1ScU9qUUZld1Z1NU4xR2Z3YVVVSmw1MkxOWkVoaVUxOWpqUVgyWlhZcVVNYmpDZHJqZ3pPSWlBb3FzcHJ2XzhTZnZuOHZ5eVdRTnBzTzFodzRzNFFncmlTdU4tYTRhVHdhNS1EVFlicHJfYmhYN2JDUm9WUEh0dnRmNDVCa0VXc0NfT3M1ZTROTG00dFd5N3cwdy1lbThuT2M?oc=5",
+      "published_at": "2026-12-19T08:00:00-05:00",
+      "region": "Pasco",
+      "category": "noticia",
+      "source": "Exitosa Noticias",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "ab6df43f655832f812f2",
-      "title": "El dengue vuelve a poner en jaque el sistema de salud del Perú: ¿Qué está fallando en la prevención y la atención de los pacientes? - Infobae",
+      "title": "El dengue vuelve a poner en jaque el sistema de salud en el Perú: ¿Qué está fallando en la prevención y la atención de los pacientes? - Infobae",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaW0xajd0VTBFQ1R0enoxaWZQRlRNNkNkcE84M0Rucm55M0pNQ3dwRGpFbkc0NXVGZ2MzYXlaWnlkU21YUHgyZGFUUlF2ZXZQaDNsb0w4RkstZWJndkdsSkppSm9mUWU1X0NabWJPTXNvYXpMdkdjdmpWb0xydmVPWnBjZWVsUmJBaWlsY3Qtb0VKRTVRZUZBMXBpYUdRelZLS2lNNF9hVlY3Y1BPcWN1VGVNY1A1N0l6ZFlIMGVtX0h4ZUVXYzVDYXR5bmpWZFR0SXJHOUt5TWJQZDJlREpuY21R0gH8AUFVX3lxTE1tUnA5UlJSemVpeUM0MVNqTHdENmw1dV90VTE1ZEljQmNYS3ZFbFBZQnA4UU5nSWVQeVZ0UkNyUUljNER1LU1DMGtmMExyTFVSbnVtUUJIa3lJeEluYkF6cDVEb2VHcXFpejlEdnBKWVNWZnJnOF9lSmVZMDR3UC16RnlINEhmbnZyemh3V1puNEttZ0M4UGFzcUkza2ppSmhQTldnRmVISEdTdF80VFltcm50eWx0alhWdTZsN1hzLVpPb2h0MEFVODRRUzdMcldNWkRDNWFYMGFhVWMzRG1NZGQxUDFNMlNIWmcwY2JrRkJjRFVuQnRQNGh3Zg?oc=5",
       "published_at": "2026-12-19T07:53:00-05:00",
       "region": null,
