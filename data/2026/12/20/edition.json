@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-20",
+  "checked_at": "2026-12-20T17:21:10.293325+00:00",
+  "status": "partial",
+  "coverage": "unverified_rss_discovery",
+  "sources_checked": 26,
+  "sources_total": 27,
+  "errors": [
+    {
+      "feed": "Tacna",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Tacna%22+salud+OR+%22Tacna%22+dengue+OR+%22Tacna%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    }
+  ],
+  "candidate_count": 27,
+  "review_status": "automatically_filtered_unverified",
+  "items": [
+    {
+      "id": "6d6486c0a9ff26742332",
+      "title": "🔴🔵 #ElInformativoDeExitosa📺📺 | El Mindef y el Minsa inmunizaron a militares de Piura y Tumbes, regiones donde las Fuerzas Armadas lideran la respuesta a las emergencias por el fenómeno donde más se presentaron emergencias climatológicas.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc2RjVEJQc05YT1djVjNNUTZ1NG1BVzV3QW81R3lTYS1pN1JUUWVtZGdHWHk2cm9RNm5tZFVkRGUwZ2RnckRkUFlwYzd6SkRSOHlWa1BSdjB4MWNFX241UXU0TFAxUFB5SzJ2Y0c3MjBqQjJ2Yl8ycDVvVlYtYmh5eGNZNVVIczZrSVhYM0lRa3AwZkYzVndKZWk4ZGlPUnBqc3ZVeXBPQTZKeXV1emlCblRSR2t5Vkp4RmtUbnJsanJFOE9qTmx3ZTQtZGZKT2hiVWNGMEVVQjlDUUhDU3Bn?oc=5",
+      "published_at": "2026-12-20T11:43:12-05:00",
+      "region": "Tumbes",
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "6ca3bbfa14990e8e2a06",
+      "title": "Dengue en Perú: hospitales de Lima alcanzan su mayor ocupación de camas en 2026 mientras el país supera los 180.000 casos - La República",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUTFjamJjYjRMX2dHa2Q1NVRvaTBQeTBtd1dfaUxKVjNFQUtsVV9QQ1hHMUdqRVhMQld5a0xkeWZDNEhjRjN2ZFN0N1VKMEUtYzdxOHFBdmVKbFdNa2hMbVAta2pjcXNtMHpuSGEzbUZCYlVuZ2dRYlRScXNyOUdiWnFXc1VOZEhCOGI1YVdtUVpiejZILUd6RnR4clRpdlBTZFRHaU5pVld0MWJoVUliZGw0ZENoNnBNUHpGQnJpSTdpcFRmTzlLbWlLbldZRXJ2VTRzZm93d0pvU3ltRUdmcWRsYm1DMlktVkQ3MnlMdVRUclE3RThvdE8zVERQTVnSAYQCQVVfeXFMUGNzVjk3TG1CWVJZS0xFTXVKWHNyemladXVDUS1tQ0lmNUxCeE9wQnBqd2xZcE9VMDhoQUJraER6clZ6bDFyb0JONDllUkxSc0R4UGFHLXJsZ0Z1UlZGWDNCaXlNSWRSTnljaUVxNkJNM2poNU44bkxCUmxTdHdUMHowdk1UNDdCTjk4N1pGODVPWnZMZW8wc3BDYmFaNENoNGMxWktqM291OVc4R0xfLWdDcURTSVdid09yakpPQy1ZSXc5ak9xMDA3TnRoTmxuTjE1LXptZndhbFo0ZWViRktRVzZFdDVsbmE3YmJIZnhjU0VDemgySWdaRHhsN083cFhpZzg?oc=5",
+      "published_at": "2026-12-20T11:06:59-05:00",
+      "region": "Lima",
+      "category": "noticia",
+      "source": "La República",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "ce6c025471cd250ac8db",
+      "title": "Ante escasez, EsSalud produce y reparte sus propios repelentes contra el zancudo del dengue: ¿dónde se distribuyen? - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbUU1Z1gyRzRmRTh6U3k3d0VyVlRCYk80N0VLU0d5UzJtbWlNbGVJTWpYd0dqWldGS0F5ZUZhdm1kekV5WEhvOVMxbDFfLVctNkFqdThqRTZBTWFELTZDRzkyVkxqVnVvbDl1YnBJZkJIdHVuZ0hJMVo2S3J4RVVUSXhHc2JmMHZ2LXZNWXJUQlhoSl8yMkNWcFl5QVliQ2x5X2tEdXJEaHVZLWNPaF80NkJOMm1UaHl5VTFZSHMtVS1XaGxXMlpoUlhrRjMydzc1M0V5NDNUZ3VuNGdiYVVjS0hVdy04UUnSAYICQVVfeXFMUFVvNmVjT05TempJMzN3X1VEc01Tc2Q4dkM5OUdMOWkwTmRPVFVURW5sRnEyUnVJM0tHUGtvMEtmMWt5MlRKZW1qaDdLVmpGbnNoWF9wbXdGa1Zldi00SXBRZk1jcFBfclZzN0pEZlFkbVA2cFNwa3RrWk9RWW1BYWt2QUdIVE1YS3MwS2dwbWdiT1RkNUJ4WE9zdTdRY2dpSXR4NmhLalc3SE1Qcm5CaVhnQm5SZk1FZWQzZGF0Yno4ZHhfZHBJdG1sUE1pSFJob2JmNEprUWtwcXFzQUpqQlBGTHBqNnZEZWdMU0VKNzIwQklpLWplVjBPWTZ1TGFMNHZB?oc=5",
+      "published_at": "2026-12-20T10:38:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "cc67da9eeed239da20df",
+      "title": "🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | La epidemia de dengue en la ciudad de Trujillo viene causando diversos estragos donde pacientes que padecen de la enfermedad buscan atención oportuna en los centros de salud, sin embargo, termina enfrentándose a las deficiencias de un servicio totalmente colapsado. En paralelo, trabajadores del hospital Víctor Lazarte de EsSalud han salido a protestar para reclamara mejores condiciones para cumplir con sus funciones.\n\n📻 95.5 FM \n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbWRRV1FoNDZsQ0RBODhTZ0hEci1NVTdNM0I0RWdmOTBDWXNkWHVlQWFsVVVSeTVWcGRLamhBdTlJWUhCVmRNZTlhZHdMV04xUThKeHFMaUEzdGticzNUbXlRY2FFSGJsLUlGMmd2NFYyZ0RzOFYxVHAwUDhvYnNCQnF6LU1tOURQcU9EY1pKb2VYdUJLVENhUnVGemZJaXhWejdqVld4RzNxRXB1NTlTUUlDZzhhQXhMNzlYUGJOem8tSmNyR1ZCaU5vekxrOWItaXNydlNNQzY2Ny1vS1VuQW9mRTc?oc=5",
+      "published_at": "2026-12-20T10:28:19-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "c7e5d4d5c210c40ed96d",
+      "title": "Exitosa Noticias. . 🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | La epidemia de dengue en la ciudad de Trujillo viene causando diversos estragos donde pacientes que padecen de la enfermedad buscan atención oportuna en los centros de salud, sin embargo, termina enfrentándose a las deficiencias de un servicio totalmente colapsado. En paralelo, trabajadores del hospital Víctor Lazarte de EsSalud han salido a protestar para reclamara mejores condiciones para cumplir con sus funciones.\n\n📻 95.5 FM \n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTTkzX1JjRGpCaXpsUU1GLVZfd00tLVdMaE90X2lfWUhvNVNhbGtJQ1dmT1hxTWlHUWdfdkZLSnVHZ2lmRG9FOU9ndE9Va1YzUGs3ZEZPMDR3R3RXMWdQV09HNUxDaXF0U1VKeEo0R0JiUTRKWTNJTXVlVHB5MHc0ZVJnaGhNVnpaczNJa25qekh4WEtEbjVMQWdXSFNXSzdWYU9PX3cyUFdQVDBNU2lhQi1vQTNUSl9kUFBIZnBrOS1KZmlVM0NVbHNZOXVmRnZGWXRYSVc0M1JTQXZWcVRYRlRDR1FjZw?oc=5",
+      "published_at": "2026-12-20T10:25:07-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "9475faa9ad7664e1bf0f",
+      "title": "Piura y Tumbes: vacunan contra el dengue a más de 3500 efectivos de las Fuerzas Armadas - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVXlERVl4UXc3Zm5fLUFCUnNEWXl3Q3dVZGpIaC1ILXN6VFdDanVIaW41U0JuUnBwdENpc1p5NEZVMFYtTGItWmlEMGlBVzdPaUpKZncxWkJJdG9LQ3o0M0FfNGZ2NXo2VGpURzdXYWdDaUVyOGk4MlpRSHVyTEtrQlhwZ3NiU2xBTlNoY0JVVkdIN1NBMzN6czVudmtRb3EwX1V1UF8xam0zNFNDa3c3eWxPWVhVel9wVjVPdUZGYw?oc=5",
+      "published_at": "2026-12-20T10:10:00-05:00",
+      "region": "Tumbes",
+      "category": "noticia",
+      "source": "tvperu.gob.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "b99bda86bf26d36ca3ef",
+      "title": "Minsa en Acción y Minsa Construye: cinco preguntas sobre la reorganización de Salud y qué implica para Huánuco - Tu Diario Huánuco",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1hMQnV4eFByU3BNSmx4ajZTNDI2Q1hIS1BvbzkyTDhISVZTemZENGxBTGtiRXhiZnA0SHgtX3hBZXpaVTRRUTJtT0cyNHhabnRsUzBmWk9WbEZBUmhERVd1cXZwNzh2OUdQeTVVVl9NWThrZVhtRmJpRHVZZzlJVHlKTFdpa0pOYm5DVzg4LUR1aTFlb19iMGVqczc?oc=5",
+      "published_at": "2026-12-20T08:34:19-05:00",
+      "region": "Huánuco",
+      "category": "noticia",
+      "source": "Tu Diario Huánuco",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "50db09b2f0614b0126d4",
+      "title": "Dengue: más de 167 000 pacientes recibieron el alta médica en el país - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlBnUGxPZTk2dFEtNFRCMTJSME00UEs1WEFBQ2U5bmMwS0lRZ2JWa3JLLUMtR3BIakxKZEFUUldHTERBLUFpdWZ5bUpjR1dUNUxMNEF1VnVGdmNESVhkTTIyUTdSLXdoVGl4QlVSX0E1bWV0QzJLcDh4b3dIbnNjN091eVZvSTMtWGRWMDZibWI4eF9iM3BpdWgzNUVHVGpRaHpGVEZqWkJxeUF6czljWUJB?oc=5",
+      "published_at": "2026-12-20T07:47:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "tvperu.gob.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "bac6df48b3390973b514",
+      "title": "Mindef: Más de 3,500 efectivos de las FF. AA. vacunados contra el dengue en Piura y Tumbes - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOFFabkFSa2Y5R0lQMW9ad0tSTGd0RjlFNzlnNVpBWlB5ZEdNMVVzMGJYUllET2dpa05uQ2s4Y0pmdkpUQmZrNjFQbk44Mjhaekp1WkwzLXlSLTV3cDBnZmpqN29BNUk1Skdod3hIaDZ3UWNMdzg0Vm02U2lyTVZRVURmVElvdHljcUZ3N01XeW1VVndKRTdzYzBNU2JoSWhDZUtWNnNrZkZRa2M0Vlc4VUNyaVQ5alRQOHlNdmJB?oc=5",
+      "published_at": "2026-12-20T07:29:00-05:00",
+      "region": "Tumbes",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "23ee07344a57bc456836",
+      "title": "Obstetras y cuerpo médico se reúnen con gerente de EsSalud Ica para fortalecer atención - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX3l3Z1VxaGtOU180TFFnUTUtMGtpMWd4Y3ZBT2dGd0twWjhBLXAwY0tNVHIzT1p0SlBKQ2RrUTdkOGpmZkhlNjVIc3NIck91dDRSYjVna092Y3AxRUp6NktQMDJiVDBQaVlweWl4bGlHRWliUTEycV9GU0xIZmJwREY3cUNxVW5MX3Y1WGlHZmVrNlNDQ0pUaDB5SVplSEJxa1NYTXVfZDRtdFh3dVhCWl9veUhDSVZPOFAwOF83RndveWRQS2kwUHNZMWrSAeABQVVfeXFMTUdUM3Y1UEdWWnNIaWZMRG1aODIyUkhGcE9jLWZMSnhuVm1yVlBvUENUOGlCYTdRcWJUV2VDRFRVa25hNWMxcXg4d0tEb1dwcG5LTE13LWNGNVZPdDl4Wlc5a0V3SjBob0k3LWxid2pOWDV4WGk3OEl2ZDV2LUxoREtTa3BEWHFlS1ZNcWNQT0lXaEdjQm1aZmZrLUY5QzFDdE9GRWVLb1MxNHlZVFltLVY3bVc1dUFPWExkZzUyWElFREZyVmczMmlid3Qzbm1DTHBnbC12RjhYcl9VUXl5Q3Y?oc=5",
+      "published_at": "2026-12-20T06:56:00-05:00",
+      "region": "Ica",
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "1ae0feb6bc0c5f6b6dc3",
+      "title": "🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | Desde Piura, se registró una nueva víctima mortal de dengue. Un niño de 8 años falleció producto de la enfermedad.\n\n📻 95.5 FM \n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWHdEdjc3TTdBOWJWTS1sVzE5LUEzUkY0R1Ria1kzT0VhaktuUVZkTl9Ma2dsbWNnSFZ5ZEo5ZEQyTWZIdkdyVTFJT05wazBHVzFXeXlaZFBpZEYxcFNkb1RMaHp6MGJ0bzI4Vk94RFIwOW01T3M4bFpteFV3S1VtTlBxek54ZnZaNzBEdHRzQ1h5T2RtY1RpbmRLUzkzcVkzTHY4Vzk0alZMM0xNbjFMN2Z0Qk16YjV3QzZ1TlBpUzJLcFlNcTVOaDE1SDBFN3hSODZmQ1l1NjJqT3RWcnVmal9vaVl4bDZrNGJWRDBLcHNaQVZqV1hJcDBR?oc=5",
+      "published_at": "2026-12-20T06:34:43-05:00",
+      "region": "Piura",
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "79aaadf80b1920ffe0aa",
+      "title": "Dengue en Perú: ya son 215 fallecidos y Lambayeque concentra una de cada tres muertes - Reina de la Selva",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjVlTlktYUhhZjdKT2lTNTNhbURlSnBBQm5MZnZHR3RtckZzNTRwMTI0LUJDeDV3UlJ0WkxMcmIxZW5rd0tGQ3hERjdHV254OVhlNHlYN2FIaW9pZUFHdTh0NVFQZmZQNW9DVmtPZjU2c1o5SVRKUERmWUJtb2htZXFRb2ExM3lGME1CVnpqVFc2MFJPY0xzVDE3MEhyXzh1cGN4b29xLVFRS1Y2WExoUg?oc=5",
+      "published_at": "2026-12-20T06:18:25-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "Reina de la Selva",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    }
+  ]
+}
