@@ -1,23 +1,230 @@
 {
   "date": "2026-12-22",
-  "checked_at": "2026-12-22T19:21:30.605525+00:00",
-  "status": "partial",
+  "checked_at": "2026-12-22T23:49:40.081606+00:00",
+  "status": "success",
   "coverage": "unverified_rss_discovery",
-  "sources_checked": 25,
+  "sources_checked": 27,
   "sources_total": 27,
-  "errors": [
-    {
-      "feed": "Amazonas",
-      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Amazonas%22+salud+OR+%22Amazonas%22+dengue+OR+%22Amazonas%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
-    },
-    {
-      "feed": "Tacna",
-      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Tacna%22+salud+OR+%22Tacna%22+dengue+OR+%22Tacna%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
-    }
-  ],
-  "candidate_count": 64,
+  "errors": [],
+  "candidate_count": 98,
   "review_status": "automatically_filtered_unverified",
   "items": [
+    {
+      "id": "8596bec270abc3d87f98",
+      "title": "Contraloría evalúa servicio de control a la recepción del Hospital Antonio Lorena de Cusco - Pachamama Radio",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQek5jWUdNUzVJYmgweF9iMlVGemhLTXlOSzE3SUo4Y0QzbFBCN0I0ZlZTVUo4R3NuUWg4d0cxWFpfV3dhSzUtaXNKckE0YklUYUdJTDM2UkVqVEJfY3lmMVM0d01MVEUyOVlNTElVQmIwSk5XLVNubi1pMi1kRE5UcEs2dDh0YmJLSFVfTDhrRm0xZTR5NHNwZFgyLVE0blg2dWZnbDJxMmZ5UjAzMjhBS1BRUmVoaGhkbFE?oc=5",
+      "published_at": "2026-12-22T18:41:21-05:00",
+      "region": "Cusco",
+      "category": "noticia",
+      "source": "Pachamama Radio",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "28055633255da467ea3e",
+      "title": "EL PERÚ ENFRENTA UNA CONDICIÓN EPIDÉMICA DE DENGUE CON CASI 200 MIL PACIENTES AFECTADOS ANTES DE FIN DE AÑO - RCR Peru",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHhHRE8xQUp3M25mbWJHSDNCczJHb2M4OUo0dGFRTC1pYzJvTFVYNzRDQ0Y2VUNkVzRFUC1IT1dnRC1xUWxOYl9DVEJmMVUtVFJYeV9lSHduQk9qV2EzLVdFUWlCM3llVlM0RF8xeWdFcldRV0dBcXhGU2V0MG5jdDhYRzNzdERVOGZ1SS1yN3N5c0VuS1R6dTY3ZlY4OHZvRGtIWmt4NzEtVFQzbVp1bTRnSnhxRTR4LXI5d3l0X0xFY2hhOHg5TUZ0dnA?oc=5",
+      "published_at": "2026-12-22T18:29:33-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "RCR Peru",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "5f53471288ba55ecc69a",
+      "title": "🔴🔵 Un segundo lote de 350 mil vacunas contra el dengue llegó al Perú este martes 22 de diciembre, para ampliar la campaña de inmunización y proteger a más personas frente al avance de la enfermedad.\n\n🌐Más información en: https://www.exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVW9BR0FHM3ZZVjBBRDZHZ3pPWGpla1M4R3R5WjZLa2pZS0xDeXI0MUZmeDNicEs1ZHFSYVMxOUFjUF9tR3RQbE5nWDdjbUxpa2NxdjNUaGw4VGJUa3JHS19nMFJkc0JMMmliUUQ3OXNqWDZxR1RYajlGMi10a1ctQU9McS1uaV9IT0hqYzlXMDFfMTVMNlJyQVYtbEwydGw1VExuellSRl9Xd0Z1b05Sdk1aeWlxWmVRazN6NWlLVDgySjZiX3JhXzBhQzBGTkVwckVHT051LVB1M3FtTkQxV29IUVlXN3pHQ0U0?oc=5",
+      "published_at": "2026-12-22T18:28:19-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "c4d3292391f4a73b9055",
+      "title": "El jueves 24 inicia vacunación contra dengue en todo Lima y Callao, ¿dónde acudir? - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYjNOZldaSDVvRjlqcXBBRi1fbDBiWmMtREFuMm40MnktTktvRUZQTldNQ0FrRDYwXy1kWG1nOE1zdVY0OVFuLXZBeXVpR1ROU1BtbkhENkgya3k5MGpodEdUeHBjenMyTWg0SEVRdHNXYmQ2SFcwX3ZURjNTQ054YnZsYmdYdF9SRzliT1RuX2IxbzViY2hwZ04zNFk0WnN3OE1YWHhDSkh3amFwVFBoTlRrRlNYWWtxWnJ2d3ZXNGg?oc=5",
+      "published_at": "2026-12-22T17:44:01-05:00",
+      "region": "Callao",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "805576c3d85514288852",
+      "title": "EsSalud distribuirá repelentes gratuitos contra el dengue y prevé elaborar 35 mil unidades en el Rebagliati - Canal N",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWi1XWmdfUDdxOVJITVBKa1FZZDhFakNnMC1lYWtMRFJ5QVBFdDQ3dW1qdG42YncxS1VjM0puMzVaUzlFZWtaTWcyMTZpSnk2c1lyNGdwU210c202WFRKNTItQ09oejZsSmtWeXJFZWJYdXk2Y0E3Ul84akk1OFBOc0pNUjRFSngxa1E2X1J2Z2oyN0xDdGc?oc=5",
+      "published_at": "2026-12-22T17:07:30-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Canal N",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "750b1f4d908fa528d047",
+      "title": "🔴🔵 😅 Para protegerlo contra el dengue. Comerciantes peruanos innovan con nacimientos con mosquitero y, según indican, busca proteger al niños Jesús. El novedoso producto se ofrece en un contexto de incremento de casos de esta enfermedad a nivel nacional.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n 🌐http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbVU1ME4yWktmQzQwOHRpSEJzaF9xU0o0SElFdVdXckRlaFNSc21jaXlDQW02c1VaVjNHYXJtb1ZvdkdINy1wSGNJNE1UTUNFc0Rma0xERjZCV203OVV2bXd0a2xfZ2E3Wkdjc2UzQUlZZTMtb3VVTmd1XzRrbkhwNVM2b3piV28tWmhpeEdYbWNScDdLQWhjTDNveXV5NjVEMXFhOGdmMUNUaHJzUFliWlhyLVZ4VGlkLTFkNzZubGtrbGhoTi13cFQ3V3hmRmRrckRVWE50RjJQUWJLaUNn?oc=5",
+      "published_at": "2026-12-22T16:51:10-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "c0f86ef84e87e189cb3c",
+      "title": "Contraloría alista control a recepción del Hospital Antonio Lorena del Cusco - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZU5nYUJHVmtXeUFiMnU5RkRRTjR1ajNIYXlFcFBnQWZBaDBMdGMtMXBWcHRpZ3FtQmttV1RIOHZfX3JjaEFvUHpmMnBCWUV5ZkZOaHU4Y2VoZWNMbmEtVnNPdi01aTJuLTFDOUpVMG9SOXRndlN0OUVEdElQVnBkeXZXdklNdHVKYTZnUE1fQVk2MnUxVEF4UGxQc3dnUVdlM2NfYWswVXo5azlCbHllLVo1Wnl4YkstekJQR0hsd3A?oc=5",
+      "published_at": "2026-12-22T16:41:00-05:00",
+      "region": "Cusco",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "f109f0d5915025dd5011",
+      "title": "Senamhi alerta lluvias y descargas eléctricas en Ayacucho - Gaceta Perú TV",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRFJlbHUxbTZwekJ4RjJJSkY0SDlHM1ZiVGV6YklULVhKYTVHcnVUWkUydlduemdCZHpVeFB5NHFWdXlDMWdMWmgtcFRfTTVlV2lGdWNUdGczcGVmaEVjM0JiNDh6WFJvSkk3VzlLN2xjSmFybWYyVU5VWndNTmk4QktXUmNscXlPWXNUTmdLRDdFSUhCcElJWFhR?oc=5",
+      "published_at": "2026-12-22T16:22:40-05:00",
+      "region": "Ayacucho",
+      "category": "noticia",
+      "source": "Gaceta Perú TV",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "87073524584921e69e94",
+      "title": "Enfermeras del Minsa denuncian colapso en hospitales de Lima por falta de insumos y camas ante el incremento de dengue - El Comercio Perú",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSGVoOWxBRjVoeXByUlVGejVhUTVneXBpNlVYdDJHQVR4cDJJSFA0aThibURhQXZsYkxzc3F2Vjd1ckpRZ2pWUEl4eldHZHVueWlWVG4wUFR0bnJLWEdjSlNvcXcxTGF2dFp1ZG05c0VqWG8zYWMwLWZMUjlOU044SnlpZjZwYkxhUlpxMFFXeHRkdjh3amYydlJXalBkUjl2UVdqTHQ1UzBEeHpORVpXdEpmMlJ0UHo1WHVmMmQ0ekhyd1VxNFY1aU5BNlVHeF95d25kZjgzd21CZW96aHM5N0NJWV9Jc3VNMUdaN2NmZmtVOTVaMmlSLXBNSGxBcDDSAZMCQVVfeXFMTjdTLVgtWnNUNnk5NlFoWTltZTZ0Zm1HQWp4YlJJdWRveEVmUUQwd2ZpUnRwVGlpN3BINU9ObHUwWWhPRVg5b1JqLUhoZV9QYjV2UngtUGVDZENpZWd2SXFFR1FBYXlTVERYa3lrNUEwcFZUTlpiNkxudlF1azdrTUNRVmZtMXdmRHBHUnNKODJLZzVDdzV4WVZnVUlPRWlwVmtxRW9QYmpVLUpGanFMQXViZVNPU21hRWtUMXJIbjVlWXZteUF2alQwaU9Ja1pmQnRlSnQxOGk3N0pEd2xMMFAzVVpwLXl4b1lTd0xJWVl3dnRrdmVPT3hnNVMySU1LU2xJcGo0ZzlDOTR0eHV3aEN4NG8?oc=5",
+      "published_at": "2026-12-22T16:11:07-05:00",
+      "region": "Lima",
+      "category": "noticia",
+      "source": "El Comercio Perú",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "d30214543499c08c25d5",
+      "title": "OPS refuerza conocimientos del personal de salud de Perú en torno al calor extremo - Pan American Health Organization (PAHO)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQXJWelpKNjBDTi1lTjZUaGk1c3hoenpqNml5QjNHSUdCbmhqQkJjM0t1ampBSTRlRmVVLWdNMjhYdGYxSktJano1V0luWklIM2NodG9DTmRFRVlhOVRpTUN0ZDc3QzlYQkJMTVJTeHpsd09abjRMQkVEN3ZscUdFRF9jcFVQYnRDeXRJeXdoeDE5bUtDdk0yUGlTUzNlRlhkOTZ1RXRJSDFXcmpNRmVZUVlwdw?oc=5",
+      "published_at": "2026-12-22T15:59:41-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Pan American Health Organization (PAHO)",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "1b0adfe033b9c0611426",
+      "title": "Chiclayo: obstetra de 35 años muere por dengue tras presentar falla multiorgánica - Perú 21",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdW12dVYzWXBFMVZCSGxiTkFmWEtCRFprYW4yd2VWRmNIOW9HWTk1TEpTbFA0clF5TlNybDRFZS13LU4zS29Yd2F6QVhNMzk1S1lfWVl6Y21UY3NwUGJEbGIwMmt3NHEyODIydGdsMlV0dy0wdVFsWUszQ05NQkJmQjJQRW1PbWhkeUlUSk9XX3ctRFZZc3lRUnFuU1JLRGJyLUtZ?oc=5",
+      "published_at": "2026-12-22T15:54:28-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Perú 21",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "d6165b5c47c108b62f5b",
+      "title": "Una gestante de siete meses y su bebé murieron por dengue en Tumbes: familia denuncia demoras en el diagnóstico y falta de insumos médicos - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNNm5VYlhwMXVwTUtweTFNSnVhM0dUaHRKenJ3U1ZFMlhrOHNlaTBUMDEwTTIyNl9yZEFUV21HU09jMzIzcm0tcjNfMVVvTnpBbkZaWXJXblRTX2dGZ0czZFBvc2x1aWFNcmhkbTNGQWxiZGdBRzlNWGFaemMzd1F3RE5sMmZyWENMWkpBZnlrTHdhUzFOVmthcGp5SDJPWUZHb2tSSjV4VTF1SkZRLTdNZWRGaFpPNVEyZnVKeldpd2w3b3Joc3lNczdPN1VpUEtBYlRwVGdGMERvMjdyT0tGb0lQVl9YYUFNMElHRk9TNFBaRTNBNE4xVXlNS2ViRXQtWEh5UzVzVld6UdIBpAJBVV95cUxNZ1hKWVpUSHZiWEk2ckw1U2hiMExtOFJycFV1M2hLWmEzdnhFb0lCNWloQnNhTHZWV3RPZUdtUFFLeUJTVjQxR081dDUxTFJYS2w4TG1rdFRLcEZ5T3FjaU9iQ0pfVkFnYjVJTlNjTy1CaDNmbERnQ1l5NERMd216ZEI2SGNjSGJyb1ptV1V4bmhPUld1WHZqdjd1ektGXzFYTkpiRHJ1ZnVuSXVzR2RMS0pWeFNWNElBc2VMTzE2dGMwcm5WYVVHbVdJSzVKMTA3ODI3N29uMkxHMUhjMjVDZXVabHhMMEZoVXAwdGh5NWV2bkplQjRZT3Nrb2lrdzBWNXNxX3J3QlhPUWJ2Mi1SX0w5WHljRWdrSXpJeEJ4N0xyMlVp?oc=5",
+      "published_at": "2026-12-22T15:42:00-05:00",
+      "region": "Tumbes",
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "981a8f7e331cb9af0d18",
+      "title": "Obstetra de 35 años fallece por dengue en Chiclayo: es la segunda profesional de salud que muere en menos de 24 horas - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSktXQmJrc0xUSkdCdUcyUmpIdjVweUstTk9WLVZBak44S252UzZtMUJ2NWlwOUJLNFYzOXBYV1FjcW9LY0xPTGpCU3VfUko3ME00UDdkZDVMa3B0UzFUalY4WXNaTE5FUk9iUDFadnhQRnJzVHVqc0xhb1BHV3d6TjVoaEJDZHZTLVk5LVVuRk40SU9vOUJoNGpSOXVTMmlDOVVrRVNjaU5GT2JNTHpDLWZsc09LWHVsQnl3WGo1cmpJdXhWdmNVMzNESEE5NGdxMU43Y1E1UDRyYVM5cTFtTXVxTjk0VFRqX2Z6WVRR0gGIAkFVX3lxTE5PVzNmRGh1SWtmSWszaGduNDl1c2p5bGM1Z1pVUkZlSlFId0xWQkxkd3F3SWhoY0R5TFkwQkpxbjd6TWRIM3RheFNreE5wNV82bUhLRzJobko3QmhmM2VvbVdoZ1NjUk1hYXBnQVV5cjgwUENrcWx6WTdvaTNvOVZIc1VCcXpEVUJIdktkSFZobWszRDU2LW5EdkczaXN5Y3ZTWFo1blFjUGFicTQ1Z3ZiR1lCV0xDUmpxT0QzQmRFbmlBOWFvYUktbVRHWWlXbEh5QnNyckN4bUhPUkFYc2M4SVV1ZVpCRHM5elpUdHpia0ZFMGQ5SWtYWDJXZGRQLXZYTUxhbnN2bQ?oc=5",
+      "published_at": "2026-12-22T15:28:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "92aa05e7aaecd73f8770",
+      "title": "Fallece por dengue una obstetra en Lambayeque - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVDRORFl2TGFqUnBuVmRaVE95M3NkRXRNbDE1cUUtOTZoSTI3cldMeU1rM21zTFdkMzZpR0hqSGswaUNtVGhQMXlTcExkdjdvUnZPU1d3RWtQQ3YzbmtjcVl5U3BEbkp3cVYwU2RGY254M1FKaERIa3laN3ZicXJyNGZjS3hVX1hhaVBrNTRmdk5sQ29xQm9ON1JqblM?oc=5",
+      "published_at": "2026-12-22T15:12:38-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "1c95edd38c4e3d8edb58",
+      "title": "Lambayeque registra segunda muerte de un profesional de salud por dengue - RPP Noticias",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcWEzdGRIOFpsdzlzcTFjVkd3enRHbVJxWU56M1FlNHVldDdZNWVRamo3SGRlVlI3NzA5bEtfV0VoS1A3c0dXcjVVR2RlTW1BXzV4ZkU3d0VCVkRXZHNpck9Xb1VLTU43T0FuVjVkRXBldHFoRnh6c3BhWW15U1gxZlhLbmRGRnB4aDdXa0JQZmpwUWZCZ29ZZW5qdU1sd1FZeG5aNlBGZUQ3ejR0VjVIVmVYb0RPWWlLTzJ5cXlZZUd5LW9xc1J2aDdR?oc=5",
+      "published_at": "2026-12-22T14:43:38-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "RPP Noticias",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "7bbd3313473b98e246f5",
+      "title": "Vacuna contra el dengue en Lima: revisa la lista de centros habilitados por distrito y desde cuándo podrás inmunizarte gratis - El Comercio Perú",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQkU1QUFmeDUyellhR1IxdXRLZ3dmNTV4Q3NIbUJKNUVMajA4YmVnVzJ1by1VZFNseXdGWHNYT2VxSDl5TUppQWdPUDJXN0VzenUzTl9PdEhOQURkMC1majJnY2MxUk9XTGpzM3R4Smh1Z0xFeTAwVnBta2hwR3hYM1lrRm5NRkFrSlhyU3dPVmJjc1BZR0JmVWhfbF9OZWkwS0Y2MnBkZHZkdkw1cjZ2RVhrMHpuVmJfVGdNUUpTTTdFZTZrdVVGUFYwdGpSWWNxQWdVNERTVHJlamlnRzVrOTJ2Q3ZpMGtENGI1cGtodGMxU2tKdzVZdy0zMDhNa0lSMDQ0cUp1TWfSAZwCQVVfeXFMT3d4RGRwbHB3a1NGVE5nc1FoRHFIQTZ2dXc2S1dOZVpISDg4TmxFcmlud3pCNVh2QWJHMTRrWDFfVVh2M3YxblBESlhBQWdRN0pOUU5IQ0trSGgxZFVZZXFTQ3BSd054MkZrVnlSZGF4SXdscFE5R0YzSFFrajBsSDIxWXhsM2dxdFNSamJZdkt0TDdfcExnOG9qRjFGTEZ3MFNaWWNhMHd5ZmJvWFIyZnl4LU80R0ZPOFpPbkYwOHFiY0JJNnM3a0E3aXpyS0RtNVdRa1phV0ttaUoyVXhxTE9tVV95aWFYcUl6bDdZWHIxZjVxdU9ZRVBub2lwRXNyU3NmZ0tlOE5EcVM3eFNRZml5UFFkbG9udjZZNS0?oc=5",
+      "published_at": "2026-12-22T14:33:04-05:00",
+      "region": "Lima",
+      "category": "noticia",
+      "source": "El Comercio Perú",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "851b8b0f8f122acb5bb8",
+      "title": "🔴🔵En diálogo con Exitosa, María Sofía Cuba, viceministra de Salud Pública del Minsa, respondió a la alerta por el posible bajo stock de paracetamol ante el incremento de casos de dengue. La funcionaria aseguró que cuentan con una organización para garantizar el abastecimiento y evitar que falte este medicamento.\n\n🌐Más información en: https://www.exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUVFFRnhQS0Q0M1lCanpZeEVBeERVVndkLWx3QWhjdG9rN1VfbzFlc3BzcExuMmpQb1JHSDgyRmhPNXIteUc2d0hHUTN3UnBoMUdLZnBxVnRIT3N3WGoxbURGalFVV2d2M2c0TWUwNkFSX2MxcVB6ZUo4SF9OWV9jSlMzX2RTQ1BJeU90Y1RNSVF2SGY4UmRacFNVLTNONHg3bUZyTVBlWFhlVVpwZ1NGTmtXcmE5TjNfTXVKNTIyTjNfX2RESEcyQng3OHVzNktWbmJuTWl6cjY4SnpQQXY1V3dnMy1td0NTclRqY0pfaDJ2MmpaZEVLcWl3?oc=5",
+      "published_at": "2026-12-22T14:23:28-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a6d74ef8048cdb7198bf",
+      "title": "Alertan falta de preparación en hospitales de Nasca y Palpa ante posible aumento del dengue - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdkNBY0VUc1RlR2dVLTBRTHllcHFOdm5ZcVVRTFk5MDNSd1J2QkpjY21GYzlvTzYxQnIxUlNEWGs3ZDNKRm1QTjc2cUpiOTI1V2xiWGhXLWhWSzE2OGhZMHY2TXcyQUUyLVJvUnBwTlVvNEZvd3BMWGlBdktIVV9EYkhFZV83ZnlicE9LNzhHWWgxZHZkckE1U3ZwWk9GOFZjTVdBTDBpR1pZMjFMSUxvdHpad19ManFkZWV3Nnd2N2VLTGt6bVcxSTctOHhaS2Ffd1HSAeYBQVVfeXFMTmZRVFE2eDVYRHptRHhLWGFJZFFjblEtU2ZfZDVsNGxnWmpSSXNDT3ZoWWV6Q0xrdlpFQ09wMmRVOFcyYmxlZVltUHRXQTJNWGs1SFZNNzM5NVdJQi1jM3lIOHkwWkxESzBpQUlFdkRCUXhnTEdwcy1BZnBWN0dKcExwRGE1aTYyLWF0S0VHRTV5WDdObGdJN1JOOVhxTDBZZDdNN21KUURXS1RCRFZtR0JHVjFyZGpuUGxaMUQtTGhtT0RMN190OVFvRkhqZ242VzYtMDE1dWFwa0d4aFpWN0p6eUlMOWc?oc=5",
+      "published_at": "2026-12-22T13:53:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
     {
       "id": "dc67a8463afb48d39283",
       "title": "Fallece el primer médico por dengue en Perú en plena emergencia sanitaria nacional - UDG TV",
@@ -31,13 +238,13 @@
       "summary": ""
     },
     {
-      "id": "9b9bbd56d1d37500c5b9",
-      "title": "Dengue en Perú: Colegio Médico advierte fallas en la prevención y exige reforzar la atención - Perú 21",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTZkQUlOTXZoVTc4ak16YmxOMDRqeUctTUdzTUN1VDNNUVU3TmxKSXU2aHNWdS11bEJ0eVI1TVFfb3hlRzZzMG11SDE2d2xERmhTc3Zpa1I4YkEyVFJGUy1GbmNIOHFucXBjNEdPR1RUbG1lQkZzM1g0bVJqSW9MYWFNOU1lYnc0eVBVS2VyZ095R2c?oc=5",
-      "published_at": "2026-12-22T13:25:03-05:00",
+      "id": "90ccd731aa9fa1c4a202",
+      "title": "“La fiebre baja unas horas y vuelve”: toda una familia se contagió de dengue y pide ayuda en Independencia - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSnFGNVNMYWRSZUw2TUJNczdheUE0eFBhSk9tLUtMRHB2MTIxb2R4Q3VoZzJGblhDZ3JrMlgzajJBdTUzUnkwSWNhcklFTmwtRExNdHl6RlNWTVYxTVlia0Itc1NCWlJDTGNYMDJ6SE9iaVpJRHhnVnRUZkJXWVBPZ2czdk0yLTc5ckZ6NTFWaEV0cUJWQ3pPOF95WVd6VURxeUc1cWVJWXhhaElpbjl5bXM2SzFBWUdKdFVTcnM4bmRHdm1BRG9HTVRlSkwwWnhQenJGRnNNUTlYc0RC0gH3AUFVX3lxTE1pdmd2ZWJScjBweUFHQWtGUzJfN3p1aW9HZWEyM0p5Z1ZRaml2Z1QwNGkzSjRXb29ZdVAzSFAwWjhDaVRqTWVVb092VFl5Q1RLVjhaQmNoakh5UFJvRTlQMkpxMjVUcTExdXVNUC1CS2IyLTJva254MVlzRndVLWhiUXg4MFFqZHhMelNIeS05RUUxS1NrWGJEeHNhX3JJak4tVU5PUnFjMjZPZTRTY05kQy1PU3NENzFNdmZuVEdaZE45aWEyczJPaEVYX0lvUDdacjVTUnhjcWtrVkhhVXdKeUxrbHN6YlBBbEhkbE9ybnhpVGZubUk?oc=5",
+      "published_at": "2026-12-22T13:27:00-05:00",
       "region": null,
       "category": "noticia",
-      "source": "Perú 21",
+      "source": "Infobae",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -50,18 +257,6 @@
       "region": "Callao",
       "category": "noticia",
       "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "33a47f3011774b1ddaf7",
-      "title": "Perú recibe 350 mil vacunas contra el dengue en medio del aumento de contagios y muertes - Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByNlBTLS1ncldtY1poNDZZaUdPRzFZaHE3VjFOWExxc1ZDVFlYeE5wc2Q2SVIybElLbXNr?oc=5",
-      "published_at": "2026-12-22T13:02:38-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Howl.link",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -103,30 +298,6 @@
       "summary": ""
     },
     {
-      "id": "238257246bdb56b269be",
-      "title": "🔴🔵 Un segundo lote de 350 mil vacunas contra el dengue llegó al Perú este martes 22 de diciembre, para ampliar la campaña de inmunización y proteger a más personas frente al avance de la enfermedad.\n\n🌐Más información en: https://www.exitosanoticias.pe - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeHAzejVucHY2SUJVbEpOUEhyLUNWODB0VmhmOVU5aDQyVnZQZUxPcWpKdDE5VV84X1ZlWmhmNFpqaEl3Y2U3RWc3YzdMVFdwY3dsdjNEVXZ1Wl9iYlQyYUY1SlRGOG4zUHFiQ1Q2cVFWcUhaa1JLdUF1a3dJYWhrTTI1cjF0aGMzWmtGQ0RUdjFpOGNCSHNHODhOamNtbVNMUFdQcWVRd00wM0Q5SHhTOFRzb0RlbXhnc3djZHV4SEF3ZDJIVUkydi1VcjVLaWJka082NlZZQTRUcy16NzNzVnVNa3ZHTUlHRHhxOA?oc=5",
-      "published_at": "2026-12-22T12:37:21-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "9b3bb51532ac4152f0bd",
-      "title": "🔴🔵🚨 #AHORA | Un segundo lote de 350 mil vacunas contra el dengue llegó al Perú a través del Callao para ampliar la campaña de inmunización y proteger a más personas frente al avance de la enfermedad.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaDRIMEJYV0RDN3B4bXNRQno3bkJsYlhOV2FrR1FyYkk1Y0NDeFVzY1Q3eHMtc3dld3pSMTc3VUxhS3Q5WURpYkVTNmM0cGNkNnBYN01HU3Ewc2JiaG0xb29uN3RWREFUbHM3WVRNQWxNQ0p0eldYNnFId3VOeUlQSTI0dUZDazMyVWdvTldxeGtfRXlFUGlwVW1pV01rVHhEYW1JaVlGTXFCNkdkX3RUYWwtblhJT0lzQ1JueVhfTzhlSktQbi13SVZOejVVTlVRM3BwMW5xRUFqZ0pUZ1BrM3pCZUZSRmQzaXVVRndfMWRFOUU?oc=5",
-      "published_at": "2026-12-22T12:04:05-05:00",
-      "region": "Callao",
-      "category": "noticia",
-      "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "3e98a93a2adc43526fe8",
       "title": "Piura: piden ayuda para trasladar a paciente con insuficiencia renal al Hospital Santa Rosa - RPP Noticias",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTm9xeWxJd1JETTAyWlpEWHRRb2N2VjZCaWdzLW04RXZfMm9BQmpLWW5PMVlHZkFYUjBiLVluNUZwT0l2V0ZPRDdGYUVPV0JZaHB2UWhhWEwwRG5QWmRGYS1KQWI5SEhaWVEyRUcyNndsNUhJYTFranFRaEZvNElkYWRSdDY1NXhFYTEtM0pLMVBrQ1ByN0JVNjl6TmJRbFZrWWNHOGtUaFFsQnhIMERmT21vTF93ZEVyem5acFVFMVQ3TGtSVkJubzRGdFBQaFItN3ExMEhuek9GTjBRUndlZ0Zraw?oc=5",
@@ -151,18 +322,6 @@
       "summary": ""
     },
     {
-      "id": "c4d3292391f4a73b9055",
-      "title": "El jueves 24 inicia vacunación contra dengue en todo Lima y Callao, ¿dónde acudir? - Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYjNOZldaSDVvRjlqcXBBRi1fbDBiWmMtREFuMm40MnktTktvRUZQTldNQ0FrRDYwXy1kWG1nOE1zdVY0OVFuLXZBeXVpR1ROU1BtbkhENkgya3k5MGpodEdUeHBjenMyTWg0SEVRdHNXYmQ2SFcwX3ZURjNTQ054YnZsYmdYdF9SRzliT1RuX2IxbzViY2hwZ04zNFk0WnN3OE1YWHhDSkh3amFwVFBoTlRrRlNYWWtxWnJ2d3ZXNGg?oc=5",
-      "published_at": "2026-12-22T11:46:07-05:00",
-      "region": "Callao",
-      "category": "noticia",
-      "source": "Agencia Andina",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "2c4cbd08453f8e811925",
       "title": "CASOS DE DENGUE EN CAJAMARCA PASAN DE APROXIMADAMENTE 1,400 CASOS LA SEMANA PASADA A 1,887 CASOS REPORTADOS A LA FECHA - RCR Peru",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa1hNTUlMbTZxUFB2VUJheGdNc2FFVUhxQ3hvMGc2Ry1NbExhRzRJQ2xtUnhtVmVMNG1RTE9rVmpCM0FEcDMzZDZTVTdzZTZaQ2xsME1RbHVfQUNoMkhpeDRMWWp1UHJodFMtWHB3NE5FSzVzcVJMM3ZmbnBPUEhmYXZlQ2JjUHcxVng3dGxDMUppNWhoeDdCNm9lWEk0RGo2OVB0WDljblB2Vnl6aG5Fc0ZYdkw5d18waHpkVmd0RW9JNHBNbEdnZFNKNU80cjNLR2JGOGtiNUw?oc=5",
@@ -175,10 +334,10 @@
       "summary": ""
     },
     {
-      "id": "c6b579b3ec89165123c7",
-      "title": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, María Sofía Cuba, viceministra de Salud Pública del Minsa, respondió a la alerta por el posible bajo stock de paracetamol ante el incremento de casos de dengue. La funcionaria aseguró que cuentan con una organización para garantizar el abastecimiento y evitar que falte este medicamento.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐http://exitosanoticias.pe - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQSzVHcjZ3LXdjUWZhS0pKcEcwcVhfMENjdXNSSjhaYVZROFgtTjNzcV9MY1VmOHJ4ZUhYSWRaVmxsZ2N3VG8tQ3ZzSmtuY01kNE15Yk8zd3hqQnM2ZnR3OVhFcnRNRlJFYVN3UnZUNmhnTGh6RktKV2lsZlkxX2dDTWJtLWxrbmlVZkM5cjE5T0NQR0lLLTVhWGdsMzRDVDloUVJlYmIyVEcxeEM3NWhYX1JkeWRfUWRvWlc3ckJQUlByS1VHNVlrNFE1TW9fS1BOWjBnV01iaFNrZWRtVmZYYjJaSWR0WWNVVXFYQ3NLVHNkajhUSXRkelpac3BJYlRnYlRiV091VUNBZnhlMUt5ZE1jMkg?oc=5",
-      "published_at": "2026-12-22T11:14:42-05:00",
+      "id": "cadad0ecc3ba5eaa27e3",
+      "title": "🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, María Sofía Cuba, viceministra de Salud Pública del Minsa, anunció que se habilitarán hasta 8 mil camas para atender a pacientes con dengue ante el incremento de casos. La funcionaria aseguró que se reforzará la capacidad de las Unidades de Vigilancia Clínica (UVICLIN) para evitar un déficit de camas.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYk9Pdlp4Z0U1ZUVpakdoMWFmMWRTaUItc3FIY0hqVzlCMmlmRk42YjExc0pMUjVmUUViVFlDOTNYeVZwcGFITUdNSlpTbGlmc1VDejVmM1lMQTZwcEJxWGprVnd4Sk5jWk9TaTJ1dWk3aFp4OUlSMVFYN3VVU1d5Ym1oWTNRZnZDQnRWVVBnMU1Kd3JXVkFiaDBTeUFZa01ncUNZX3c3UkJCTUlQTEFkbG1WRHlldXh2c3J1d2p1R2pUT1d1WGhqMk1uNjk5Vk4tMjZjNjBzOU1Va1otOXBEVFo0RGoyQkw4Y3NrQ2ZyVzZ3WnNVWWswRjNTTFphc3M?oc=5",
+      "published_at": "2026-12-22T11:08:50-05:00",
       "region": null,
       "category": "noticia",
       "source": "Facebook",
@@ -199,18 +358,6 @@
       "summary": ""
     },
     {
-      "id": "ae33c06a9b524d09aa7c",
-      "title": "🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, Pedro Riega, decano del Colegio Médico del Perú, cuestionó que el personal incorporado para atender la emergencia del dengue sea contratado bajo la modalidad de locación de servicios. Por ello, exhortó a la presidenta y al Ejecutivo a adoptar otras medidas que permitan garantizar mejores condiciones para los profesionales de salud.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbWdEaGlnc1poczl6eXZTTUVtU2k0R3ZRU0tXR1ZLNGZWWGhfZVFsckhzUGpvcXBtM3kyM25mS24wMFJjR01fczI1NnhLQ1g3YzRJZFA1NEk1cXZSU1FEdVJmUURETFQwbG1xS3BzSEJ1MkMyUXVINzJaSS1wRDJRdmMyY2pJNjFuYXBWSjJRYVVxVmIzRzRLVnMzQjZNRTF2Y2xqMVIwQlVxVXYzaWRRUUgtUk9VOEZ6a2tsenBLZGpWTVRoMzZxMWl1ckRHUWwwMGtuRnA1YlcyTG1oZWJMZ1pZSGZMekNqMU5CS3B3WjY4NUZnZGZsMg?oc=5",
-      "published_at": "2026-12-22T09:39:20-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "6f2bde59882a6a99f5e2",
       "title": "🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, Pedro Riega, decano del Colegio Médico del Perú, lamentó el fallecimiento del médico Luis Vera Burgos a causa del dengue y señaló que esta muerte debe ser un llamado de atención para reforzar la lucha contra la enfermedad y prepararse ante los efectos del fenómeno El Niño.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORElUd1FDcEZBZHFjaXVRbkgyUEJGN0ZTVlpLdHN1RTNjYTJDLXF3VDFCVmZHb3BFckV6WkFQQWtnaTlyU1o1YWdVMjgtTVdseU44VlctbFN1c3NIVi1SX05DUkV2NGRvODhFbEh4VGpkSDIxaUh5NS00M0F1ZFgtQ2ZRZk0xcDdvbTFDWWdtQ3JBNld4WGp1Mk9lUUZPODhKcC05Szd6b0lKcEdRWVRULU5fcDRDdWc4LTdYSHhUZFJWeFMyeEZreE5CcUVVeHlxUTFCUjRkT2s3ZHVLRXJyRDc2QmxfOG9hcWVVYWNSVE9UbUZyNkNmRjVUNW4tOXRzSHFxbktwUlFfUTdCVFE?oc=5",
@@ -218,18 +365,6 @@
       "region": null,
       "category": "noticia",
       "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "19920381e032410a5dcc",
-      "title": "Dengue: Minsa vacunará gratis este 26 y 27 de diciembre de 7 a. m. a 7 p. m. ¿dónde acudir? - El Peruano",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeG1GRzRHTHhBWWg5Rmp2QnlfV0FKV1owNXdqSGtwQzVlQmxNbHduM0txeTJYQVkyLW1Ea182X1Jlc3JpSmtOTkpzS2plRmFVVmRJTnktWEF6aTZUcmhFZ2luS2ptU21BRGhkRFVLSjJldEZaR3VXVUs0ckpOQ2hLRXZpNk1NbWRKNTYyaE5COWlZOUdqSlJBY3FmSGRwNElEMXRYM09ud1BfendlYS1CZ3ZTV1JFaFc2TlJWNw?oc=5",
-      "published_at": "2026-12-22T08:59:19-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "El Peruano",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -247,13 +382,13 @@
       "summary": ""
     },
     {
-      "id": "fd400e9e07466e2b127b",
-      "title": "Prevención del dengue ha fallado en el Perú, afirma decano del Colegio Médico del Perú - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY2t0bDFpWVFKMnZ4dEU0YXBhOXFjb3pDOUdVRVduRzFJQmVCODk1M2JXVnBlaFFwbHlsVDZ5MFdLZllNUkdoYzhxWnVZV09TVUpnSnhWeWF6YzhzTDNyV0d1ZGo3TFE0Y0hfYTgyN2k5cWZvRW1wcnN4VkxRdl82MjU5Nm9mR2l5Tk9PblYyV3V1SFpQc2lDU0ZwNXB4VHE4cl9mdWdiam1oNVk4R3lwQzh6c3ZEY1ZwZFYyR2d4NU12WU1s0gHfAUFVX3lxTFBrekpFNGVWRGVidkRhNzU5X3JpTXp6VllYUDJJUnRMd0NxYVhHOXBWZ2RnYVM1b3hSWXhjYjdsdmlyV2ROVGoyNFRlR0RXd2FwYVY5NUlSeUgwNnpTRFJTN2djMzlfOEpqRWtuNEdGWWhoSFM2c3Vyb05xU09TaGZ0bEFhY05rQzNKMVBSMjdEa3FIWXpEbmtNdDFrQUlfZkxudUdBcGpYTjlBbTh6RTRpTDVzSEI1dk9ubXFKZmloZjc1bzhDLTNwZDJTVnRnbDd6WTYyQWVHekZFNVF5NzA?oc=5",
-      "published_at": "2026-12-22T07:56:00-05:00",
+      "id": "2e0fe4e1e9029f589bd2",
+      "title": "Colegio Médico del Perú lamenta muerte de médico con presunto diagnóstico de dengue - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV2o2dTdGemtndUtNUG1UR3drdGFwdmU0aDYweWtpSnRpQUd0NndGN2RmdHJNemNOTVRiQ210YW5Pbl9YZ0Zob2RYTWlENDEwRk5ma3RQUVM2dGYyblZaMmFoZFFLOUpvaS1Nd3Q2MXJyMVRHYWVNdVJrajBFZi1uYlAwdDdnanZ4LUtmaUtYMFM2TC11UmZGMnFOTjR4X3JTUWJvNTNCR3Vma0Z3OWVJRzZaVkJMQkVRektxeHRqMA?oc=5",
+      "published_at": "2026-12-22T08:00:00-05:00",
       "region": null,
       "category": "noticia",
-      "source": "Infobae",
+      "source": "tvperu.gob.pe",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -271,13 +406,13 @@
       "summary": ""
     },
     {
-      "id": "aac6678f1ec861c8b83e",
-      "title": "🔵⚪️ Ruth Luque planteó extender el periodo legislativo para convocar al ministro de Salud y solicitar explicaciones sobre el proceso de reorganización del Minsa. 📲 Visita nuestra página web: https://www.expreso.com.pe/ - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PNHl4UmhXTFkxdkFfLVVnUk5WWHRjcGtNM21NM1lJYVpTYTk5ZEZuVEg5NV9PaDdjNG9MMzM2dTVmcEZfOHZIY19hSUNBVjlTemo2X1V3?oc=5",
-      "published_at": "2026-12-22T01:11:00-05:00",
+      "id": "3ee69baaece53b54715d",
+      "title": "Perú supera los 180 mil casos de dengue antes del verano y especialista de San Marcos advierte que el riesgo persiste por El Niño costero - Universidad Nacional Mayor de San Marcos (UNMSM)",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPN1NhdjlrVENrSGNyQUtibURqeGFVVC15SldBMzFrMGtfRy14X2tsSXJxRTBaNUZiUzdTQnZuVmtldFdYbG9tblZuXzVadW9XRC03cDhoZDlXYTZkV2xJSjZLdFNVb3dFdV92QWlTYy1naExpNnVBOWRDYUMwZUtoQzdSSHMwWWt0N3QzdlJyNVQwc1lBNURabzNxWUtYX2tSVE1McjRpVDBfZ1RlalN3bHBfMVhXc3kwWkZuNDZ5LUhXMlJPQkxLRnRpOGUySW50U1dOT09qWTZsYmZzdEx1bERpQlN5aVRQZjdLdkhDOFZpNmM4UHV5eE1ldERFODBlVGhzMGM1NWxidEtDM1doMml6OWMzUFFqU3FYR1ZMRENXVlhvMkx0Y3Y2SW9rdzg?oc=5",
+      "published_at": "2026-12-22T02:14:25-05:00",
       "region": null,
       "category": "noticia",
-      "source": "Instagram",
+      "source": "Universidad Nacional Mayor de San Marcos (UNMSM)",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
