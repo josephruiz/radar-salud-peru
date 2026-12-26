@@ -1,7 +1,91 @@
 {
-  "updated_at": "2026-12-26T17:41:24.548756+00:00",
+  "updated_at": "2026-12-26T22:47:33.980566+00:00",
   "limited_to": 8000,
   "items": [
+    {
+      "id": "9963dc02e2881491c80a",
+      "title": "Dengue mata a obstetra y a sereno en la región La Libertad - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFMyZ2RhS2VJdjlPRmZacXc4YkhjdGRtMzF5TWhKcXBjNmxUTDQxR3cxQVh2WlI5eUI2T29kNFh4dl9obVh1MHpSbVJuMXdGeUpMb1FOamxSTi1PUmFwOF9vdWNvbDYxd2JnMENELVJ6RzRucm5GbDRRYlJzVkxDTTJRNEExTGdWT3ctTmIyY3BETnJaUlZkdGhLZG1GbTVlUTRiamFQUEpRWjZ2akNtadIBxAFBVV95cUxNWDhGS211S1U0eVl5NHIzdUtqd2JrMVNfUkVtSURBQTlXSVN0b3pFb1pqYmlZdkV2RUtYdUN2RzB0TkFUZ0sxaEN6SkR6aG9GY05ZTnpTSkY5cm55RXBoWnBLMnplWmdBU2xoa0FpTTQ1Y0lEWkdGRWczU0RSelF6WHE5TlpaV2F4VEZTY280QVlLQVBhZkZ2YVcxV2IxZ215VEtveU1ZZEt3SFlqNzNDVW1UbHNBQ3E2dzZBZkkyM3pRclJ3?oc=5",
+      "published_at": "2026-12-26T16:32:19-05:00",
+      "region": "La Libertad",
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "c0b5319ba85dcaa5122f",
+      "title": "Hospital EsSalud de Pisco sin pediatra: madre denuncia falta de atención pese a anuncio - La Lupa",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Od1lvTEZGMldCQU1jVGd1SWNxY2dvMFQ1NEpBVjZWZW52cExONW9rRlNiN25BcEk5RDdnNExSdEUwNEx2M0pESzdqcG9SYlNsdC0xUktseFRyUmoyVWQ0UEJ2VXROTGdnRWRnTVpCOEx0Sm9yd19RRTZ5VWJtRU0?oc=5",
+      "published_at": "2026-12-26T16:07:44-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "La Lupa",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "588258653ee326b15ba9",
+      "title": "Lambayeque: cifra de fallecidos por dengue asciende a 155 en medio de la emergencia - El Comercio Perú",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb0J5N1JIdHZxU1V0RFY4akR1dk5CYkVmcmQ3dlRkX3E1ek1ScFJGSTRpbG9lb292QWlSQkhqb0QxbTVMczV0bHVRR2EzSG1lVVIwRnJrWG45a01OSFZQWTNwWHpmTC1MY1BJQ1RVMDRCbVZuRjI3RWFXLTJHUUk4ajZWcXVXRDdEem1FcVUyQjJsMWpaZk1zUjB6WENfeFZ3WFAwajZWMWJGU3pCSm04WklYXzI1TmJvaFhqR2dTRTBzN3dkYnBSSTZGVG1nYnJjekNZ0gHnAUFVX3lxTE9MZGowc1ZreTZKNEhrMWtqbHlobU5BYjZDbFlzek9Kd0JyX3FCUHZTdTFEUTNUODNMQVVVc0txMDM5MF9tOThJTHM5ZER2RDktYi11b2hOWnAzUVVFR0lFRThzYmc3eWd2UlAtMVE1blRLVktwVFZra3dGVTlTWEN2VllFbER4cWswR20yaGI4NktESDdaa19SeUZBLUpFVWtyTEhFYjdiMnV2cWJvNzZXT0FFcVNER055aVR3NEVjcDdDRTVsc0k1c19BU0Npd0tPaHAwS1lfby1VQ2kxcm1GOU5jUWEzTQ?oc=5",
+      "published_at": "2026-12-26T16:04:31-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "El Comercio Perú",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "f9e072d8018acd4464d2",
+      "title": "Perú declaró emergencia sanitaria ante El Niño: qué enfermedades preocupan y qué medidas se anunciaron - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeE1PZWNkdmRPQmIybFZ5QUhXTlNCX0pBa0ZTaDhLdEpZSlF0cERzcko5eXpycUZLSmRqd0NtVGFRVTJTM1kxeFNBVl8zRVdvYVBESkFGWUdaMDF5ejhhTVF5MTNXYlBPWmpldV9Vc2xkVENpeXZ3aDEtd1ZoSndqb0ltN3J0S3RyMEphUFhRQTV3cG4xMjNFTnoyT29oWHYwX3IxMF9FTGdiY2l3VFRuTkZIT2RYMDRjbGNDdmZGUFZhT1E0cXd1azhfa0NZMkU4MHJIN00xTnB6Z9IB9AFBVV95cUxNbGJEWHA4djNaaVJyRzhaenhxdHJVbm1lSVJwYXo5N3pFQVp1b3ZxZi1SYkI3RFM4eFFXanItWV82bGE5UDAyN1NoNFFUb0swVkFpamo0ZVhkSVhLVVdsVTVacU00LXFWTm50VFhjR1hJVHNNdFd1dkxVYkJLb05ZbjFWdldNR2k5dTZ1VWxnNXJhckY0VWhvN21mYUV6Y1FJVzFOcENMNWFWYS1yUzBtZ3hhUnBGcGZGTlA1Q1pjNUduYnV4YWc5WEdNN01hVXczajNGbU1jaVg4ZmRRcDhqM2xmRkJRRERxd2h0LTg4eTVQZGlz?oc=5",
+      "published_at": "2026-12-26T14:38:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a0a80ff0cc646e48540b",
+      "title": "Defensoría del Pueblo exige a EPS Grau garantizar agua potable en hospitales de Piura ante aumento de casos de dengue y leptospirosis - Defensoria del Pueblo Peru",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNjhTU3VGZzBWUi1sZ25fQnJqVnlCWmVYNVZoUEtuTTZDZ0lyVlFRenNwS3FYbm1wci1nVWVCa2tLbEZkLThoRG1qOWsyMkgwdjNlNE1SYnlnOXRaRUxhRHZKVlVNcnk1cmtWVEdBYTlRbmRvM3Q1SVM4VlNuNXpkLVc0UWlKMzd4cGdjTWV5ODhYZTR2WHpud0JySmZadXM1bTQ4d3FONW5QY0sweVlmaEQwVDRESjlYOUxpQjNJYjg3MFlJVW1RRlNkaU1YOWhfWEFnSlRHYXhIODBzMnhrUjdoYTg2Y2c3bW12T0htdHc4RlM1N0VN?oc=5",
+      "published_at": "2026-12-26T14:01:44-05:00",
+      "region": "Piura",
+      "category": "noticia",
+      "source": "Defensoria del Pueblo Peru",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "e0b05fb1f0414882093d",
+      "title": "Padres de familia reportan largas filas para vacunar a sus hijos contra el dengue en el Hospital Santa Rosa - RPP Noticias",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcFVldUN5dmVWWlJiVldXZkxoMnQ0RXM3bG5IaDlqbXNWQTBtMEY2a3NmTV9MTzJISEMwMmlUcUU5NVV5bXNuT2F5amxxSEdKc2lvd2lJRnptbE1sY0RwcTNWeVdVcy1lRlE4VkZGMEFKb2FGbXhyUnVaUnl1N0tmNnoxZ3Z0Y19ydnpmb2xKZnJtM25tdDlETkpoUWN6ejl2cnlwTThybURyeUVjdlVySXhPOXJPVlJCUnlONzhWMG5Za1d2LXVPb1hKVGJIb0ZvdWpJQkdrbFg?oc=5",
+      "published_at": "2026-12-26T13:13:19-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "RPP Noticias",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "9c5bdd894ac1e148972d",
+      "title": "Pisco reporta tres fallecidos a causa del dengue mientras otro deceso está en investigación - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaDZoc2pQVW9leDR0dkVmZWFqR3phb2VRNFBydDdkcUlyZVIzYlp2dDVoLVo5YjdWMTJVaVo0bkdXY2VMZFZrOTNWSi0tUFJBczNjczJWdTlCa0c1OENEZUpYbkVKUTBfWlM4dzkxRjJNRWRRVDJYUmtZMGlISHJvYUVYYWJZNlhFM2JTNll5dEVieVNpN3ozNU5rSG1zTzFXNVI4amkzNThDRFVnQnhrRHp4TXhwWGhvWVNvR2MxdlFEX1MwMzNLV3E2eDhncGVx0gHkAUFVX3lxTFBSUThzTmdTcmFCN2YwTlpOcU45aU5DeTNtOUNocDJGQVJzMk9QdnpiTG9Rb1R2UVZJd1FnS3VzdDJ3VkZfRHpHNjhpRXUzLWtyNk1jMklYQUJsZ3MzQW9ERnlpWXZYcW44ejIwSlU3dXpFNWU3cDg2c1A1dDkyb2xjNlJLM3czbzJGUElkZ3BVaWtTZzdObXJnM0RobGI3X3NSZ3pROUVMb2FWbzFibzBVejZCbENVcVJwTFFJY3R1RmRpV1lmUkdZUEpsRlRpdWhpQ2JtbTMyb212R1g5Vnhod3c3Rw?oc=5",
+      "published_at": "2026-12-26T12:40:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
     {
       "id": "11cb2610fb832cd5f2f5",
       "title": "¡El mejor regalo de Navidad! 396 personas tuvieron una nueva oportunidad de vida gracias a transplantes de EsSalud - Perú 21",
