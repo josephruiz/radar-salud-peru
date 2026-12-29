@@ -1,17 +1,185 @@
 {
   "date": "2026-12-28",
-  "checked_at": "2026-12-28T22:30:14.636563+00:00",
+  "checked_at": "2026-12-29T02:24:18.745564+00:00",
   "status": "candidates_only",
-  "candidate_count": 72,
+  "candidate_count": 81,
   "items": [
     {
-      "id": "70c729507d2ebf531203",
-      "title": "Madre de Dios se queda sin presupuesto y personal para frenar brote de dengue - Evidencia.pe",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS05WSUwwd05tc2syVjZzc0xpblRESFBuMC1TQWxEdjBNOWthdTMzaXdwQUNLdEtpd2JtWFBnNGdGQjliLUJLWUJ6RE9PS0N2UDY5bS1EWkpWU2w4YngyM2FPQV83Ym5KVmRxMzhHSnI4VnUxVzRqYVJFdXRJSG5ZekdHLXFYUm1YakNkMXpfcHNjZ1YwZFJCX3hhU1o4SGtr0gGmAUFVX3lxTFAyNkdEV2ZRVXR4ZXU5QUFWbG45RzdGSC1sOTNra215YnFZUm8zMjFRZ3VpcFhpa2MtYnlKNzQtWmFEa0J3dkoxYXFfbkpDTjF3WTVERUZrd1RJQWIxYWYwVnoybkNaMVhndEpLMjhwbFBvRGRJUm9tdGNlWHNLcE1ZbVAxTTRHaHJENFNzTzMtdVZmenFUOHJPX01OT29PempKUDB2WEE?oc=5",
-      "published_at": "2026-12-28T17:16:27-05:00",
-      "region": "Madre de Dios",
+      "id": "312ab59c29d24b7c6c30",
+      "title": "Plantel de Cusco FC pasó exámenes médicos - ovacion.pe",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXN5NGZ5bG5XMGNRenp0YWNDVlBWeDk3Rjg0ZmRMVWI3T0pyUmJ3UF9TS0VNTTZsTVJQSmY1UHVhOWE1eTNCUkpVN0plRUNPZk1YMmdjOTNjVDlqOTdCQmU0ODFkZEphLXpsdlNzWHBNTWtuXzcxQ2RvbXpQeGg1Ng?oc=5",
+      "published_at": "2026-12-28T20:53:40-05:00",
+      "region": "Cusco",
+      "category": "noticia",
+      "source": "ovacion.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "cae730f728461ec3ef42",
+      "title": "Lambayeque registra tres profesionales de salud fallecidos por dengue - Noticias Trujillo 60",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVFlZjRQcmZFRXY1NlRIWjQ1OTBMUi1USWNBaEpYUmpZalR0NFVnenk4bDhaTHVzZE5ROU9ZdzhUVXk4d0E5U3BFcUNOZUFBMnlTQlNXdTdkemJjWlREY1R4cC1NODZrNkZfX0dpTnpZNzdyNmpKTEFJaDRaN2lIck9zUmxoU2Y2M0lEMmx3?oc=5",
+      "published_at": "2026-12-28T20:28:59-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "Noticias Trujillo 60",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "d19472ffbc768b24f945",
+      "title": "Alerta en la Ruta 40: investigan un vuelco y desplegaron un amplio operativo - Patagonia Press",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdm11Z0ZETENkalVFdHpEaVBjU0pGSlZTa1ZHQnJHendLeWRsU3I2RzNpQURWcU1sQ0VDOUdMZjZxTW5HOE9IVXBMYUxEVkpyN2l5TGZDN3RYaWJWZUttakNnNjlQa0xMN1o2MnBFbldwRWF0dnozM1d1dnVnazBINjkyZ1c5ci1GbG1Ed04zRGFRVERVb1RYM2QtZk1QY2pBbUd4VHB4SXJ0V19fN1c1OUt4aDY3OUhv?oc=5",
+      "published_at": "2026-12-28T20:05:08-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Patagonia Press",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "6dfecc11d639eb34a5f8",
+      "title": "Luis Torres deja el GORE Tacna con promesas pendientes, obras inconclusas y procesos judiciales - Evidencia.pe",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbE5RYzVzdFo0a2NWczhQUk5YcUYteXVha2lCQTh3d1NMR1BCQk5VSlpJMTBObEdvTEt2RHhrQjlhc19lZ0I3cDFwVXpXN04ya0kxTUNtN0F0cjZhZG1pVUlzUXVRVkVTSHo2TjlVa1B1TzQ5Tk5FU3BRRFUtN1R6N2pISl9Pa3lJSkR0eWhlZE04cjg0cDdnS0Y0dHg1azM3eHR4Y1ZvSkp3ZFZh0gGyAUFVX3lxTFBqWFJYWGNiQXhGUjc3a1ozN0o0RVVONUZWT3Jzb0cxNHFrOGhfcm5GRVYwNVdUQUxCYUdSaTBNb09GWXdCV1J4RWk2LTZFZWU4YThla04tdUxDeXlqMGltSmM3eFg3NUQzT3ZQaFVIU3dGLTQ5RHZkc1oyYmg4REtkUFpacUVoQzF3RjF1eUlWZ2RoQncwMUJ6QThlMHhmZGVNMF9RRXNPRllhdWlYZXVlNkE?oc=5",
+      "published_at": "2026-12-28T19:41:30-05:00",
+      "region": "Tacna",
       "category": "noticia",
       "source": "Evidencia.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "cd727cb584bcbcf3a8b0",
+      "title": "Lima: más de 66 mil niños y jóvenes recibieron... - Panamericana TV",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVBkYkhxeUtsMFdadHprVmRpb19rQXlSQUhkMGkyVmhxYjI4TnFpRkpuc3JqRTkwTzEzdTQtdHFzZ3RfTHpKTnlSZi01OFpST0cwREh2RWwtR0RXMHNhVHJqNEcxdkRqQ1JhNHNvZWJwQWNrSkV3UjNqMGlvMExwSE5kRm94cGlybDVqV2RSYmVLTUMzb1hFUTl0OGVKZ9IBowFBVV95cUxQTjdFc0NFR1gyWWhyNjRtNUJVTldoQ1J2bURFS3haMjVxU0lURU5DMmE4b1l4YVFOYjBHSC1JSHBCSDRTTWdTbjlqTmR0NllwYjU2Z3JhRmM2SU56WDN6RmZYREJoTmRpSFdLSlB0UWNqaUdZLWYtTl9WRDdHeTJ0bzhuWktoZkpBS1AyaHFHOW5YOVpXcUJSTHdoR2lpaGNCX3pB?oc=5",
+      "published_at": "2026-12-28T19:18:23-05:00",
+      "region": "Lima",
+      "category": "noticia",
+      "source": "Panamericana TV",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "b3d8fbe112c5f55add03",
+      "title": "🔴🔵 Lluvias y granizadas inundan Puno: negocios afectados y reclamos por drenaje pluvial en Juliaca y San Miguel🔽 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNlVqUE9YTVIyRTlnR0s2bXdCTjJwLWhLd3NvT2NFdVNwQ0VuLV9lNEdmS2tyM2pLVHB6aDVOLXkxVGxJd2hManhONG5zV3RZMGpVX0h3YklRc1R5NGRBZzN0VzdYenBYd2tNT2dtdUNkYU8tdXQ2SEozSmt3aG5FS1JEQnRqY3paZkctQnlRdGJvUkNVT09PSklRNmVlU1FDZTZMVHpGazNDTUZsallwRnpaY1VsMEwxU0NSZW1kY3lfZTlyUkV2VWJva08zTThTWGtCZU9aZzBLbURMR3c?oc=5",
+      "published_at": "2026-12-28T19:15:53-05:00",
+      "region": "Puno",
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "dfd16044dcf0519c5ccb",
+      "title": "Cusco: buscan a padre que desapareció en catarata al intentar rescatar a niño - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS0ZQZW9TRE5CM0lfUlVzQ193M3lmLXo5SUZ6WlJlNWFVak9GQ0VIX1RyTDJ1d2RaamVSTUhRb0tRRjRRSmt2Um9WbFJmajhzYndHZUY0UFM0QjdDdzQ5VWMyWVlpMzZsUDdmUVRHLXdmVlVFcXFMNERRUjFNQ2hNcHEwNVh5cWNYaHVzMFh2MTJMMmxTNGRKaUtKeHBwa3luR29xWnRjMWhsQVE2Ql9iU2tVQ3lMZm8?oc=5",
+      "published_at": "2026-12-28T19:09:00-05:00",
+      "region": "Cusco",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "6ac2cd7dc39ed5755fe6",
+      "title": "Exgerente de la comuna de Chiclayo muere tras presunto cuadro de dengue grave en penal - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEpDVEFsYmRVME5lb0RvZm55QU5NMDNJOUp0Rkh3Y2lHNi11ODU5Ym16dWtCa1Zpa2FQVzQwYjdYZUQxd3RveG5pRkNyWl9zSGNLdXNlOFFndzRDVjVCMm8xOVd4aC1FSFJCdEJUVDZTOUNSaGhhODBtYS1CMHQ2NVhkdllaWEhXZlg5UEU0UHIza21tWDBSdHh4QVNKZkIzX3F5WVlSOWNOSnFrMEQxdzBVTHlMWTFiX25uU0p5bXVXWGd5M29qZmcyM2N4NkpkTGdicdIB6AFBVV95cUxQbkw2ZmZkczlsWkFZcEt5N2tPZ3hPSGQ4SUVRQ045ZnUxTGJycDg2dmp0Yi1LdlJaMUdOODJDZVhLM0xsTkV4bmlkZ00xakR0dDctdThxRC16TFM2TndwNDFObGI0VE9kT2x2VU1hYUd5NExZYlV2eHVFd0l0R1RfMlIzTDNkTllGdVJ5cmxGRmlqTWpHS3haTHl3c0dZUFhBdGt6WEt6WTF6ZGVLWkwtTVZSTHFOY2E3VGtybndObHFDdjVuRkNKZEI5NllHZXhOWWZodHA0Z21QMjZ1Z2F0MzZqMGNuWDdD?oc=5",
+      "published_at": "2026-12-28T18:40:58-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "feb64bd8286abef18c7c",
+      "title": "Mallma incia con más de S/ 3 mil millones de presupuesto pero el agro y ambiente reciben menos del 8 - hytimes.pe",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQURFYWRKNkVUd1J1NDRVcUlJQXNrbl9YNlFBQVVldUk5VlI0amx2cy03Y1lVamJndGtmZ3Z3ZHBjcDJLMzc1cVA2Mk9ObUlXcm5SYi1wc3didlRnVTBtWUx3OVNyVlhTZ2c1ODgybzJkMTh1OFd0LWR2VjFLMzg1Rnd3X3M0a0Y4MEJ5eERYWGk3Zm1hTjNnYkJqM3RQbW8weDZIaGotMmtISVVTMHJWZQ?oc=5",
+      "published_at": "2026-12-28T18:39:25-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "hytimes.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "491bf7e988dfb5ce7c9a",
+      "title": "Presunto delincuente permanece como NN en Morgue de Ica: mototaxista extranjero muere en frustrado asalto con puñal a jóvenes - Diario La Opinión Ica",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQT21rMnR1X09SdmljZFBaRDNpbldUTEFlb1puTjNudVliUW56bzNvbE43TUQxbGw5ZVhZTkdlenZsbTdJT242SEVMall0NnZRVEZUUjE5STJVUnMwcFFMZ202ODBwbEhFZkQxcUpQRHRMMGQ1T0p1VUZjek9wYm1jWEh6TDQ5Tk9zSG9sVkZDRk9NdkFLUUVtRWtNSnBLSXEzaWg4ZG8wVTMtWVZDdlkwVDNUbjd3MDFKVi0xQXk2cVlKR0JpM05TZno3QUdlMFBZUHAwZUdCZnhnMkpXQ0ZFVnFYNGE1ZUhtRXV0Y1N0Wm11U0VpOUE?oc=5",
+      "published_at": "2026-12-28T18:36:15-05:00",
+      "region": "Ica",
+      "category": "noticia",
+      "source": "Diario La Opinión Ica",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "821efd7b1fbc4511b5d8",
+      "title": "Vacunación gratuita contra el dengue continúa en Lima y Callao: ¿quiénes pueden recibir la dosis y dónde acudir? - Perú 21",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQi11MlUxVmVuUkNYUlhKblVlRWpqS3otbGlZUlRxSGRKRUEwZEI5cWNWUVBvclZ3ejk0S3J3U3NKM09CQWFaZ1NhNHBGWm95YjB2SFpsQ2lqQmc0aEFhcVFmVGVfb2xnLVNERnNrb2M1eW1tWXJXYWxhWmljUlZwYk9La2hQYmVaVEI2ZE5ScEJKOWRrVUVpUW1UX1Q4MTA?oc=5",
+      "published_at": "2026-12-28T18:34:08-05:00",
+      "region": "Callao",
+      "category": "noticia",
+      "source": "Perú 21",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a63873563a0911d6d9df",
+      "title": "IREN Sur: culminan estructura del hospital de contingencia - Diario EP",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeTdOQzFPWWZsNEhVOVZuLTVZN1FlU3ltTGdmZ0JacDEzQTVUQUx0YUpndGRxcTF3YjY1cEVZSV9hRUozOEptekdzX0ZRUmdGT3FIYlFrQkRkbnBVNVEyNE5ZNjFHSkFabnV1SW1kVGhnYWE1Qm5CVFZFZGRRc2ZVZFpKcGpZbVhjNW1sQ21n?oc=5",
+      "published_at": "2026-12-28T17:46:54-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Diario EP",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "d8df8b9769d3c12eb2cd",
+      "title": "«Loco de Dos de Mayo» vuelve a atacar y vecinos exigen que no quede libre - Jornada",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTZHOWt3WUVONTZQOS1rcXN5bFZqRkpVc0pYSnAtUkhQRkhvQ2doc3c1VFdHSkUzcHh6RW9aVFdCbmxEU3FOSktyWWFxQjBNRTVCOTh4ai1QSXVkcTJXbGxTMjlibVV3MUFUbkxOQ1BJNTNFVHcwdXVnckJHd1VWQkMtM1FKN2FnamRqendTWk5XLVltWWttLWxHTQ?oc=5",
+      "published_at": "2026-12-28T17:39:31-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Jornada",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "80cf40d27ce8f3a2514d",
+      "title": "¿Qué tienen las llamas que podría ayudar a detectar enfermedades como el dengue? La investigación de científicos peruanos - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTJxRUhzUHJ3dzFKSXdIZmtUbGJxWlFTS2JEZHdjSkJtVEM2d2QyNGxTZko2U0JiSzUxdEFPeEtKNFZ0bTBsMl9WYTFvNmxnbXFFbnBJVmkzTmVIdzlzdlB4NUFmTC10Um1QTzFnMmhzQTFhaThhd19mY0d6R2tVbjk5ZFE4TFhqWG9yN2N1cTlXbE1qdHBmVi1pWHhJRlpBS3BpRnFfYW9VVEpEM0ROVW1lLU1pNlR2dl9jVXFpbC1jd3M4OFZnX19pa0gxa0hweHk0OHFyR3VQbWhUcnpueWJ1eGRiU2JiSFRKQmxzYjYxd9IBjAJBVV95cUxPVlNkc2Z3UHVsb0pOT1Vscnotcm1SMmZVSEV5VFg0dlRWdXIybFpTdjJRbE1kaUVYdVB1dnVUUjJsLVFYa1FIU3dtaWVzcGNHcXlaRngxQWNxa0Rmc0tGd29icjhnSFlydkxsSWN6ZHJNUkk0aFN6NDN1ZkxYemFJWWFkcDdOUnB5eEc0aDJjdDRxT0d1bE1wZE1TcmhyZkk3M0pEbVNJWE9iZWY5MF9uNUVncnhhVWc2QUQ2ZndyWHRaZG5faVFaeklxRUp6RkJMdzZsNVZYaWV0RUtIbkRIQkw1YWVpeE9TNi1ocmJGMXlnb0ltcEl0QUFnMnZoamNZdmVJbEw5RGVaVFc5?oc=5",
+      "published_at": "2026-12-28T17:31:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "9d8533759b7fbc042256",
+      "title": "🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ |  Una familia resultó afectada debido a la reciente caída de huaico en Jicamarca. Su vivienda quedó inundada y sus animales que criaban para subsistir perdieron la vida. Afectados solicitan una motobomba para extraer el agua acumulada ante el peligro por dengue. \n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNnkxcE9MS2dpcE9JUW84VDlrYjhGd2ZsMlBBdjZXRnR0TnRKb1RrbWZXa3p3OUU4dVdhaXBOWk5JNXF6anNoWk0xVGZwSzJEWHRJWGZtd2h1RU16VE5OZmV5M1F5eTNjR1JxWjc1V1NBbDdMRFBFRVNnaHoxWUlKd0pwcFpibzJFSm9URHdQWHJWeDFrdEpTeEU4OUJWalY5VXBobWZ4S0pyNGVGR0VjbFFtRDFNVEZQRkxWYjN6bnhpRlNZTFdrTkFLanlqdUdqTnBoN0g2dTY2Q0t4R3pINWliOGNjU0tHbXNZVGUyOHJPSkNHNDRYWA?oc=5",
+      "published_at": "2026-12-28T17:30:53-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -65,10 +233,22 @@
       "summary": ""
     },
     {
+      "id": "a611c61dc4442d4f2b3c",
+      "title": "🔴🔵 #ElInformativoDeExitosa📺📺 | Centro de Salud de Pampa Grande se encuentra hacinada de pacientes con casos de dengue y otras patologías. Asimismo sufre ante la falta de médicos y enfermeras para atender la demanda de la población.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONlVJMjdhRGR1RUxYTEpsREdaalBoUXpLQzFqaXBCV3czSU1YVEdlbU5PT0RpbjBkRkhBVUZwdTFTdWhWYUxVWFMtRm55Uks1dlh4S3BqM3N2R1VTbUExR0N1NmUwNVdLd0hxUEZSaWRvTkVORnRUQmZIYlBDOG9OYlZKRXZfTUNlR0dQd0pOZEF1YTFwM1FCcjk0dVdqZmhfbGd3UVRyMERoYmxYSENTY1EwV0l4RnF6WWVMdXYwS2x0eVR0OFhvSmkxOWI0ZGtVOFlueHVLd0dUVnJSRGlv?oc=5",
+      "published_at": "2026-12-28T16:49:45-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "b1feceaf2a99865cdb16",
       "title": "Torres inicia transferencia de gestión regional mientras Tacna es golpeada por lluvias - radio uno 93.7",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmhPb1ZRUUp1TW1xRnFaV3NJT1hFdjlIMGxJTGdiUW1nVXhtRlV4aDBpWDFpRFRRUnJNQWtsM3NwTWd6TThtcjBCYllVTXRaVHNaUEdJR0xScGNEQjJXQ29ZV2xFZUdaVEI4Q2gtNVlTZWtNNWhseENKMWpwQ2xNNENNdjcyRTliaGJxNTdtM1A4b1VkeWRzbWZUU05mWGhqLWRNd2JzcUsydk95cHBVNFc4RW5YWk1WZ1ZrVTROTmc?oc=5",
-      "published_at": "2026-12-28T16:44:51-05:00",
+      "published_at": "2026-12-28T16:44:50-05:00",
       "region": "Tacna",
       "category": "noticia",
       "source": "radio uno 93.7",
@@ -77,8 +257,20 @@
       "summary": ""
     },
     {
+      "id": "7b900d895f68760097d7",
+      "title": "Quebrada se activa en carretera que conecta Cajamarca y Lambayeque por intensas lluvias - La República",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb3MwTGRHTUlFUFlNYXhfb0djU1p2emdTVEphbGJJQjdPakJJb0hsUjVxTDA3dGs4NGMwQ3ExLUx2ODM5Sm0tVzc3blc5bDhyN2d5RzFGLXNRYUZ1blVMWHd6ekhMRkg2dXdjaFF0UUYtVVhRMExISkZCRXJoaUlmY0FmU3RFQTRoVXhneGxpeEVkR1RIS2EzUnUtWi1oaVI1UU92elJ6TkhSZ0VNTnM5b1JVTnpvbDVMTm1leGViYnF0X1hJQnBWQmQ2RFR0TGN4aTJRTdIB2gFBVV95cUxNTFFqWVdpTWtSMFhfbXpJNDJSZmNYS2ttZFVKVVVlQ3BoMm9scFVNSzB1R0N5ZzFKRE5QMmtHVG9ENkRrQWJESXdmRmtBbGhpeDdkeXZzb0lqdGRqWU1YNEFvYjBTU0JDNXZIV2I1aFBSeTh2Ql9RXzRYVHpiSTh3Y2JEM0ZPQ1otcFB3OWpUczY0ZjlIQmhZOFk5bUlnXzR1R3ZLb0IxcWpXR19pQ3JiUC1aUXVIYmF5YzJWMGdOMkVZWnByV0EycUhyY2pteVJCVzhGQWxXYm42dw?oc=5",
+      "published_at": "2026-12-28T16:44:23-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "La República",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "2098f7b6a423c33ec4f9",
-      "title": "Volvía de visitar a un familiar por Navidad y murió en accidente - Jornada",
+      "title": "Fue a visitar a un familiar por Navidad y fallece tras violento accidente con moto - Jornada",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWdmZ1lTQk56SGk4MWoybjI1X1JYNHpmSWN5SzNYdEp1ekh2dVRWSGRYWnEwc1pZZC1VXzFHUjlraTU5eGFqR1RSVDRKRmdvakwzY3h6MlUxSFdscnFPN1ROdmNsM3VfdERybno4bFBlRUV0U1RqVFBuaHZjcDA2ZzB0SFBVTWd2ODgzeFV3ZzhBT3BScldfZGd0Y05CMm5VRUVCVmJXek5TZw?oc=5",
       "published_at": "2026-12-28T16:40:20-05:00",
       "region": null,
@@ -101,6 +293,18 @@
       "summary": ""
     },
     {
+      "id": "9bba9354a900f364e5e4",
+      "title": "Investigan muerte de soldado de 19 años en un batallón del Amazonas: familia denuncia golpes y amenazas - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE44QlVVMW45X19MVlFMQkpDMFEyaXI1TDhYcmJyc1FYWEltN1JDTDFJbE9nbnFINVM1NWdR?oc=5",
+      "published_at": "2026-12-28T16:15:48-05:00",
+      "region": "Amazonas",
+      "category": "noticia",
+      "source": "Howl.Link",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "33274b209078ae8ca76d",
       "title": "Camioneta despista y vuelca en la Panamericana - radio uno 93.7",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOWZDdUV1WVhhcDBoa3ZjbmdnbUdLMW1oWklfLXktUEhSV18yR1Rfd3F0YWFZZGVXQmRzdW5UbGxKUjhMZWI1blFibi02NU9ISXdUSjRVYV9LRkNDV0lvMTBQQ2lTdjhwcjZPU2hNSV9sX1ljRmpGOW9ZQ3B0UmplVGZHMlc2LUNoU2tZ?oc=5",
@@ -113,13 +317,13 @@
       "summary": ""
     },
     {
-      "id": "9099b6f2b9209db77181",
-      "title": "🔴🔵En diálogo con Exitosa, el gobernador regional de Arequipa, Rohel Sánchez, pidió que el Ministerio de Transportes y Comunicaciones exhorte a las empresas de transporte interprovincial a no vender pasajes ante los bloqueos provocados por los huaicos. Además, propuso exigir a las aerolíneas que no incrementen sus tarifas durante la emergencia para evitar mayores perjuicios a los pasajeros.\n\n🌐Más información en: https://www.exitosanoticias.pe - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQel9CNzlDM2VyLTVnNXMtRFlLWVktREVnaDFwYU9pOFpmeWVXNFFaRXA5bmQ2Szc0MHVXelJVVVlNOFBnOThJbW01MVVwVHpsbDB3VkJXTW8yUVNrVXR5ck8zR29xSnRoZTluNGtEV19PZC1wS2t3Q1lyd0tSVFN6TzFGQk1pMUFuZkptU0J5bE5xdllTM1B6RHNzMUNIbXhoTVNIU3ZlQU10YjhUcWltcEFVbUtjSkUzcWdJYUZOUHNCZUk3MUlQUm1ETXpIQ0ZzQ2tNblNJSXpHVXY0UDVDOHI4cENEZ2loLUlaVjN4V1FDZw?oc=5",
-      "published_at": "2026-12-28T15:59:36-05:00",
-      "region": "Arequipa",
+      "id": "758df4ee88ac5676ac89",
+      "title": "Cae cuestionada compra directa de 51 ambulancias en La Libertad: GERESA pretendía justificar una emergencia con entregas a cinco meses - causa justa",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNM3VmM2VXa25RNE92YUtEenRTd05TOW03WG9fQVBhX1BUa3o3VUpmM2xJcjJTM0VLRW9VamJDdF9LUDQ0M0ZzMHc3T19NNDJtRHM2a2VFaXBwb0djbVlCT0VJMHR4RU51T1dXWnNQcGRhbnBYSzJEaTBkQkJXazlCTF9ZeTh6Mk5DSXFjN1NoZ1k5bGc3dEFKcUFjSFFvejJVVWtRZHctSEdpQ2VsdGdlbDBNMFN0VWRSbE5DLU9ZYWFzcWFEczAzMlBJcFJTUkRUTy1PVXZwcXczWDllbUpIRDlrTkx5cE5DcjlSZw?oc=5",
+      "published_at": "2026-12-28T16:03:03-05:00",
+      "region": "La Libertad",
       "category": "noticia",
-      "source": "Facebook",
+      "source": "causa justa",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -144,18 +348,6 @@
       "region": "Arequipa",
       "category": "noticia",
       "source": "El Peruano",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "addacc90acf29191b7ea",
-      "title": "Hospital de S/71 millones en crisis: denuncian que pacientes de Pacasmayo quedaron sin servicios esenciales - causajusta.pe",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVzZlLVN6ZVFvZERIQWcyUjQ4TXRKajlXTzY4ZW84WEM2UnRuS2FwaC10NFYxa1JpUGNteEZNWVFBbEhkRGxnSnFnX00ydnBvMURPRjJSQy1HSGtKWTdWVTJaSDQycTB5WV9JYjdGcjBtMTN1YnBFNzhRcmR2NXF1ZjVRbmJHVVBQcklod1c0SzBiUXFIOUctWmQxTkZ2c1ZSNVVrQnRQQ05zRG14QVVoZnZVSVVwV2JIbFJQU0ItQkE5WDM3MVpHdg?oc=5",
-      "published_at": "2026-12-28T15:05:53-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "causajusta.pe",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -281,6 +473,18 @@
       "summary": ""
     },
     {
+      "id": "011722ce51e9ebf25f0b",
+      "title": "Dengue en Áncash acumula 9.404 casos y 12 fallecidos confirmados y 20 en investigación al cierre de 2026 - luminanoticias.pe",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNEdJREF6czVzM2FFNDFVWFp0RHozSkNicVdDTGRmeW9FUmQ0U3BxSVJTWC15aS1ZcFBWTTh4TkdBY3UzMjc5Z1Q4dGhERE5DS1dIXzlROFpxTk5LWFM2Yl8wd0dxWjZpaTZVQXB5NHpfaEM0enhFclhKczIwLVJucVZNdkFyVmFCaXhRU01sWTVZV3piZHhfWnVreGZUalBXVFQ4OTBFaXl2bmFCSzlzS0l6U28zdlBlSGdUbm1vaDNhNjNFMVJqSlhWMmFUTzZPZnNuQjNnbVdaX0kx?oc=5",
+      "published_at": "2026-12-28T12:55:13-05:00",
+      "region": "Áncash",
+      "category": "noticia",
+      "source": "luminanoticias.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "64f4310cdc1a8590fa79",
       "title": "Vacunación contra el dengue será hasta las 6:30 p.m. en Lima y Callao este lunes 28 de diciembre - El Comercio Perú",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdUN5NDNtRm9xU25OZ0htZk1JaTFSaG1KVXNZYktaTzc0RktFa2J1Wl8weEJEN1BWX1YxdDFVR0lHSkloS3ktblNrOEM1SVd6U090M0JEdVNOOHhTbkw2WnY5ampTOTZMdklpd1dvMFp2dW1oZmduUXJKZEFnSzRTSUxTcVRLblB0cWp6aGZ5cHdhUUNqSkQ2SVpJUUNrR1JUZDZZaWVXRHBGUGIyenA5SERPdks4VlBjN2NJQUdxOFFwdml4RldtQmZJemo0aF8yTk5oOEhpRVBCUGtmcHk3R2FUQWxhNDExNlQxYnh3b1RVbC1XczJnV09QNmRNMTB2RnlZQzlDSdIBmwJBVV95cUxOSExqRW84YVFSdmEwMTBPeTJKVUhHSGhmSHJhSU91T3pVX0N3X2trOU9CNkx0T0QyVjczazloUkFsdVhmc2FaUXRubEJ6S2I0UTU2Y3U3eWRIdC1wc21zcmVvdWxzZE92RGlqU1JVMWtjWlZUQ1hhUk95QTRoYlJTcE15V3BMMlRQOFlaLWVEQThtZlYwdUNLY3kzbzE2cHBIN000dVNrc1I3bVp2X0haSlBuLW9Gb3IyU2VnLVlaOWQxTnZDeE9QRk5obnAtZF8xSkpzcG9UcFV4Qi11X0hwUWpiRzVuUk1Qb2VsZFU1d0pGeXRFNjRvcElUdE85ckgwUEpwTDFfRlVCMGlSdk5HUEdTLTRqTVhsdXRv?oc=5",
@@ -306,12 +510,12 @@
     },
     {
       "id": "2abee98e774163ff031c",
-      "title": "¿Qué hacer para prevenir desastres como los de Huancavelica y San Gabán? - - pagina3.pe",
+      "title": "¿Qué hacer para prevenir desastres como los de Huancavelica y San Gabán? - - | Página3 Huánuco|",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczhVMUZ4VVYzcmtrOFp4bkVlcFRfNVFjbXpIYXpyOGhWSVVOQ2pOajJPS1pySXVFamktZW93cDJzd203cldnQUp5R3BHOVFZUkNqR2s0UXUtQVR4aGNrdTdIcFdtbVpPSTExVVpXcGY0cVlhVkFSWkJRdHEteEw5NnJTQ1d6YnIyN25YUWVWWHFBdzBhSmpCcHN1eDBWdTg?oc=5",
       "published_at": "2026-12-28T12:29:53-05:00",
       "region": "Huancavelica",
       "category": "noticia",
-      "source": "pagina3.pe",
+      "source": "| Página3 Huánuco|",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -341,13 +545,13 @@
       "summary": ""
     },
     {
-      "id": "874c5c22460c29a0a412",
-      "title": "Piden que el ministro de Salud, Luis Dyer, informe sobre la situación hospitalaria en el Senado - Perú 21",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEZpMkdsU3FiUkFRSjdMWEZuN2lEeWQ3T1Jwd2w2WGlhYmJqMlRFeG1jZ3ZnSHNQc2FVNExuN1MxSldvNVZXWTcyUkw2bjgtLWhCY3phYTdUTlR3UldBMEw1OElmM3NzRmJmXzFaZ0I0Smt0OExsMTc4S3NoSUZTdmNiUEZoYXlvNDBLdS1jN3pyMFFIREFpc2tuVjE2VldwVkZCU0Q2UFcxQmxuRVNqNGVYMUtycTE5N1IyOGV3?oc=5",
-      "published_at": "2026-12-28T12:14:14-05:00",
-      "region": null,
+      "id": "f2a73b89a93ced3f98e8",
+      "title": "Callao: Ataque armado deja un fallecido y una herida - Gaceta Perú TV",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUGE2QmRkZ0gxX09GbTlnT1FILTEwX3lYY0VZMzZxa3NFczFZUmN2a3hmTTZNT0RYeVRXNDNid25RSXp3VkljTGtaMmhFNnhHdERsa3VKeTZJSnRmSEk1dG5mMl90UzlYMVIwbTJtMm8wRnp1MElxX0p3bm5JVUNVSzM4NS1SQkp5aG5jSWFjRjc0Zw?oc=5",
+      "published_at": "2026-12-28T12:16:14-05:00",
+      "region": "Callao",
       "category": "noticia",
-      "source": "Perú 21",
+      "source": "Gaceta Perú TV",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -365,37 +569,13 @@
       "summary": ""
     },
     {
-      "id": "650b1fc8650fa98ce0ba",
-      "title": "La Libertad: Joana Cabrera recibe en buena hora posible auditoría - soltv peru",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWNuN0hLSy1SMjBpYzBrenF3OTA0SHFfV2RrQWtRanRHV1hRb09ad2t3MjlfeUpkaG5OYUh4YXRJYW5YOTVmWUsyTnJkbDNFUjRRS3ZvMUZQX0R3QllpSEhjaWhHU01zdjBQS24za09IbDFXM0hkYnpJcHR0TzJnOA?oc=5",
-      "published_at": "2026-12-28T12:08:32-05:00",
-      "region": "La Libertad",
+      "id": "db7558d4fcbd692ffe1c",
+      "title": "Áncash: Independencia prepara simulacro de aluvión en la subcuenca del río Quillcay - Ancash Noticias",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlRBbkl3WlBRdUtQdDVQR2tTU2M1T2I5VjZaenY5N3lIU1FVdVVxQ0pMWmFKSTdOSFA1M3k3S1ZrZkVrMnRDTkxqeEFfaFVNWEVWR1dBT1ZPZTVIdGFpeWsycnRqNTg4cVVBMlRMdUxSRTg1b0M5a0oxTVRwU3kzaGhESUQ0NlBxV1lpV1UxZUdlMDA4SnFSYWFqTTY5aElOMlBJWDNMWEpGdDM4YjhoOE5GR0NVc2U1dzhYVmQxakg0eERIU29addIBzgFBVV95cUxOOGpVTHN6NWdna1F3RUZGMUR2LTB5Qm5TUkoxM2UtNk1PM25vZk9NazZ4aFZaV0VVWTlXRUEtQTVZSTlXU3BDUWZjaWd6VEJBcmRZZG5UNDdQTXF6S0pOUzd0ejlDOWNOUnIwV3JydW9XOUhpLVJLWG9SNDZtZFNBa3BobzRIQTVPU1lnTnJYc05BRFNRR2VVU2lyWG9ybkpqeU5lblpYaUZfRm9ZRS16Rm8wUTQ4Z1lQOHlvWV96aGNwTVpReS1FcVdhMDh6dw?oc=5",
+      "published_at": "2026-12-28T11:22:15-05:00",
+      "region": "Áncash",
       "category": "noticia",
-      "source": "soltv peru",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "f2a73b89a93ced3f98e8",
-      "title": "Callao: Ataque armado deja un fallecido y una herida - Gaceta Perú TV",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUGE2QmRkZ0gxX09GbTlnT1FILTEwX3lYY0VZMzZxa3NFczFZUmN2a3hmTTZNT0RYeVRXNDNid25RSXp3VkljTGtaMmhFNnhHdERsa3VKeTZJSnRmSEk1dG5mMl90UzlYMVIwbTJtMm8wRnp1MElxX0p3bm5JVUNVSzM4NS1SQkp5aG5jSWFjRjc0Zw?oc=5",
-      "published_at": "2026-12-28T11:54:21-05:00",
-      "region": "Callao",
-      "category": "noticia",
-      "source": "Gaceta Perú TV",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "02dc1a2553f34050dae1",
-      "title": "Dengue: Perú registra la mayor mortalidad por millón de habitantes de América, alerta la OMS - La República",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPck5OVEloVjlxVmFpYjNPckVZN2JqN1MxS1dFRE5GU2QwdWRVdDRHdk95YTNHbjZvRmxfYlo5RWZZRXg1dXJEZ004OEhjbVJWb013U2lrcG9LUGdEeHRfWENpelB5R1VSbUZZcWJhbTQwNUVzR1BScW9vZFV0anJCQW1hMWNUa0VsTU5fQVhZS040dlBpUU5DVUpNUEVTZjhRMFMwU1ZpVFlLV3A3SWZPY1BxdFIxdldrVUJrbUVmT3RYVU1Sano2dEdzbEVLNUxFN3RXZE9IYnbSAd4BQVVfeXFMTlNvT0VYcXJnLUhGa2RGRlRTTm1SUTdNeEFkNFp4UXQ3cU9JVTR2WlpDaVdoR1RmRGxNQW9KT090dlduaGpXLXlhMWJyMVlEUHlXekhJd1B3Tl9mQVBZUGVrRmxJLXFXampyUjBPUWEtbEE3Nkc1VzhLdGVBX0UyeEk4MVgyYTB4aDdxRGsyS2J0WlloNVFYWWlWRWFjSFNlNWFqaTRINW04MElnd082QW5KYThDQTRxT0czZkU5UU5XY0NMMEFxUWluMnd4WHRvelJaYTZidldIdTItUHBR?oc=5",
-      "published_at": "2026-12-28T11:42:53-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "La República",
+      "source": "Ancash Noticias",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -408,6 +588,18 @@
       "region": "Ayacucho",
       "category": "noticia",
       "source": "Ayacucho al Día",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "0f8596f24772bcfa4e69",
+      "title": "Campaña agrícola en Puno alcanza el 75% de avance, pero la falta de lluvias afecta las siembras - La Decana Radio Juliaca",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbG9TcVh2RWN6R3hVVE5zZmlla0VtUUctZzByeFpCR1F3Uk5fcVJmWjBrLXFJMTBBS0ZrOS16YUt6eFJMb2dEYTdJZmYwUExHbUl1WUdjT2ZrUVJVYXBOT041MjVmMWo0cEM2X194SDFCblZkV09jWktTeFR4S1pKTXIzU2hKeDRKdU1LazZROERhNjZHNWIxR2lUM2NPRG1JVUo5a3h3X1B3LUl6d0NFUjdWV3JiU2d2Q2tBMGxOcGUzM1l2VHEwaXpwSnUwT09adUNF?oc=5",
+      "published_at": "2026-12-28T11:15:00-05:00",
+      "region": "Puno",
+      "category": "noticia",
+      "source": "La Decana Radio Juliaca",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -432,18 +624,6 @@
       "region": "San Martín",
       "category": "noticia",
       "source": "NOVA La Plata",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "f08ee8ed22c732c72ac4",
-      "title": "Arequipa: gobernador regional advierte que lluvias continuarán causando huaicos y deslizamientos en los cerros - El Comercio Perú",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRmc5N3VrQWszUEhZTWRmLVJoY0Zybk5kOXBtY0pVbGVFNUhSbFl1VnZZZmhnS1NTcnpwTUdBSTZvTElrNjNSZDlVRGttY21ZQzUtenotMFhRWE1ZXzBGdHJnZjRzRUduUHUySU54MXFVbHBicFJwSnRVOGVYaVliV09VaVczM1ZGOW9JaE1vbFgwaDZacmdLeHJnT1l6XzE3aTlqMzdpNTljZzN5UUFaM2luREFyZHBvYlQ4LWtHNndubFJYTEotMVN5MDhoclZNVjB3U21jdk9FQ3VrQ3hUa0lYY0x4c0VkMVJTZF9lc2lDLTh3TC1MUzFIbDZtRFFPSkZaLWltTmJ2ZHk40gGgAkFVX3lxTE1tb2dXTFhUOU5TbWpPWWFIZENEbVYyVC1BM0F2MjN4YmZVMzBSTVRXdFBlTVRwSXpSay1PMmpTVmxqS3g0dVJFU2NYRXE5UlV2eW4tRjkxcHlkNzB6OVVSWWI5X21iLXR0X29WS3RqWldFU2hwb1BmV3ZUbDJTd2N5NjNXdEx6SDBFelkybGU3aWZSb0NtYkNsVTQ4cTZlaFpfQzR5eXRKQmNac19BYVl4N25IbkFhSDVZOWhHdW1pRnphZU1EYXlreFVxYkNxQXE4andZdzJtVGtpRVlFSG5CTXpZTC1yT2ZNcndjRVRhcXVFU3Q4clV1TS1aVnpVUE5lVWxOVlNrMmpuWWNaMjRFSVItczhuTFJLZkJnQWhPQg?oc=5",
-      "published_at": "2026-12-28T10:50:02-05:00",
-      "region": "Arequipa",
-      "category": "noticia",
-      "source": "El Comercio Perú",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -485,30 +665,6 @@
       "summary": ""
     },
     {
-      "id": "a685ab42d9b8427b6083",
-      "title": "Bolivia afirma que respeta la libertad de prensa tras polémico fallo judicial contra tres medios de comunicación - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNblkyUmFMekVxcnIybkl2RjRhaGdlb2stQ01lMVp2U2UtY053Qkx3Z29VU0kwNVRWY3pyVnJPUlg5U0hoUlQ0RjVHQ1lWdkVnTmNVSl8wZEZ5clVUd0xNcDBEZUs2WDdTbFF2NlhfVXJ3a25pYW1kdXhQallYRFhCcHVxT3M3MGdpX3FCYWZSUjRnbFZlUWlQZXd4ZkxZM0FWVEdRTkVDcGl3MmJOaDI3b0dnUTdfa0xpY0hPZU9sQU1LeHlXNVJrUjcxSFJWYnc5RGk2RDFCNGQzQ2pGZmpROThRX0didElvVmtMZm1hWlhGR25GenVVWU9xaWZaMm5B0gGbAkFVX3lxTE1kVUVKWS1ScmxsazhDLURrblFLQU93VmZQaTA5eFBUYWVJenlQVkJaOWNQRUUyVlNFVzY4NDRTTHE1Y2ZyWVlMcjJURjN3NEZ6eHVuSjQ0RWs4RHVaelg1OTFPSEhlbVlybmRwY1VzNkhrT3V1ODM0Y2ZCZTFESGRzUzlCRHp0RWNwRE9GYlBQVjNMVThKWFFDYTRNcW5SSXFYOHJsTHhRcWtBNlZacUd6SlljRzU4cnM5MDZYRUtPSXdfQVV0SWdpUGFKb2ZCclRPMHFPWXpfYkp5NFRSZGRjVTlicHUtUzdBQTFhTDU3cUFnNEpJdmZSSVE3WFFHNjhjWEpSZXhIOWRjblZJckpIdmhUQkpJeXFWaUU?oc=5",
-      "published_at": "2026-12-28T10:18:00-05:00",
-      "region": "La Libertad",
-      "category": "noticia",
-      "source": "Infobae",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "dedbe8e7b13e87d3372d",
-      "title": "Recordamos…Los comercios cerrarán este 31 a las 17,30 horas - Ayacucho al Día",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXYtRHZtRHNLcDNSY0tPM21ScGRzbDlDZUgwSDBvUEpQb3NEYUFMb3EzYVdjU3R6Qm1ZbDNBWUlQZnlxWnF4LTRHcjZyUFpwejVpYW5XVmNKLUNWSUhyZWpKcEpWLUpzZS14RmhtZWd6d1l2Q2ZaOHRsM0tndVgyRjZjLVRMTXNsUkFyRUNINlhnUQ?oc=5",
-      "published_at": "2026-12-28T10:03:25-05:00",
-      "region": "Ayacucho",
-      "category": "noticia",
-      "source": "Ayacucho al Día",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "7397a26b18a09f2eaa59",
       "title": "🔴🔵 El Ministerio de Salud continúa este lunes 28 de diciembre con la campaña gratuita de vacunación contra el dengue en Lima Metropolitana y el Callao. La jornada está dirigida a niñas, niños, adolescentes y jóvenes de entre 6 y 20 años, quienes podrán acudir a los establecimientos habilitados para recibir la dosis. - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdmhPczUwREdfQ1hwN3lOWTFLYjBKeVJlWjc0MDJFQlNSb1lFUU9oYnVnMWIxVV9CQTZUQ3NXTnp5T2UxTlMwUlEwSVo3NGthY0tZU2VDSThqMlFxOVZuRTdGeTluVlg5YUQ0d3FtMGdQaEVWVVlNVmFNMEVKWDk3T3B6YkFtc1VicFA1UnBBUVR5dGluMDNWRTNlLUF3cWtyWWl6bEdhUmZRRmtZT1BoeW9NMDZRNHJ6cE9BUWxqZXNYZy1tQnF0VjkwSnVGR0d3LVNhRkZkdjdVMHp5Z1VlSmJUMXJjTTNuZWY0?oc=5",
@@ -528,18 +684,6 @@
       "region": "La Libertad",
       "category": "noticia",
       "source": "Diario Correo",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "06ee61679a0e05f71b07",
-      "title": "Piura recibe lluvias extremas: Morropón acumula 263 mm y Tambogrande vuelve a inundarse - La República",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTnU0WEtuT3BLbWtkbW9ra04xM3lSbGg3OUdlSmxJMGFTX1hGYTFpMDBCbWFianRtd1FSZFpldHlsTkstc3pURFd2R3NEQWNNaUl4YVJIanFXeEdhT2lLNjYyNGRCbXpaMFdQckJhLWJKV2dRMGpaaUpyWTFMWk5FLWZGaHBJa2xIQl95OExpQVQ0WWE1UERCdFMwQUlMV2pmSktqQktvX1YxclhWT2dNbXFNNnd6R2UtamRYbDlhcTA5ekZkSWI5RnpsONIB0AFBVV95cUxQWTZFQzA4THU0a2VpbVBDRHc2ZjJSM3ZKMmFENGI2U2NTV2ZLQ0doRWgzakgwSGRtNlY5cFdXU0l3Vm5xejlhZ2U0N0tCcU15ZjBUam9lSUFBSGlGQ25rRHpRZHBjSW1YZXI5RkEtT1dKcTBmbTJKZTlvZVFYNGJteHdzV1RJaTNIaERvZWQ3RmNFTjdMMmNzR1EwbGQ0SEx0ZVJycjVUeHFqLWZiTE5NZkFUZlQzekdhWmlzZ2RoSlJ0X0NtWTdoTW95bU93R0N2?oc=5",
-      "published_at": "2026-12-28T08:26:45-05:00",
-      "region": "Piura",
-      "category": "noticia",
-      "source": "La República",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -600,18 +744,6 @@
       "region": "Ica",
       "category": "noticia",
       "source": "Diario Correo",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "dfa4502128bdc25fc930",
-      "title": "Consejero cuestiona gestión saliente de Richard Hancco por brechas en salud y educación en Puno - Radio Onda Azul",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUUNRcFhFTzhPM0t0VlZGN0YtNk5kWDZWY2MyVU1aY3dGelJKQ0J6cXR4b1FYdlowRTZYZV9JV19CLTd5VVRheVNRa0hfdm5tcnBVSEtabUZhcTVfcWIzQVBfWUhsTXd5NEdINkR1WjBWemQyZWZSV29DT1hGUUVTUHNNZjA4bjlkM2RpX0JWRU9rMERXTTF4NU9ObXdERXBOZ0x2cDhNdXF2NENlR1hqa3VpS0czRkZGbHFNcFUxNA?oc=5",
-      "published_at": "2026-12-28T07:10:10-05:00",
-      "region": "Puno",
-      "category": "noticia",
-      "source": "Radio Onda Azul",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -725,18 +857,6 @@
       "summary": ""
     },
     {
-      "id": "0f7098e43ec9d7371e38",
-      "title": "🔴🔵 La tragedia ocurrida en Puno viene dejando 79 víctimas mortales. Tras cinco días de interrupción, la carretera Interoceánica volvió a permitir el tránsito vehicular, pero con horarios y puntos de control establecidos. - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ24wMEpGWmM1VDRXVU9GTzhIUHhyY21BM0RnV25VYmRGSHVQeDN6S04tN0lGNUl0S0RBRWFDaUJmXy1mMW55NXZaQUtZSTJ2RzUxSkZVOFozNXEtc0x2R0dwTGVYUXM0dFhvZG9QeHV1U250LThHVGhSRTNKRHhISXVFN2Nya3ByVUQtVm95OWxzOUM1QW5qSHd6dEs4RzhJNWxpbnJiWDhYQnJSbmhsN0x4ZXl0Qm1OZERveTQzbTNSV3Bja1F3X0g0WWF2TEx5blhObkpxZlVTTWFwVHJ1YmZPRFVkNWFBb2c?oc=5",
-      "published_at": "2026-12-28T04:25:35-05:00",
-      "region": "Puno",
-      "category": "noticia",
-      "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "11b410490cb83aca0cdd",
       "title": "El presupuesto 2027 asigna S/ 5 millones al Hospital de Tingo María - Diario Ahora",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYzEydU82YkswcGt6MXc4eDVaY3pOay1MYWJEckUwaC1BSmlLLVZIeHZLclR1dnUwbjN5ZThKcU0xVVB0akF1U2hpM25SSjN1LV9tanhFc0RqM1lKTEtuN3dYTjhESlVGbVM1UDBfdUFEd1BKSGMwQUN4VFJhNjd1MVBEQjJpbi03VkFVaDRsVGlzWUJqZkUtX0dLeTg?oc=5",
@@ -840,18 +960,6 @@
       "region": null,
       "category": "noticia",
       "source": "Diario de Chimbote",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "e39a91aeccd9c0fc3372",
-      "title": "Consejero anuncia audios sobre presuntas irregularidades en licitaciones del Gobierno Regional de Puno - Pachamama Radio",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNGJMejhSS3luWk5tM2NTbWNrOVpLWFh5X0szTWR1SE42SnBaRi1MY0RnZ21oMWNrNURueGpzb0M4VkRqZXhkUzd3eFRySk1WZkV6X2hXRFJrN0xQT1hpMzZ1eE45dGNpM2pISm5JS25rb1JMN3dieS1FQ2NxeVFhMFQteUgwQmRodTRUU182MHA4VVJ2LXg0Y24xdHRQQl9IZWJZS3BBLTh0Z3pBSENFcjJZUXZPQ2dBLV9UT2JHQktRU08wMFY3eFZ3?oc=5",
-      "published_at": "2026-12-28T01:44:31-05:00",
-      "region": "Puno",
-      "category": "noticia",
-      "source": "Pachamama Radio",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
