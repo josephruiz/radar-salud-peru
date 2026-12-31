@@ -1,9 +1,57 @@
 {
   "date": "2026-12-30",
-  "checked_at": "2026-12-30T23:48:46.178370+00:00",
+  "checked_at": "2026-12-31T00:28:23.178901+00:00",
   "status": "candidates_only",
   "candidate_count": 116,
   "items": [
+    {
+      "id": "98820276d0005c2ac3db",
+      "title": "Minedu retira máxima distinción educativa al expresidente Martín Vizcarra tras condena - Gaceta Perú TV",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSy1ZbGp2QjQ4M0dNc1BJaG1NbEZ5UEgxeVRKMTRObG1CSWVMeWhzV1VCcHVaTVNZVWFST3F5UENZcVY4N2d1a21naWdsMXdSZ2hjbHdKU3VYbXpXaHhBOGZHN3ZHWU41NU5VNEhLekhSWGZSenNvN2pJcHlaNmxqeWQ4REZoQW9IQVpVU3lUV2xpek1BYV9pd0NManhYTktjX3lqMnlxNFE4WVRsWktPUEhDYUYzTFVoMHhmaUJFcEg?oc=5",
+      "published_at": "2026-12-30T19:14:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Gaceta Perú TV",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "c65f5eeb2ad25ddce49e",
+      "title": "Luis Pantoja deja la municipalidad de Cusco con una gestión a medias - Evidencia.pe",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTmh4cDdpQmNZdFdkazZybTFHcUpGQjJ2UHhLc2VXY1VMZ3g0RmNRR0tLWS1wV29LTWRQR29lR25xYjRwX3lKNmhZeF9ybkpuczgzVC1PeDg1SFc4bFRJZU56T0w4UkN3Y1FGQVFPSzZ6cHNrUk03Sjh1V29IMS1HSDlvS1BPNmx4Q3VqaEQ3aVNseThk0gGaAUFVX3lxTFB0dEJiODI3YjVtcHk3QjI3cm1jck9tOWt4NThqcThqVUxTUENJZzhvdkRiSHoxUENJWVQ0MkUtSDN1NmZiYUFoMGYtME10bUtsdmkyTzdkaEhDSmNpanMxd2FPTTZ4Z01qdlNZeGhFa25FVTQ2cmVFWlVDV3JXVUlnN0xuOW1IbUxVWlRreThIbFd3Rmt1bGNwSGc?oc=5",
+      "published_at": "2026-12-30T19:00:18-05:00",
+      "region": "Cusco",
+      "category": "noticia",
+      "source": "Evidencia.pe",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "1d2cef4227617febcc75",
+      "title": "Retiran Palmas Magisteriales al expresidente Martín Vizcarra - El Peruano",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNEttZ3htSVhUN295QjZaeEd2QXpQTlplWHgtNFg4dE9XdkVFaUJtTl9OdHB1LTgyVV9OX25CTmZKdTE3RERud0RkNHhHMDZvY0J2RFl5RlpJTTE2ZExnajNHR0tnemdTRzFVa3FSSGx4WklSTzM2MGI4czJVLWRPUnVaNEQ4dURNbkl6elZpcVFRMkRVQzZkOXdCcGo?oc=5",
+      "published_at": "2026-12-30T18:50:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "El Peruano",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "46298f322ba7da5d776c",
+      "title": "Pasco: desborde del río Pichis inunda varias comunidades nativas de Puerto Bermúdez - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbGtCT0JrOEo0MmdEUUtpWVNmNU0zTXdxbk9IQlF6U2Vsbkx5dTJ1YUZUUnpOX3NBRTZ2UC1OY3VtTGJMR3RsUXB2RS1sUE1JdHNYUGh3SlVPRXlnYkZNYmFYTVBjT283dXJtSFFFTDVYQmpiaEtTTzZFOHhPemVUSlllY2dJTEN6WDdkckpOYWJETmdubHJCSGVZSHBCd1I2T2RBNUZvZ0ozNHFsNUJuSDduOW1fdzRCaGV0NHMtdTIzSjJ0?oc=5",
+      "published_at": "2026-12-30T18:50:00-05:00",
+      "region": "Pasco",
+      "category": "noticia",
+      "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
     {
       "id": "cccac8a76fe613188d69",
       "title": "Reportan siete pacientes críticos por COVID-19 en hospital de Lambayeque - Gaceta Perú TV",
@@ -24,6 +72,18 @@
       "region": null,
       "category": "noticia",
       "source": "Willax",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "c40ecf0fecca89c68a47",
+      "title": "Martín Vizcarra: Minedu retira las Palmas Magisteriales al exmandatario tras condena de 14 años por corrupción - AP Noticias",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS3ZQV3pBdEZ1Nnc0bldWakZZWm4wclJxT1c3NUJnRkR6UnhmTHQyTGh5MEFKS1ctd0llekRGQld1MGRDbG9PRXpzTnlkMXZ1d3h6OWNxTEE4R0pESkRnOXlGNG96b1JMUnhMZW9sZkpQOFlzSmhOOWlvVGRncVE2SUVHUlBaQW5yV0pzMWh2RVk3OTRtWTcxcEpnN0k0Z0JXOUk3Z2JnR1plZDZwR1ExT3pwMlBxcWJtdXJrTEZYS3U2a0hkak1hb2otTGdwTE5NeERTTXRPTkEtaFU?oc=5",
+      "published_at": "2026-12-30T18:20:12-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "AP Noticias",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -53,18 +113,6 @@
       "summary": ""
     },
     {
-      "id": "6b58df3cd6291cf0c611",
-      "title": "Fenómeno El Niño: ¿Qué zonas de Lima y Callao se verían más afectadas ante un desborde histórico del río Rímac y sus quebradas? - El Comercio Perú",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5",
-      "published_at": "2026-12-30T18:00:00-05:00",
-      "region": "Callao",
-      "category": "noticia",
-      "source": "El Comercio Perú",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "28ee01a3bc7ffdef48dd",
       "title": "Minedu retira las Palmas Magisteriales a Martín Vizcarra - Diario EP",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1ZxcmppV0Q3NFVCeEQ4WmVTVjhsMW44a2pCMHRZcGpnNDJBOFdSdENkMTZ2Qm1jbXRjYXFJbFFxOVBuT0ZLQXNkdGw1dXdXUlJLUTVJYUtmOWdPeEQ5ZktGTzY4UjRUbUlqNDByQmtKYTVxdjZ5WDV3RUhfY0ZweGQ2WTNGN1hSQ1Vlaw?oc=5",
@@ -77,25 +125,13 @@
       "summary": ""
     },
     {
-      "id": "3688d1ddffcdf3d30a56",
-      "title": "Moquegua: conforman mesa técnica sobre derrames de hidrocarburos y otras sustancias - Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY3gxcXhrUVNWMlEyODhHUE9LSGVHTWFFWmVoZV91SUlQR0s1dnNONFFOc3ZOM19id21uMkFJb2pjMENFWi14cTZZWmhjMkg1d05rM1pGcTZRaF9IWlJpN0NlM0xJREN0TnByemFQXzNKczFUQkd3UGlhZkI5aUdENnpEWEl1azdrZ083RHpnaXRnR2NwUHZaQ2FwalRjQ0FSR3EyZmtYaFkzbTdCcXlwN2RXM0FYRTFldEdZTV9pbHpQZ1FY?oc=5",
-      "published_at": "2026-12-30T17:36:00-05:00",
-      "region": "Moquegua",
+      "id": "baca0bbfce1f444d1b19",
+      "title": "Se triplican los contagios de dengue entre médicos: ¿qué hay detrás de este incremento? - El Comercio Perú",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeGZhanVnMUdmeDBZeE50TDJUdVFmRWtidVFwWmIySXgyTU91VGUxTDZKYXZpNmUzajRIMmNXY2NaMUFRV1p4V3ZlUU5VZFVwSy1nQ1lJSy1vNk1vVHJxc1JCM0cxZVVvVUdBeldrYndKWVRULXpZdGpWcEtweXVtTzB1bHloQUkyS1A1TndNV2RIRkkwTHFNLTg0c2VkcVRkTGY2eHl4TkVkSTZITlluUjBrUXpzWVRvaTRQVFBvelN4RjNkV2NRNEtZSWJnOTU5Q0x5enl0UHVWajBySTA2cGp2WVJsUl9HMnNWR0hn?oc=5",
+      "published_at": "2026-12-30T17:24:00-05:00",
+      "region": null,
       "category": "noticia",
-      "source": "Agencia Andina",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "55466a7d85846f91a678",
-      "title": "Dos universitarias de Huánuco fueron trasladadas a Madre de Dios con una falsa oferta laboral: así fueron rescatadas - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQekt4RklPNmtDeFpFeVBIS2psS05zNU1Jb2VOdWVnNHlaNm1rV01uWjRNemt4cVpQUzNHQS1MSGZvdGswWXRQbjR2OEsxRlR6aVV0cUtxSmo1NlRtcWkxWUFhRU91VE03b3RMSGRxdXNwMEROalJvdndMdk0tZnNBdnRNU0o2SUhVQWg0MzNidXlQaDRNckNBSmxDUUZ2MnpJc3RJaWEta2RZaU9JUnpxd2hZRFRDQnhrRmZhZ1ZVdFZra2pWRDRIa2pJek1IMERaWjNsN1ZkUHo4dmp1OFZGeGpDVlExSThjYTJKZNIBhwJBVV95cUxNVUpiVmUyVmJIMnBXb2RYb0d1Y0pkQ1M3cURNYkNiRjJlZzd6ZUdGZmNoMFJ0dFZsX3llWkdtZklpTFkyLXpzbjFqMTZ1M1drRWc2akFSQ1otNmFudVBaVWhmTklUVzcweDQ5ZlZidHptc3JRTGtnNEtvZ1dCblF6cl80MmFfbFVSRUlrb2tFaGRwaEpoY0trNjBGOTlRU09pS2tMOUtQZ25pcmZCSUJxWGhpNGdQSUFGRmU4Rkdzd1h2NWgyMlp5cDNtS09CUlp2Z05BMnI2Q2NWZ3ZLMkZxbUc2VW1jR2xxU1lWSTdJU1B1T25iWWo0b3ZlNE5fSVpyWHl6Vlhwdw?oc=5",
-      "published_at": "2026-12-30T17:26:00-05:00",
-      "region": "Madre de Dios",
-      "category": "noticia",
-      "source": "Infobae",
+      "source": "El Comercio Perú",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -173,13 +209,13 @@
       "summary": ""
     },
     {
-      "id": "eea3f0893908f72edb2a",
-      "title": "Colegio Médico respalda a doctor con dengue que denunció falta de atención en hospital de EsSalud en Chiclayo - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM0xsdER2Y0hSVUR3UGY4UHhvRXFKc3lvRzk1bWNpcmFaU3pTVXdXVjQwWGhtZDVZVzZEc0d0YzNQTlJEM3RlVmpSTDM0OXk1Y3FzakR5ZGpBTDYtaGtYZnB5aG1rc2FkbUVDSUtXd253M1N2WlNZMjVKcC12WGo4QXdRZ2NzMlJGd3A2R3BHN3pSaUh6dUZOZTFfWUlieEpmaVZpTzhrZkRvTlJiaFk4VVpIYktvV3hlZVhrSG9yOGNOelMtbDVxR2VIdjJZTG1mbEhOZG82bjZtS1BXYWZiYWlaTW3SAf8BQVVfeXFMT3lUUWNOQXowV0ZKUUNOcVIyMTBoY05TSE82dW51bWZqTThGM281dFVxU0VsOUNlYmExenQzRFZvV3FyaV9lem9rSGdzcGRVckFHMzlQa2ZreUNjSldEdzZKdDMwcjVqbnRRanU3T1lrRk1wZi1OZjNOcUFHTUczcG9GYjVudzdIaVFnSTY3Y1U0b3kyQnd0T2l1Y0w5Qm9MWFdxNDNmLW5DRTVjVGx0aWRYUkFydm5Ca2ZoTVdWa0Z5VERMZ2hQUnB1NzlFWkQxbDZkbzE1eHJZRDZwUXRoRFg3emllc2lYeHg0S2h4ZVdfRERCWDFlV3ZwUjQ1R2k4?oc=5",
-      "published_at": "2026-12-30T16:28:00-05:00",
-      "region": null,
+      "id": "8e8afa5a4147891f7e51",
+      "title": "Gobernador electo de Lambayeque permanece hospitalizado por posible dengue - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVBGRklibHFnYm8zWTFsN0xrSjM2bDUzUTNwampJa2pqRGZ3MVFHLVI0Sm1fZTBhemxPeFpWYWFDN1dFMDAxNFJCNXYzbm1ad0lYdkZEZ1VEY3NOOXJMd19jSzlrYm1LdE5pa2poWHBRZF9yUHpmODVIdUFNVDZsQkFXNmIyRnJfeDBpOWFzWG5TVmROa3VDMVNfWURoZENacGZpdU83YVVzTmhVV04yWFhmbHlKZFpac1lNcg?oc=5",
+      "published_at": "2026-12-30T16:33:00-05:00",
+      "region": "Lambayeque",
       "category": "noticia",
-      "source": "Infobae",
+      "source": "tvperu.gob.pe",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -221,18 +257,6 @@
       "summary": ""
     },
     {
-      "id": "6d593cd795115d3975fe",
-      "title": "EsSalud fortalecerá lucha contra el dengue en Madre de Dios con 20 nuevas camas UVICLIN - Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR2J0YW9VZ1E2eWYwN3U3TjVEUEZmMXVXb0Fvbm4zSzQ2ZGltRHdjY2Z6Wl82TE5GSW9JOHItUng5WUZaV1p6ZHFTSm51X05YYVRRRENnSzNmVldVbVV4U2VjYXdGSkkxdG9BaXBDOG1TUVJXNXBIQ1F3OXh5a05EeWZraFRnU0pBZzhGSHc4dldMTkNFNFBUWXdTLWF6YlJ4V2dYUEM3Y0pJRk9YeU1HLVpuMlA2RUlLM2wtVEN3?oc=5",
-      "published_at": "2026-12-30T16:10:00-05:00",
-      "region": "Madre de Dios",
-      "category": "noticia",
-      "source": "Agencia Andina",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "51e5af56fe1da86c9bfc",
       "title": "Perú registra 358 muertes por dengue y se acerca a los 200.000 contagios - Canal 9 Bío Bío Televisión",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcHpQUzJwZ0NxQkNrblV2cW9scGtpemRLVUlHeDlVamF2TGFuWHpHOGxqcUM3Z1dyaFQ3OTlVemFUbEktV3c5SGQxNkJiUHJDZmVGajFZa3lqSFQ1a0gxcHlSYXI5REtEZjQzSnJJUW1lTHhaYjdvMU4yQll0TlExU3hEMW8xVVZaN09iSmFoMXFwSjFjXzdHUnhZZUQwdjVvcmxCazZLLXdBODZSRVFoUDdiLWlSYks5MkVkWjkyczVrR2hkNGhFbmR4NA?oc=5",
@@ -240,6 +264,18 @@
       "region": null,
       "category": "noticia",
       "source": "Canal 9 Bío Bío Televisión",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "76c26fa0edd52b65115a",
+      "title": "Perú: Registran 358 f@llecidos por dengue y los contagios se aproximan a los 200.000 - El Potosí",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX01wbEpiWllDUENVaVIxOS1aZVgzZzRfM3pLMW1LbkxhTW5JZ2MwVS1tUGNJeXlvNzEtY0E0TEpCTTNXS3RXX1ExS2tOSldMc1laei02cTZzdWloYm9vOWo3X010a1N5YUJPc1dEMW96TzhPVWtzaEgtdUgyREFvZDdGNnl4bGFDNTYwVmFpcjdNRjAya2dBaWd3Ujg0MDdCVEpweUNKUnBfSjlnOVlzQ0I2OGdsb1N5YTcyODdYdm5NZw?oc=5",
+      "published_at": "2026-12-30T16:06:46-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "El Potosí",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -389,6 +425,18 @@
       "summary": ""
     },
     {
+      "id": "6b58df3cd6291cf0c611",
+      "title": "Fenómeno El Niño: ¿Qué zonas de Lima y Callao se verían más afectadas ante un desborde histórico del río Rímac y sus quebradas? - El Comercio Perú",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5",
+      "published_at": "2026-12-30T15:11:50-05:00",
+      "region": "Callao",
+      "category": "noticia",
+      "source": "El Comercio Perú",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "96e70f44a7a2bbc087cb",
       "title": "Madre pide trasladar a Lima a su hija con dengue grave en Pisco - La Lupa",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01MEtNMHRXb0o3RmlvTzlxNF9STkh0cGh5WVZCbTdnZHZOeHFaZllIbVkzd1o1N3puRDBPWUt1YkdBM1NreURrdjlER2pIbTdqTDNRNWlFUVVpN0IydVdRWUlHTElwWk5CVnVjbHpKeFozRmhHOUJ4Q2xiUQ?oc=5",
@@ -437,18 +485,6 @@
       "summary": ""
     },
     {
-      "id": "8e8afa5a4147891f7e51",
-      "title": "Gobernador electo de Lambayeque permanece hospitalizado por posible dengue - tvperu.gob.pe",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVBGRklibHFnYm8zWTFsN0xrSjM2bDUzUTNwampJa2pqRGZ3MVFHLVI0Sm1fZTBhemxPeFpWYWFDN1dFMDAxNFJCNXYzbm1ad0lYdkZEZ1VEY3NOOXJMd19jSzlrYm1LdE5pa2poWHBRZF9yUHpmODVIdUFNVDZsQkFXNmIyRnJfeDBpOWFzWG5TVmROa3VDMVNfWURoZENacGZpdU83YVVzTmhVV04yWFhmbHlKZFpac1lNcg?oc=5",
-      "published_at": "2026-12-30T15:03:00-05:00",
-      "region": "Lambayeque",
-      "category": "noticia",
-      "source": "tvperu.gob.pe",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "0626497c50ab0f08d75d",
       "title": "Fenómeno El Niño: lluvias intensas provocan daños en Tumbes, Tacna y Huánuco - tvperu.gob.pe",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUVo4RkJnUU1YLV96UWJHNGg2eXVuQVlOcG9FTFBzcWRRRXYzdU1XSnJVajhQdXFNVnJoTHlWcHM5R2hva1FxRU1HTFkzN3V1STB4eFhnTC10bmFGQXFlc2JaNXFfYk1JbUdiQ3FJSnBORFo0TDRjTjBIQ284czBKSGo3UkJTSjlIc3hMSElTc1U0Z0lUSFdZeU0wbEJYT0V5WTZ4SkFtTjIyejNhNjlSR1l1Vk15NnFzTERNVA?oc=5",
@@ -468,6 +504,18 @@
       "region": "Ica",
       "category": "noticia",
       "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "6142de87783d551c66e8",
+      "title": "EsSalud fortalecerá lucha contra el dengue en Madre de Dios con 20 nuevas camas UVICLIN y llegada de especialistas médicos - Diario UNO",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeUtwaGRkOVczNml3Z0l1SS1Odk1CSmxwLTN4ZWRrelNkRS00LVNpNzNzeE96TWZVZWdZeDNDenhjZVkwY09YVUFla04yT2d1dmloUUhLYW9DX3hLUWhnNGxGMHRDalBtdlVfT29oNEpNTTZBa21YbUhQcndZckgtOFNUZkNoTmFKTXJJUFBFc1Rscm1DZVVzNVhQQnRDT1oySV9QUzZBUzhwQ2gtRG5kT2gzS0VWREE2NTZmUDF3VTdHc3dfOWJETXZRM2hPc1pIVzlXV1ozUkdoT0FnYy1hZUppOWdWTjZBX3o00gHrAUFVX3lxTE15S3BoZGQ5VzM2aXdnSXVJLU52TUJKbHAtM3hlZGt6U2RFLTQtU2k3M3N4T3pNZlVlZ1l4M0N6eGNlWTBjT1hVQWVrTjJPZ3V2aWhRSEthb0NfeEtRaGc0bEYwdENqUG12VV9Pb2g0Sk1NNkFrbVhtSFByd1lySC04U1RmQ2hOYUpNcklQUEVzVGxybUNlVXM1WFBCdENPWjJJX1BTNkFTOHBDaC1EbmRPaDNLRVZEQTY1NmZQMXdVN0dzd185YkRNdlEzaE9zWkhXOVdXWjNSR2hPQWdjLWFlSmk5Z1ZONkFfejQ?oc=5",
+      "published_at": "2026-12-30T14:30:48-05:00",
+      "region": "Madre de Dios",
+      "category": "noticia",
+      "source": "Diario UNO",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -504,6 +552,18 @@
       "region": "Arequipa",
       "category": "noticia",
       "source": "Diario Sin Fronteras",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "4b1dfea8e45a62134b3a",
+      "title": "Huánuco: alcaldesa electa de Yuyapichis pide ayuda tras desborde de río Pachitea - RPP Noticias",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN3RYckJxSlYyT2dHdS0wWWFRQlpPaTV3c25aRDVOR0hYUF91dlpjZGQ4eDJwRUNXQ1c1UGt6NDNOb1hjTnc4MExUX2tSV1BjdWhoYVJwNTViZlN3aG5rRGYwYUpGN1FaNGdSblUtRlNIZFlDNTBBQUFGSm5fbjdtUEhWTkl0Um1hMHdfaVVuX2lSYzBGNnozUlplSlVERW9zN0J4cmxfTWJONkVxQUJrVFZLU2UteTgzazZxU1NGdUlrNldlTFg5UGVlbw?oc=5",
+      "published_at": "2026-12-30T14:11:47-05:00",
+      "region": "Huánuco",
+      "category": "noticia",
+      "source": "RPP Noticias",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -593,18 +653,6 @@
       "summary": ""
     },
     {
-      "id": "479b0012755b8fec3955",
-      "title": "Perú registra la mayor tasa de mortalidad por dengue en América - losandes.com.pe",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQal9ubm9fQVVpMHJGS1kxRGZ6Z1pOUC1VYlpnNE42QW5jdnZWQWZMWDlfeXpDYnpfRlJPWmxhNTMxemloV0MtQ1J5V3NEdUs2a0V3OGlvbFFpRmwtMFlkX0hqTW85UUEtVTVDNGhxbXVCVV90Z1YyQTBESWdSWld5TVhZUEZsS3ZJLTdxREd5cFA2QQ?oc=5",
-      "published_at": "2026-12-30T13:26:15-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "losandes.com.pe",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "dda654d49942eacbe6cf",
       "title": "Senamhi alerta por lluvias intensas en el norte durante Año Nuevo - tvperu.gob.pe",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbklBTU1QUEVyc2RUQ0hKalNLSjVHN2xLUWotX3BObXUzdnk1MmZ6LXZGbkxzcndPcERfZUJJQXBpT0ZzYWJ4cDB2TVhfcW5NRHZUZjZHWEdORWZfYUVrWGZzT0RJc0tWdnM4eEd2NEFFQVdkd2Vnc2phMWphSUJoWk1sMXI5TmpZZmdBN0JaNmdYbHpzak43VjY0V0xwUUJKY0tFd0VfMFdlRWxHQV84Qw?oc=5",
@@ -660,18 +708,6 @@
       "region": "Madre de Dios",
       "category": "noticia",
       "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "baca0bbfce1f444d1b19",
-      "title": "Se triplican los contagios de dengue entre médicos: ¿qué hay detrás de este incremento? - El Comercio Perú",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeGZhanVnMUdmeDBZeE50TDJUdVFmRWtidVFwWmIySXgyTU91VGUxTDZKYXZpNmUzajRIMmNXY2NaMUFRV1p4V3ZlUU5VZFVwSy1nQ1lJSy1vNk1vVHJxc1JCM0cxZVVvVUdBeldrYndKWVRULXpZdGpWcEtweXVtTzB1bHloQUkyS1A1TndNV2RIRkkwTHFNLTg0c2VkcVRkTGY2eHl4TkVkSTZITlluUjBrUXpzWVRvaTRQVFBvelN4RjNkV2NRNEtZSWJnOTU5Q0x5enl0UHVWajBySTA2cGp2WVJsUl9HMnNWR0hn?oc=5",
-      "published_at": "2026-12-30T12:44:52-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "El Comercio Perú",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -1110,7 +1146,7 @@
     },
     {
       "id": "38c0caab056196ca01bc",
-      "title": "Lambayeque reporta 12 menores fallecidos por dengue - soltv peru",
+      "title": "Lambayeque: 12 menores fallecieron por dengue - soltv peru",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rbm1idGJIVEx4ZzZFcDgwejZXN2ZteE5nN1R4X3lheFNDT2x1cnd6XzZrSEI1YWFTbU1QelBER1ZxRFdUMWdCMzJ5bEE1OUY2YUNGMjJUeWNzTnZtNERnQnBhUmZybnFGUVkzRXdZdzU1bHNB?oc=5",
       "published_at": "2026-12-30T08:27:39-05:00",
       "region": "Lambayeque",
@@ -1176,18 +1212,6 @@
       "region": null,
       "category": "noticia",
       "source": "Infobae",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "bf198705ac59f0d9b327",
-      "title": "Huaicos en la Panamericana encarecen pasajes de Lima a Moquegua - La Lupa",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UmZkNFhCRUUxOEtwSlZaTk5WaGZWcVpHYWtTVEpPRGRqd0NyaHJkcS05azVHcW9LblZWcWtlQ1R4MzktRmJHdFE4bkptdVVaRkQ5OER5NlpzVU1EMkNPa1E5LW5IaHI3bG5uLXhRMklHLUZrcF9rODNHbUE?oc=5",
-      "published_at": "2026-12-30T07:20:39-05:00",
-      "region": "Moquegua",
-      "category": "noticia",
-      "source": "La Lupa",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -1289,18 +1313,6 @@
       "summary": ""
     },
     {
-      "id": "23c56c2f1e8e32093634",
-      "title": "Arqueólogos de Moquegua protestan contra el DL 1759 y exigen su derogatoria - La Prensa Regional",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQmo0cnVnYU05UEVuQ21iUXNaeEtSTVhnc1dwN3FIWlhIX0RJZDZLdXF5WDNkYXJXUnRWM2thN0s2cVE2OG1GN2Rwdlp0YXVxdy15SVFfUjdTWEc5blBYTk9rQWxqWFhBMnJSRXlWNG9UdlRiZ2l6bFc0MUVmNWZVMTV0LVhtaVFEb0ktSHM3anNobWRsWUNORkR1RDNBWVdIR3RUcQ?oc=5",
-      "published_at": "2026-12-30T04:31:52-05:00",
-      "region": "Moquegua",
-      "category": "noticia",
-      "source": "La Prensa Regional",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "c1dc8d9540cf1f3e5d7e",
       "title": "Defensoría indaga presunto maltrato a 17 internos trasladados de Huánuco a Pasco - Diario Ahora",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHg1MjNsU0pMZVNhQnlKU3VOVHBqMUhfZ2paQ3ZOOVZ1UU1zaEpUUWYybGgydlMxaVY4OVVzTFFiMjZvRXlHSkVoYUVPSkNJM09TYjJjVGRXM3ZFbk9raXVxbUhqRFFON1pfTEEtUF9Nc3dIQW5ETS1NRVJJS1JfTl9jSjFXd19mQ1lPUzIyYkxIelRGWEFHa1ExRllhYW0tTHhzUkNUZjB3bEJkMHJJ?oc=5",
@@ -1356,18 +1368,6 @@
       "region": "Puno",
       "category": "noticia",
       "source": "Revelación.pe",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "a03bf8ad05eafd75d32e",
-      "title": "¡Indignación en Cajamarca! Niño de 14 años se enfrentó a un hombre armado para salvar a su padrastro - https://tolima7dias.com.co/",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQl9WaFFubFY3SU9FYTg3TDhONHVlREJldml5S05hRG1kM3NpSXN6MzBROElUYkZuX3BkUHhiWHh0dm1tTzQ2QldKX0ZDTnZIUXBYbTFQeWNocEhWRnQyNjVYZU1tYXN3WmZHMTByeEVBRi11YkVfZ1p3bmdTNkVWbWNILUp3T25DaS1DSHY0UUFQMmxqWmllOFZvMU1laXRmbWxHT3lDYjJRenJBVTFqY2pVcEpZY0gtNUVrMUg2S2M0TWg4QVMxeVgyVTlwZklEVkE?oc=5",
-      "published_at": "2026-12-30T02:51:13-05:00",
-      "region": "Cajamarca",
-      "category": "noticia",
-      "source": "https://tolima7dias.com.co/",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""

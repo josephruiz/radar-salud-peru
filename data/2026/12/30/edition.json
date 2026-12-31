@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "checked_at": "2026-12-30T23:48:46.178370+00:00",
+  "checked_at": "2026-12-31T00:28:23.178901+00:00",
   "status": "success",
   "coverage": "unverified_rss_discovery",
   "sources_checked": 27,
@@ -29,6 +29,18 @@
       "region": "Lima",
       "category": "noticia",
       "source": "Agencia Andina",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "baca0bbfce1f444d1b19",
+      "title": "Se triplican los contagios de dengue entre médicos: ¿qué hay detrás de este incremento? - El Comercio Perú",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeGZhanVnMUdmeDBZeE50TDJUdVFmRWtidVFwWmIySXgyTU91VGUxTDZKYXZpNmUzajRIMmNXY2NaMUFRV1p4V3ZlUU5VZFVwSy1nQ1lJSy1vNk1vVHJxc1JCM0cxZVVvVUdBeldrYndKWVRULXpZdGpWcEtweXVtTzB1bHloQUkyS1A1TndNV2RIRkkwTHFNLTg0c2VkcVRkTGY2eHl4TkVkSTZITlluUjBrUXpzWVRvaTRQVFBvelN4RjNkV2NRNEtZSWJnOTU5Q0x5enl0UHVWajBySTA2cGp2WVJsUl9HMnNWR0hn?oc=5",
+      "published_at": "2026-12-30T17:24:00-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "El Comercio Perú",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -82,13 +94,13 @@
       "summary": ""
     },
     {
-      "id": "eea3f0893908f72edb2a",
-      "title": "Colegio Médico respalda a doctor con dengue que denunció falta de atención en hospital de EsSalud en Chiclayo - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM0xsdER2Y0hSVUR3UGY4UHhvRXFKc3lvRzk1bWNpcmFaU3pTVXdXVjQwWGhtZDVZVzZEc0d0YzNQTlJEM3RlVmpSTDM0OXk1Y3FzakR5ZGpBTDYtaGtYZnB5aG1rc2FkbUVDSUtXd253M1N2WlNZMjVKcC12WGo4QXdRZ2NzMlJGd3A2R3BHN3pSaUh6dUZOZTFfWUlieEpmaVZpTzhrZkRvTlJiaFk4VVpIYktvV3hlZVhrSG9yOGNOelMtbDVxR2VIdjJZTG1mbEhOZG82bjZtS1BXYWZiYWlaTW3SAf8BQVVfeXFMT3lUUWNOQXowV0ZKUUNOcVIyMTBoY05TSE82dW51bWZqTThGM281dFVxU0VsOUNlYmExenQzRFZvV3FyaV9lem9rSGdzcGRVckFHMzlQa2ZreUNjSldEdzZKdDMwcjVqbnRRanU3T1lrRk1wZi1OZjNOcUFHTUczcG9GYjVudzdIaVFnSTY3Y1U0b3kyQnd0T2l1Y0w5Qm9MWFdxNDNmLW5DRTVjVGx0aWRYUkFydm5Ca2ZoTVdWa0Z5VERMZ2hQUnB1NzlFWkQxbDZkbzE1eHJZRDZwUXRoRFg3emllc2lYeHg0S2h4ZVdfRERCWDFlV3ZwUjQ1R2k4?oc=5",
-      "published_at": "2026-12-30T16:28:00-05:00",
-      "region": null,
+      "id": "8e8afa5a4147891f7e51",
+      "title": "Gobernador electo de Lambayeque permanece hospitalizado por posible dengue - tvperu.gob.pe",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVBGRklibHFnYm8zWTFsN0xrSjM2bDUzUTNwampJa2pqRGZ3MVFHLVI0Sm1fZTBhemxPeFpWYWFDN1dFMDAxNFJCNXYzbm1ad0lYdkZEZ1VEY3NOOXJMd19jSzlrYm1LdE5pa2poWHBRZF9yUHpmODVIdUFNVDZsQkFXNmIyRnJfeDBpOWFzWG5TVmROa3VDMVNfWURoZENacGZpdU83YVVzTmhVV04yWFhmbHlKZFpac1lNcg?oc=5",
+      "published_at": "2026-12-30T16:33:00-05:00",
+      "region": "Lambayeque",
       "category": "noticia",
-      "source": "Infobae",
+      "source": "tvperu.gob.pe",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -118,18 +130,6 @@
       "summary": ""
     },
     {
-      "id": "6d593cd795115d3975fe",
-      "title": "EsSalud fortalecerá lucha contra el dengue en Madre de Dios con 20 nuevas camas UVICLIN - Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR2J0YW9VZ1E2eWYwN3U3TjVEUEZmMXVXb0Fvbm4zSzQ2ZGltRHdjY2Z6Wl82TE5GSW9JOHItUng5WUZaV1p6ZHFTSm51X05YYVRRRENnSzNmVldVbVV4U2VjYXdGSkkxdG9BaXBDOG1TUVJXNXBIQ1F3OXh5a05EeWZraFRnU0pBZzhGSHc4dldMTkNFNFBUWXdTLWF6YlJ4V2dYUEM3Y0pJRk9YeU1HLVpuMlA2RUlLM2wtVEN3?oc=5",
-      "published_at": "2026-12-30T16:10:00-05:00",
-      "region": "Madre de Dios",
-      "category": "noticia",
-      "source": "Agencia Andina",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "51e5af56fe1da86c9bfc",
       "title": "Perú registra 358 muertes por dengue y se acerca a los 200.000 contagios - Canal 9 Bío Bío Televisión",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcHpQUzJwZ0NxQkNrblV2cW9scGtpemRLVUlHeDlVamF2TGFuWHpHOGxqcUM3Z1dyaFQ3OTlVemFUbEktV3c5SGQxNkJiUHJDZmVGajFZa3lqSFQ1a0gxcHlSYXI5REtEZjQzSnJJUW1lTHhaYjdvMU4yQll0TlExU3hEMW8xVVZaN09iSmFoMXFwSjFjXzdHUnhZZUQwdjVvcmxCazZLLXdBODZSRVFoUDdiLWlSYks5MkVkWjkyczVrR2hkNGhFbmR4NA?oc=5",
@@ -137,6 +137,18 @@
       "region": null,
       "category": "noticia",
       "source": "Canal 9 Bío Bío Televisión",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "76c26fa0edd52b65115a",
+      "title": "Perú: Registran 358 f@llecidos por dengue y los contagios se aproximan a los 200.000 - El Potosí",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX01wbEpiWllDUENVaVIxOS1aZVgzZzRfM3pLMW1LbkxhTW5JZ2MwVS1tUGNJeXlvNzEtY0E0TEpCTTNXS3RXX1ExS2tOSldMc1laei02cTZzdWloYm9vOWo3X010a1N5YUJPc1dEMW96TzhPVWtzaEgtdUgyREFvZDdGNnl4bGFDNTYwVmFpcjdNRjAya2dBaWd3Ujg0MDdCVEpweUNKUnBfSjlnOVlzQ0I2OGdsb1N5YTcyODdYdm5NZw?oc=5",
+      "published_at": "2026-12-30T16:06:46-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "El Potosí",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -214,18 +226,6 @@
       "summary": ""
     },
     {
-      "id": "8e8afa5a4147891f7e51",
-      "title": "Gobernador electo de Lambayeque permanece hospitalizado por posible dengue - tvperu.gob.pe",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVBGRklibHFnYm8zWTFsN0xrSjM2bDUzUTNwampJa2pqRGZ3MVFHLVI0Sm1fZTBhemxPeFpWYWFDN1dFMDAxNFJCNXYzbm1ad0lYdkZEZ1VEY3NOOXJMd19jSzlrYm1LdE5pa2poWHBRZF9yUHpmODVIdUFNVDZsQkFXNmIyRnJfeDBpOWFzWG5TVmROa3VDMVNfWURoZENacGZpdU83YVVzTmhVV04yWFhmbHlKZFpac1lNcg?oc=5",
-      "published_at": "2026-12-30T15:03:00-05:00",
-      "region": "Lambayeque",
-      "category": "noticia",
-      "source": "tvperu.gob.pe",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "e58c30161ee148a6a7fa",
       "title": "Ica: vacunas contra el dengue se agotaron en menos de 24 horas en el C.S. La Palma y casos superan los 2800 - Diario Correo",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUZvX1RwZUlSWkVQOUpwWDJSSnBpcG0yTWpjUEhTRkRpZEthdzVUT2ZCWWplMF91OXBFVzFGWHdnLWpCcnN1Q1Y5UmxDa1A1NWhyYS1XSDZWTGhlUU43b1VKY2FnMnFRWXplY3gxbDZWRkdhUXJEZlM0MXI3aTVwcWR1Q0VlRlRRaWdORHdaTHg5anJsbTg2TTYteF9hM1lxQ3k5WFl1Y3AyMmtpSF80ekl5azgwalFFQ3FrbG5TNlNaa202aGdMbjRDQUkwSUnSAeMBQVVfeXFMTzNuTkowblRlM0otZWxSMGt4blpQTjFmeUNINlVhNi1GTjczRm4tS0syVkI5T09vSzFZYzdZSTBmeC1OYXcybTFtNlpucFg2T0NmZUF6UWZRQnljZHJYMnFIZXI0TXMwQkJZYWU2ZXJvanpva1Zldm9SZVVSTkRXRWhXcWx6U1BUVGpNY29WV0U3c3BhTU8ySlVhWFUtSl9CeUFLQ1J4RDdzckJUcVJTcXZrbERGNDdXNnpiSm0xc01LY2ZiQS00cTVPektwbkVMYld2NEtSZG5Cbmp6SDdwazVkNEk?oc=5",
@@ -233,6 +233,18 @@
       "region": "Ica",
       "category": "noticia",
       "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "6142de87783d551c66e8",
+      "title": "EsSalud fortalecerá lucha contra el dengue en Madre de Dios con 20 nuevas camas UVICLIN y llegada de especialistas médicos - Diario UNO",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeUtwaGRkOVczNml3Z0l1SS1Odk1CSmxwLTN4ZWRrelNkRS00LVNpNzNzeE96TWZVZWdZeDNDenhjZVkwY09YVUFla04yT2d1dmloUUhLYW9DX3hLUWhnNGxGMHRDalBtdlVfT29oNEpNTTZBa21YbUhQcndZckgtOFNUZkNoTmFKTXJJUFBFc1Rscm1DZVVzNVhQQnRDT1oySV9QUzZBUzhwQ2gtRG5kT2gzS0VWREE2NTZmUDF3VTdHc3dfOWJETXZRM2hPc1pIVzlXV1ozUkdoT0FnYy1hZUppOWdWTjZBX3o00gHrAUFVX3lxTE15S3BoZGQ5VzM2aXdnSXVJLU52TUJKbHAtM3hlZGt6U2RFLTQtU2k3M3N4T3pNZlVlZ1l4M0N6eGNlWTBjT1hVQWVrTjJPZ3V2aWhRSEthb0NfeEtRaGc0bEYwdENqUG12VV9Pb2g0Sk1NNkFrbVhtSFByd1lySC04U1RmQ2hOYUpNcklQUEVzVGxybUNlVXM1WFBCdENPWjJJX1BTNkFTOHBDaC1EbmRPaDNLRVZEQTY1NmZQMXdVN0dzd185YkRNdlEzaE9zWkhXOVdXWjNSR2hPQWdjLWFlSmk5Z1ZONkFfejQ?oc=5",
+      "published_at": "2026-12-30T14:30:48-05:00",
+      "region": "Madre de Dios",
+      "category": "noticia",
+      "source": "Diario UNO",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -281,18 +293,6 @@
       "region": null,
       "category": "noticia",
       "source": "El Peruano",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "479b0012755b8fec3955",
-      "title": "Perú registra la mayor tasa de mortalidad por dengue en América - losandes.com.pe",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQal9ubm9fQVVpMHJGS1kxRGZ6Z1pOUC1VYlpnNE42QW5jdnZWQWZMWDlfeXpDYnpfRlJPWmxhNTMxemloV0MtQ1J5V3NEdUs2a0V3OGlvbFFpRmwtMFlkX0hqTW85UUEtVTVDNGhxbXVCVV90Z1YyQTBESWdSWld5TVhZUEZsS3ZJLTdxREd5cFA2QQ?oc=5",
-      "published_at": "2026-12-30T13:26:15-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "losandes.com.pe",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -353,18 +353,6 @@
       "region": "Madre de Dios",
       "category": "noticia",
       "source": "Facebook",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "baca0bbfce1f444d1b19",
-      "title": "Se triplican los contagios de dengue entre médicos: ¿qué hay detrás de este incremento? - El Comercio Perú",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeGZhanVnMUdmeDBZeE50TDJUdVFmRWtidVFwWmIySXgyTU91VGUxTDZKYXZpNmUzajRIMmNXY2NaMUFRV1p4V3ZlUU5VZFVwSy1nQ1lJSy1vNk1vVHJxc1JCM0cxZVVvVUdBeldrYndKWVRULXpZdGpWcEtweXVtTzB1bHloQUkyS1A1TndNV2RIRkkwTHFNLTg0c2VkcVRkTGY2eHl4TkVkSTZITlluUjBrUXpzWVRvaTRQVFBvelN4RjNkV2NRNEtZSWJnOTU5Q0x5enl0UHVWajBySTA2cGp2WVJsUl9HMnNWR0hn?oc=5",
-      "published_at": "2026-12-30T12:44:52-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "El Comercio Perú",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -551,7 +539,7 @@
     },
     {
       "id": "38c0caab056196ca01bc",
-      "title": "Lambayeque reporta 12 menores fallecidos por dengue - soltv peru",
+      "title": "Lambayeque: 12 menores fallecieron por dengue - soltv peru",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rbm1idGJIVEx4ZzZFcDgwejZXN2ZteE5nN1R4X3lheFNDT2x1cnd6XzZrSEI1YWFTbU1QelBER1ZxRFdUMWdCMzJ5bEE1OUY2YUNGMjJUeWNzTnZtNERnQnBhUmZybnFGUVkzRXdZdzU1bHNB?oc=5",
       "published_at": "2026-12-30T08:27:39-05:00",
       "region": "Lambayeque",
