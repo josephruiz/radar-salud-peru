@@ -1,9 +1,105 @@
 {
   "date": "2026-12-31",
-  "checked_at": "2026-12-31T19:52:50.067657+00:00",
+  "checked_at": "2027-01-01T00:33:31.977822+00:00",
   "status": "candidates_only",
-  "candidate_count": 60,
+  "candidate_count": 58,
   "items": [
+    {
+      "id": "c00e972e77c7b85a17ca",
+      "title": "Dengue en Lambayeque: 192 muertos en 2026, entre ellos 20 menores de edad - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOURSQVdKTHJvQUtHVGhRNTNWYTYwMDVkSU83UWh3eEMxTTFfQWRsdk9rOTNQREhzWXdsazFaNGJya0pZSVhDVGlBNnplMnNaZ005cWJjaFdTV3JjQ1haeTVKSU8yTWFwanU5cGxZVUJEVVI4UHNmU2JZNEt1NVNNR2VtdmU0dm1qWmV3WGczMUxEVndXNnZoUVhxa1VtbTdUaHdRN1p6ZFF1WVRCeVI2ZUZyTDVHUFNkS1UtZlR5QS3SAdQBQVVfeXFMT3ppREQxOHU1SDJDemRySFZzVDJLQ1FyY1V2ZmVZVEllZW5tMmhyWkR0YWtQZVVoRTc0X2ZacFpQR0Ezd2tRSFZicTZiZ0dLN09sYlZFV2hZVTJWRjBuVkVRdzJudUU4MGROeUJXcWdXS255Q2dwVkh1QV9YV0dvRmtvMzc0R0ZVbEhkRjRBQWV0VERxZDhDNmE5bEpzV1ZtbllldlhqN1R4N2RRMExSVUp3Y1ZQNWUwNl9LWXpld2dBTWo0NDUzclBSdTNsc0ZMb3pmakQ?oc=5",
+      "published_at": "2026-12-31T19:04:16-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "5d10e1b1594faf098ed6",
+      "title": "Perú: aumentan 35% los casos de dengue entre médicos en diciembre, crece presión sobre hospitales - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNODB4OGtab05XVmhBY3BqREpXd1hCRjBDazNFeEVRSkF4MWZSTGhEa3lUX2dRbVJtVlJIdktnZm5jbzZGSnBmMk03aXFsSDZ0NURHUmgxVWpueHdKc1U2bDZ0M05MdXEtS3JfOTJhaWp3cW9vSnlwSFAzNmFXa3VpQlVVdXRseGNzeDRNNWdBQmwyNXJyMDFtdzRQVDdERnZMNDFHaVliSGFHd0tZaVdtRGlzU3JhSXFCYW1XbFh2MVNBUTZVaEl4TVZsLXhadDNkM0E3S0hXMmplM3BHQ2Q4cFkzTkpFeVVINGVlUFoyc3UwQQ?oc=5",
+      "published_at": "2026-12-31T18:15:05-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Los Angeles Times",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "1b9023e2b64b488f21b5",
+      "title": "¡Indignados por deficiencias! Odontóloga muere tras caso grave de dengue en Ferreñafe y novio revela carencias en la atención - Trome.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY0hneUtxMWcwN1NTMmJKMmxqMFlBQUdEZi1VZTF0dFFpWTlyT3ljNjEzMFVvdU43cXVhemU4MzVLdUxRa0ZUbDljR2tGcUNxVmRoVVNyZDRWelFGVW05Z3BmN1dZQkJ3djlQSkpxR013b2ZTVWFXaDIxWkFGVEU5MEg0Sjk1cFNON250UG1MckphTFhUQlVYdEh1Q3JwQlJhWDFnbEU2bnFNbGE2Mjc3cjA2S2hYZnBWTlFmanZyMm9ZdEtCWXlzdHlSeDJMV081ZjdlSVBoTl82T0pSS19lVDNMODJocXBqd2FHZXhNd9IBgwJBVV95cUxPdThqMFc4QmVrLWptbWFmNVZMNnUxVDFkY241ajhIQjhNZ2FPbF9tbklfdjRzcXBMOVVOa2VUWHktVlRGN21rTGc4dDB4dFQ0azdEaG5JYUQ2SjBjUk1sVGowMm03NHJjeERxbUFveEhidUVaajBtalkzeXFUOS16UmVkdm43bVItdlJRYzE3Z0lZTU5PWmwwMjB4Z0w3Tmp4SWJ4c2xDVUpMZV9IS2QwTzhWMjJ2ZkktYUZEVVlhT0QxRHpLa0RseklnaEU1SlJVbmJLMWc3TGtCT2NuZlBoWjNpR0RadXlkTkpFWVpJbEZpcnJhWm1wbFJoQV8zcWVIbGxZ?oc=5",
+      "published_at": "2026-12-31T18:07:08-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Trome.com",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "6dc5270595436817592d",
+      "title": "¡Quiso salvar su moto y el huaico se lo llevó! Video capta el preciso momento en que joven es sorprendido por una avalancha de lodo y piedras en Pasco - Trome.com",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQQXFOUUhIbGRmYzRwRVpjZjd5WkprY0NITnBvTG5WSW1ZeHd2MWFHWGM3Ul9RSGp5dEZQdTNRM2M0WFRlNjJnUFBDTW43RE1qcEhmbzNMc0tkTk0tenZWcUtqWFNzZUJDMmUzZVFhemtJVTFWMFhyVWs4TWNtVHVxWWh3R01KanF2OE01am9ENmI4OEd3UjNrY1g5dFdxa1hyeURTSTNtanBCQm1NeWlYTGxJUV9Dc1ZuQk5tanY0YnlQOU1UeV9zMmx1REhacHNiQWliWU12SFNIdE1WRVdmNlZiQmYwY2FPNzZya3pRYVlZcGNIVkJ1OFFydUpNaHRXeEZ3bTVrTUlUaUhIUGxrSEJPQjlaZFRyUlI4dDJhbk9nN0Y1ZHpLRGJ0aVZsdWphcURj?oc=5",
+      "published_at": "2026-12-31T18:02:25-05:00",
+      "region": "Pasco",
+      "category": "noticia",
+      "source": "Trome.com",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "587571b8e6c1d6187dd8",
+      "title": "Dengue en Tumbes: farmacias sin paracetamol ni sueros - La Lupa",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLWo0WHl3RGEwOW5oZXdpLUYtaUlLZnd0d3lSRVdaTnlJNEQybnRyMlNScXNVandlMVdLbWstbUtoQnFYSDZkMmtuSldwTC1MWmlDZTcwbzVQd041eEpia3FrUTdyekUxUmM4bkswMl9OVGJ3SHpIZHg5ZmVhTW5BM2xR?oc=5",
+      "published_at": "2026-12-31T16:47:58-05:00",
+      "region": "Tumbes",
+      "category": "noticia",
+      "source": "La Lupa",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "094dbf8979e17d206af1",
+      "title": "Tumbes: reportan desabastecimiento de paracetamol y sueros en farmacias privadas por aumento de compras ante el dengue - La República",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTkgtSy1IR0dXX041Ry1PVW5qWG85X1FKSXdHTGRlWHowNXFkRVc1MjJaVTJPdXc0NkpQNUE1bjlYbjBlSGdSSTFrRnItT1huNDFPeWtxeVN6Tzh6UXJoS2JyU01palFfRUY1OG1GNlBRMThteWM5Si0tS0otZ1NIRmJ5N0xOcEIyVXBFY3htcGdfQnFiYnpxbG9pUDdoLVVrdGFfblBXY3A3eEtkNUNSTk1yenc1cG9PMmtleVc5SmdHRlBNOEpPWjVINE05Z282QmJha1JFSTdrT2Y2T1Y1NUMwUFZ1bVUydkt4N2ZSRkJkdC1NVzc5Q2wtSHfSAYICQVVfeXFMTldtUklZb0N3QXltVnU4WktZaGx3T2hNWnJfODFCQ1NLYkUwRDhXeTl0aG83OVpmenY3QnRtbmViWGZCdzgycHNJSXpRcWQ4SVV5VEJ0WXBvc0hXbkFJTjJsZmRMNDhkaGlzdXBhT284bXFyOTdsSXpVcmlnYllOV0FMWnkzRFNGUGpGNV9iMFo0MzZmVHZJNk5fZjlXYUd0TnZIMV9KZW9SVHNaeWJlX3NJZEVKQ1owNloyOEZQZ0ZlNGVPc0VTWC1MdjZnVkd1MzB3MnlVV240Qk5zYWJQck4xaVNTY3lrNldZeVhaX29EMWJ3dUg2Y2k3NENDcUxic05R?oc=5",
+      "published_at": "2026-12-31T16:07:29-05:00",
+      "region": "Tumbes",
+      "category": "noticia",
+      "source": "La República",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a5c1d927e6b599ae10d7",
+      "title": "Tragedia en Lambayeque: Se casó y un mes después falleció por dengue - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW5zWkJQY2Z5U1FUU0ZiZUtkdGxpbmdJMHZwT0pINVhFVU1ldGxQMmFBMWZfWTduN1FzdjFIcF9aanNNVjR3SXdpSTFhdmFOdmtBazdoMHF1Qk9WNVhGd3M0c0o5T0tnSVQtb3Z5ZWV6RnMwcldEV3o0ei1QYUhmbWJzNWpyM1lWeFJONklpSm50SXBJM29iUEE3UFpQMVdhUG5NRl8yTlR5dWF00gHHAUFVX3lxTE1EODVrVE1MVWRjd2tlLVN3SU5LUDZPZEJkUDVpc0R2OGNZd253cXhhVW1BcVBrYVhyN1dFa1JrOF9yMTZSeHF4VGlDWDdSWXdXaVVvcG02NVp4Z3RzUHd2ay03NUJMZE0weHotWHgyVVI0QUNQdjByT0Y2Z0M4T2RFMXFuYkRkeC11VXBjdnRuZEhPTndKQVRfODhkdUV5NDJSSmxyR1JUOVFRRFR6aXNzTXFCZWNUNFpFNERGcDZCMzd4MTBlOGc?oc=5",
+      "published_at": "2026-12-31T16:06:00-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "34508cf1d878d961cce2",
+      "title": "Exitosa Noticias. . 🔴🔵 #ElInformativoDeExitosa📺📺 | Una odontóloga, procedente de Ferreñafe, perdió la vida a los 30 años tras padecer de dengue grave. Al respecto, su prometido denunció presuntas deficiencias en la atención que recibió en el UVICLIN del hospital de la mencionada provincia y cuestionó la falta de equipos e insumos para atenderla.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc1BQbXJtY0VoMl9Eem40aHU1UkV2MjZJRDdBdFF4aHh6VWN2V045X3lOYlFuS2JRbmRvalRtOXdkd3Y4NEJXODdvaTNCWFRnMkRNZU1hMm9BYWF1MjNZOUhIZlBnQXJkcTk2MFh1WWZlUU5OUDFhcUtoOVdHUmR2cHh2TGZYMy1UVUNvdHdwN1ZaaENBUDhUdTA0Q29IclhYLWhHZW1MV2hMRjdCeXlTLWdXS3Z6TlNKUWEzQmpBcmRfM0ZMRjNUQXRtcl84NE5FVTRFT2FTNERUZFoyRi1HeFM2NHpnMEd0QWNOamt5ems1RVk?oc=5",
+      "published_at": "2026-12-31T15:04:59-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Facebook",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
     {
       "id": "2c18010b0e7fb71df9d6",
       "title": "Diputada Verónica Yonz realiza visita inopinada al Hospital San José de Chincha - Diario La Opinión Ica",
@@ -12,18 +108,6 @@
       "region": "Ica",
       "category": "noticia",
       "source": "Diario La Opinión Ica",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "dc9e66edc4f2e6dfe2ca",
-      "title": "Comando FEN: FAP reestablece puente aéreo Talara-Tumbes con traslado de personas varadas - tvperu.gob.pe",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWmdOVFEyaWpkOWIwNjFab0ZZS2pOeHhPcWptWVliU3lfTFFGR3BSb1hTd1dWdVowcTFxYVBRdHhUUEFqV0JkVEUtaFlKSjdfd0poZDRJTEkxbjQxdGpVWEdSc0JlTEZsNDhpa0JrQmV1Q295STVWa3pjNTJsanZGTFA2Nm5xTVplRExBUzVKTTNONlhReWdqQ2sxQXRWanVyd19OSlFJUENZTE9HakJzX2NPQ0xQSnNaM0tiVk1kc3JPYkU?oc=5",
-      "published_at": "2026-12-31T14:14:00-05:00",
-      "region": "Tumbes",
-      "category": "noticia",
-      "source": "tvperu.gob.pe",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -65,25 +149,25 @@
       "summary": ""
     },
     {
-      "id": "216e76bfb585884676c6",
-      "title": "93,1% de UCI ocupadas y 258 médicos con dengue: así llega el sistema de salud a 2027 en medio de un Niño extraordinario - La República",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUW1HQVhNaVlBdS1vajVwdl9tbzMtOE15eU5oLWxyRE5iWlRWT09OZWh2Z1RDQmlqMW9kWUk4MFRvdmZST1lVT19ISnRKVXhIdElMbUw0bDI0ZWRral9ZQWd1S1ZDODJ5OG50bVA5NmFPY0RaR2drQXpyVkJsVWhwMDkwUlJKdm9TTkFac19LWUhkbHpncWlBU0ZIQ2NYSXo1SHNwemRnOVM2T3E0U0tydERCR1BvamJhTTBKNXFKUjBNYkhsR1pMeC0wR21ZSWlOZ1JsN1lZeXY1V18wNFZhTC1ZVTBMeDNldFhQVldEbjlvZHRpNTZjdWlud9IBgAJBVV95cUxNZmk0cFBFQkxleGhVZFZJRVFZcHRURWkwNi13LXZveXQyR1NKUzZYSXVEYXJ5c25HdWRJU1FTbW5HclJvS2p3RUFKMGdReWVzcXEyY3M0UWRFS0xBNTlhXzloRDdCNmxvU2l4eHJ0UE83dUFqMGRjVEJoaUp5dzdsYkJKWVB0OUNyTmxXVEtqUW8zcUxZa3hjajlMUE9FcnBhZHdJd2VpMkJTV00yXzViTXpERHJjT0IwaUwyVzh6VVpISWljVDJXMzRrX3lYa0xROTlZRDJ4SGljbWJfREwtNDJKRTBFSWllem1pRGlETzBNOXFKbjl4akhpSjc2cVhv?oc=5",
-      "published_at": "2026-12-31T13:39:53-05:00",
-      "region": null,
+      "id": "e6bf2d8a1fba9f1468d3",
+      "title": "Inundaciones en Piura: casas y calles inundadas desde hace varios días tras intensas lluvias [VIDEO] - RPP Noticias",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTlpZQjRKQUFOYm9lSWx0NFdsSWhvWFpZNWVMSjJpbTIxVEhHVTZkX3NCU2dYN1JJNmpuWVp0R3h4eVUzZ2syVTc2WlBsNGVrMi1tVndKRmQ3X2RZSkJCcTBvWGh1R2NoREtxZlBJTVM1QzRhLVhUNnJETXlFQW9pbmZhUTlybS1xUU5pVlduaUd6N0I5YUl5WVQ0ZlhVMFBZbTFIcWtaRFBJRmFYUG1qUk1tX1hiVnlSaGF1YVdSaHhnQVhQXzYtd0tDSk5hbUZQaGM3dXZEQVlmSTVjdWw2Yk1RdVRqa0JWcnFnaFVaeHVJWDF4aFZTSi1R?oc=5",
+      "published_at": "2026-12-31T13:23:35-05:00",
+      "region": "Piura",
       "category": "noticia",
-      "source": "La República",
+      "source": "RPP Noticias",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
     },
     {
-      "id": "d6906b868471775aa6d1",
-      "title": "Región Cajamarca cierra el 2026 con más de 1.2 millones de turistas y destaca crecimiento - Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmJ1SDJBZl82VndJMmEzS1NQMG5vQmd1MHZzN3hPWXB4cW9fdWhyUmFrRWJPa2ZybGF1UHVkMHEwMWNrMkJveTBxNGNLdE5JXzZyOWlSNTYyQzJjRHNQS01vRndKV1I4TFRpVG9qQUcyeXd4cVB3Ym8yYTRGc0NhRUpoSEl5WEloZmhGcENrVzdXQWJkMFBaeXdpdUc2VmRKem05dTc5S2NXRUY1ZElCSGhUQkRyU3VmYlFneEw1cw?oc=5",
-      "published_at": "2026-12-31T13:31:39-05:00",
-      "region": "Cajamarca",
+      "id": "58e49892942b73809df3",
+      "title": "Fenómeno El Niño: Gobierno reforzará acciones... - Panamericana TV",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY1hheTJlTDE4QWFGRUJoSjZQVHNRNnhlQ3p2eTFGMVgzZGtueVpiRXdQeE9qd3N5NnJtbC15OE1zMU5sTFdPaHFfNGVldVlZY2VjNlhFeFcwd1VQRzllR29LZ0ljbEgzOHdYb2VxRWVpbm9ZRG1kallfSk9kd2hWbDg1Y0lJN3k4SWlqMnB0eXZxUjdrLUltTWZhZjJnSFZ6bGtYMFFYbkTSAa4BQVVfeXFMTXd2ZU50dEJxdHNhOGRvREp0dzBzUlhhRmN1emZDTjBuR1Bnd1FqWmp4dlFyWTJMTWVwZ1E1ZDNlSmRQLVdoY2U4ZjMtaVVUQmg4ZEpYRVNldlhTVTJ2QXU5NUdnRXdkbF9ZQVNVSzFqNkdsYU9NVWxzbGszUlpxTVJtUGZ3RU5wT3NnbzhPa2pKWWtxYm5ISUR3MzVrMHVHYjgydTZpMmZYYjVZTEJn?oc=5",
+      "published_at": "2026-12-31T13:22:22-05:00",
+      "region": null,
       "category": "noticia",
-      "source": "Agencia Andina",
+      "source": "Panamericana TV",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -113,30 +197,6 @@
       "summary": ""
     },
     {
-      "id": "59822155ad2c5c647073",
-      "title": "Crónicas de salud: El fango que nadie fiscaliza y la leptospirosis - El Peruano",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN0EwMmhRMmwwNmJCVHZLQS1HSDM2alQ3Mk9sWEpJZThxT3hXQ1dmR1M0aF9QQ1cxSzJHNWtVYWR1SkpWYVZ0a1NmOVBGcERscjFHWExLVWVTTkFNb2tjR2dkR3lTX0VIVlhsWUVEWWtJbV8yekZoNEQteUlfaDZCb1VwaWRRMGxYRXo1QVhHaWlvemlsYWZNX3VLSGM5aHdJRmxR?oc=5",
-      "published_at": "2026-12-31T12:46:00-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "El Peruano",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "1908180606177aa86fa7",
-      "title": "Vacunación contra el dengue: padres de familia esperan bajo el intenso sol durante última jornada del año en Miraflores | FOTOS - El Comercio Perú",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQaURuUnFwb3g0TUtuSjF5Q2E2QVFIUy1UeE5kZFdMd0p1Q3ZYakpZRjBuQlZTd0RtMjZaUVdlcENxTVhaX2U0eEpubURUb0t4d0tuZ0k5UWpFSkJLQktmeGZiOXVCaWJRR0ZYTUpoeFlKVXVKMEFraDBiQXpZY1NDTjdFLUh0TGtqdEliTVc2clc1REJCWnZnZlFvZjNuSUpOa3NFTVF2dVltSFFPYktZRkx1RmR5ZnlhTGtzQnFaR2tMc1lTYWxsVl9fLWVmSVhNRXRTb3EzZlFCVjZraEczZTRQYkZaekJaSUR1UXUzQ01zdVNQZkM4YU45eHpMREJyaURhUTRMb3JSLUM5cmpTVzdldWdOOVRWcktpUmFR0gGyAkFVX3lxTFBQLVh2dlNMdWdJVndfQ0pSX3ktbUxGdDJvOG1BQlJiZkV6cWl5M05mbGJSMmlrbXE2M2YzWHVoRlcwemxqZTdsaHVNdDR6bThDdTBpNlBOdjRBLWNXMG9pWTByMTZiNk83T3AtV00xWkdwZU54Y001NWZkdXIyOXQzeFpYQlc1SGdXWkF3YXlJVXlWS29yaFIxV3JLM293RmVlcG9WX1JITjdlTkNVemY2ZnBWUjYyamRuQ00yR21nY0VlNlNMN1NIeURrTnRfenVuNk9zcFBWRTNuNVh5dkVKYUlHTW4xSmg3a1paM3hnWE9VUnN6eUZRREo5OFN2OTB5VlM3d0xZSHpHOVptb0t4Q2VqU05GOV9NaU1CVm16d19PZFEtU0FuRlUyN21ScU5odw?oc=5",
-      "published_at": "2026-12-31T12:21:17-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "El Comercio Perú",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "c829eac76e4a211ffcf7",
       "title": "Arequipa: Enfermeras del hospital Honorio Delgado denuncian despidos y déficit de personal - El Búho.pe",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFVEOEdNdXpmemJFSWFLYXlMZzY1QWFhdDJHQ2E2SV9HRVVoYmZRODlKdWtNdDZaOE9IREZNbUxWa0RRTXVPV2VlMVNzc1ZCUmlUcTd4aE83MkRWUlZLdDJrMXFCQVBuRmwtVThJR2ZVb2R4aThnUjNFbFBhSVVoRU5GWW9OTHJxMm02aXNQN0RkRUZ5NHo2U1AtTXRFU0FQMHBUQkpKSDQ3MUtBZWEyM25KeU1ocVE?oc=5",
@@ -149,25 +209,13 @@
       "summary": ""
     },
     {
-      "id": "958aba37d25b7bfdb709",
-      "title": "Cajamarca: mujer de 44 años falleció durante vuelo desde Lima - soltv peru",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PTFRPWG1YbE1SMU4zQU1taEJRRFgwNTZwQ3c2dk9TcnMxNzg4NVkycURWY3VLRmdveFhlNHVxeC1RTUJlcDBGeTJIeUtlT1ZGb1pUMXV3OU5MRjNkUHBPMTU3UTNUNlZrR2Jpbkk2XzcyUzd0aGRwakRkakY?oc=5",
-      "published_at": "2026-12-31T12:19:16-05:00",
-      "region": "Cajamarca",
+      "id": "8e8476361fb1dc1e0c72",
+      "title": "La Provincia incorpora productos con nicotina a su normativa de prevención - Ayacucho al Día",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0llMDJlbVpzSGhMSFN4c1VFUl9kWlhPR21rN2piX2lseW15cHBoYlZhV3M4MVg0VTA5S2R4LWY5aFh4em5iZ2sza2Rjd3VCT0FqTXVXUUJqdXhIaUJYanlyZnNMXzNmVm1IM2NZVVQ5T2huNHFNb0o0aHZ4a1dyY1VYT2YtdllNTm1IMmRCU18xOFBxWF8ycTR3d0hPUXpOTFh3STFUZw?oc=5",
+      "published_at": "2026-12-31T12:03:47-05:00",
+      "region": "Ayacucho",
       "category": "noticia",
-      "source": "soltv peru",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "0c263eb332c070883d1f",
-      "title": "Rondas urbanas de Cajamarca continuarán operativos en bares - soltv peru",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUEpyVHJtZndTd2FyNjVhcjVGSFIzRHZ6QWFhSlBRN0NDcWx1VncwU0I0SldwMXdmTWNtRWMySEhaVHE4VEUtTXlKZjhMRE1RLTlONkUwR0haeE50T0Zhc01sLXRtOHVOZjM2SkltRGpzUHkxdjdMN0Q2cFJjRmttM3JB?oc=5",
-      "published_at": "2026-12-31T12:16:31-05:00",
-      "region": "Cajamarca",
-      "category": "noticia",
-      "source": "soltv peru",
+      "source": "Ayacucho al Día",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -257,13 +305,13 @@
       "summary": ""
     },
     {
-      "id": "c434b18df6e85165d150",
-      "title": "Clausura del Hospital Privado: qué va a pasar con los pacientes que están internados - MDZ Online",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGxISlVMNFJfOHhyYU5FWEQxYlpMWlVYbk5ma3R0cHM5LVVsekJsd3lwNE43ZHRER3VnbmlXeDdOYVhkMGpFRFVORkk1ZjZyMnNvMVNFNDBEUDFTZjJzc0ItaUh0Rjg3ajhJRmpCczJ3UzFyU2R2UlRsZFpRNmVJNzk5YXJ1VjkzaEprYkdkdE1FTE9rWFoyRGo0X3JVb0xyUnloUWM4NVRlOVpxTGt1LUZZZXhFWWNn?oc=5",
-      "published_at": "2026-12-31T10:33:05-05:00",
+      "id": "b07800acabcc52fb9e88",
+      "title": "Cortes de luz hoy 31 de diciembre en Perú: regiones y horarios - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUC14WExUTHByYkpvSGV0TXQ1cktKNVhCVF9ZYUxJMV9Ob05Kb256SkgxdkZPOVoxSEpXdVh6MURpU0R5SUQ2dWo2RVlzM2J0STNETUFkZWtVYzJqeEhfNm5VT1E1bkZJYkIxZXBjNTlHamcwMUhPTzhlek5uN1VlV2xMOGdNdjFDMnF0Vi1FRkZkdzVLeUJYLTR1QUlEaHk0?oc=5",
+      "published_at": "2026-12-31T10:57:00-05:00",
       "region": null,
       "category": "noticia",
-      "source": "MDZ Online",
+      "source": "Agencia Andina",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -281,18 +329,6 @@
       "summary": ""
     },
     {
-      "id": "b892b4da9ad45f59527f",
-      "title": "Declaran en emergencia 17 distritos del sur por daños de lluvias - Evidencia.pe",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFlsc3RKQ0lRUGlBaEN1d0FJeDNqSnNRaXZZdkhfMjZTNF83ckxKYjQ3VXJFSDNvWlUwUWI0enFKUmNGZVRfZkxMNUc3UGRWUDFKSThQejBTalE5SEpNWjNPdGpNTndINzhSRXRYT0wxdVowOEdqUElTT0VTTmo4LWNTTGE3WkY1bFZVeHllU2NGMVdEVzQ1SW90a1Z6b3Bzaktz0gGoAUFVX3lxTE5nM3JibUFydjlGX1FacXMxajNtOGR0aGhmaDZaem5uNlFXd2hUTGEwdnJwOTJlZngzNzRVbXRSRnBnMEE3WnhlUkdFRXFKakxxcHRFdnlTakxicTBJaUQxVnNTcFlNXzF2d2pBZUtZMkt1Nzlnb1VXZ2R4Z0hORkVaREEtLXluZThXZWhxaGJRTzlIUDBsZGExXzBEdmNBTkVHMmZoMEF5TA?oc=5",
-      "published_at": "2026-12-31T10:29:57-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Evidencia.pe",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "7393621a526113b8a629",
       "title": "Lambayeque: cifra de muertes por dengue llega a 183 y hospitales siguen bajo presión - Diario Correo",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdV93eEtWVm9WbjE1Rk52d1BnQXd6U1d2RlFlc1pocENaWXhycW90cUgwQU5qa1ZWbGc2dHA3RlFXaC1yQndDZFpSTUZxWm1WczhHWnJ2R1dHbm5lRHNZbXVVNHpZa2hFN1l0dlZEOUtzMVJFVmw2aVp6VEFZTkI2OHVDSV9fanZRa1drNkZ1Q1dSWGR1bUJOYk50TXVVY2dqS0VmUTNOWHYzUXhLd0pfVFI4ZHJSemh3Q2VpbEpWaUJfZFRKdm0tVFU5UGRsdndS0gHkAUFVX3lxTE9GTlNHUlFDaHZIVWp3Sld6SF9ScDIwVFo5VlNqMmxFVDh0MHlhWFptTkJOZFFUdEFEUmszNzBuVndvZmJkdkhKTFBVOUg4VkJfU3BUQ3d1VElMdElDVTlsR1o0a2k4ZjlIRlhvMkg3SjRleHppMnUtWlJtb2d2azZPT28tN01wQlpEZXBYVTJSaU5CR2JlQU1QRC1vTTg1Q3RmdjBjOUx3MHMwSkhzQlhEUEZjNElrS2t4WXRvaEVyY2szenA5MXctSzhkR2JuWnV1eVNlYWZHbVdVTUxRM3RRRnRRWA?oc=5",
@@ -300,18 +336,6 @@
       "region": "Lambayeque",
       "category": "noticia",
       "source": "Diario Correo",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "a2d973b8f0f72be670cf",
-      "title": "Cajamarca: Camioneta cae a precipicio y causa dos fallecimientos - Gaceta Perú TV",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXy0wZkpRY01YVDM3VG5LUnhrLVpJX3ZiZDNOalI3ZWJrTUphZFQ1SjBiRzZ6TkVEM0x3WjhJLW9vWnZLOVduaDY4TVU4czF2RWY4Y2NGQlhzQlJrSkIyVm11WFN1N2o0dnVEbXZ1MHFZdTNpOGMxMnE3WkhIV1BuZzdKTFB3VHNTTE52NFJVNVRmWjNSMG1IM2d0MTBoOEZXMFE?oc=5",
-      "published_at": "2026-12-31T10:25:20-05:00",
-      "region": "Cajamarca",
-      "category": "noticia",
-      "source": "Gaceta Perú TV",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -365,46 +389,10 @@
       "summary": ""
     },
     {
-      "id": "b92ed1df8b40136731fd",
-      "title": "Guía de hospitales en La Plata: a qué guardia acudir según cada urgencia médica - Infocielo",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1c0TVlhbHFRMFVaUFRiME9HRkdfYzZjOVJmMFVXaFZFdzNhS3Y2Yk1rdEtnTFJoOGRCMXhtSV9mMUxOV0tpeXluVC1XWTJ6MWV1QmxxU3pjTktNbUtRLS1ZTzVINi1HLWhuMV9tYi1ta1NRZnBsRTlRUm9NZDRrT1lJMWZZT0Y1blBmSGlLS0RWc3A3MUdodGJiTzU4NGxtc0ludXBPQ09oRmxqZGxSWng5bw?oc=5",
-      "published_at": "2026-12-31T09:56:50-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Infocielo",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "bd63d72f8d597080ef3b",
-      "title": "Junín volvió a alcanzar el 100% en transparencia fiscal - Diario Democracia",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUThtc3ZSamdlMEF4S2d0ZVdKeUJhS1dTdDlucWhnUjB6aW9ZSGgxajJNNzB6ZFFkR2NoaWhQZDk4SDZNdGlwMVVHUVpFY0JGa3A5N29Mb0txUG1VVXhlUFRXNlVKa0xBWWxueGo0Zl9NUTlvaXF5b2MtQ29yNkdkMlgtZ2VkdTJXQ2ptcEV5OU03bU9IMHNSV2RkNFlzZm1YRTFGcnBDTQ?oc=5",
-      "published_at": "2026-12-31T09:52:12-05:00",
-      "region": "Junín",
-      "category": "noticia",
-      "source": "Diario Democracia",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "cd155213d2ba98171f77",
-      "title": "Lluvias en Piura: activación de quebrada río Seco provoca daños y deja personas desaparecidas - El Comercio Perú",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNTNIRlRlOVpoa3pSX1l1NF9NUnlzRUk4cVBPT1ZKY2d2TmlONUx4V2p0S28tb1kybDh0VmZBTWd3bmRHQkp4LUxHaWs4VnBTNWprYjZIOENzSk03Nk9PS3hPZFkxcG8zZEI4cUM2VGozb3BOVm41LXd1ekhnN0EwajB1UWxTbXNCc2RpTndXclpGVmZrR0RTZlA4aUI5OUZLelJRaDlNSzB0ZV8yMFNEamlySkNGdVVOUTdKSjM1VjVlc2VaNFZkTDVNNzZkQlQ1QnplNS1ieE1aSzZkSjRrLTJubWI0U2RCcFhvUlI0Y1LSAYQCQVVfeXFMUFNRblFTVVEwV1NaQ3NPbE04YkI4Z18zUGpnaW80RGxRMmh0Q18tbjJ0ZXprckZYZk5GZ3VFemtVSmxJTzI1emZFekZET2lVTHYwZThQVktGRXNYR25sTEp1OFNZSTlsX0JLbHR5MmVTeWJickZNb29UNS1PRGMyeFZTX2pwQUVoRW1EYzJwMU9Oc3puVEItdTVFYmtuMGU1Ylp4T3lLdzMzRXlsa3ZWZ1hoRlFab0YyRjA5UEFyTzNhb05TUmdOM1dDcDNYckhpZldBYXcwcHRrd3pjOFRXaHE3ZUpkMXFielF3NVhaaVl6TjZRaXEwSk9pRzFpRVFIc2d0bDM?oc=5",
-      "published_at": "2026-12-31T09:38:44-05:00",
-      "region": "Piura",
-      "category": "noticia",
-      "source": "El Comercio Perú",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "ceef4cc5b69d141771b0",
       "title": "Hospital Regional del Cusco deja camillas a la intemperie y enfrenta posible reducción de camas UCI - Evidencia.pe",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaHpFZWxGU2M2dThFbDNvazZhWjVlUzY3cXMtb1E1Tkc5U29JcGJIYnQzVkhraTJiOXRJT1hvNmVmMHB4UkdFa2tjSlQ4LWZFNlltRDdnVExCVjBtTWNiSE1tNzNlcHJIeXhwMTBKZmdEWG5CcXYwM3pGQU9ZY3lQZGFyY2RkZXhjYlBNUEYzejN2YWhwT0pOX1FtclBFWVo3ei16eWlQNHIxeWJY0gGyAUFVX3lxTE1Ld09JZjUwZHp5ZG5NVTF5bmZ5ZkpkRjN0bDg3VFl0TmtMckE3UEtMQUZtcS1TVXQ5ZjZnY3FocWtZa0k3RWlLdTZXU3c2Y3k3UzJFNXExU1hkTkZra3BnZU0xdlV5bHJLQ2UzLWpSckstWHo0SmtOeTlHZFNrTEZnd0Q5OHhTaHpyVDAtQ1RZRUhYZG9GSmlRaGlXaWxXT3FDRlNRRHpFRnpLSUF0dDBoWmc?oc=5",
-      "published_at": "2026-12-31T09:35:57-05:00",
+      "published_at": "2026-12-31T09:41:51-05:00",
       "region": "Cusco",
       "category": "noticia",
       "source": "Evidencia.pe",
@@ -420,18 +408,6 @@
       "region": null,
       "category": "noticia",
       "source": "Diario Correo",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "6d42b36333e8dd095fbf",
-      "title": "“Se agotan los susceptibles”: César Munayco dijo que casos de dengue podrían empezar a descender a partir de enero - RPP Noticias",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV0UzZEZiaU1UeU96cTFLcGZXbTVNUUFOLWtRWV9sTVFtVEIwdGttLWpfR0R4bkt0UVdtQWRjNFNuLWhFV1pOMkJrTkVrdzJ3MXRiV3hjU2tXdVlSZ1BsdjUzQzdTZ1FWeGhxVFA3Zk5PQUJGRVQ2NlRCT25XcmNabWZhelhWX1B6TGRPUHpCVWxNc0pSQlZCNXFKeVEyeXEtbFhidENvZDFyZnl2QjNfWV8zdUxGcWhYV012RVNXTzM4OG9zc0pYM3A3dw?oc=5",
-      "published_at": "2026-12-31T09:24:47-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "RPP Noticias",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -533,18 +509,6 @@
       "summary": ""
     },
     {
-      "id": "f9164589fbf61d448437",
-      "title": "Conocé los días y horarios de los nuevos espacios de atención médica en Florentino Ameghino - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSajdDQmxoTDZjMXRnNUg0N3VKbnB3THZFSDVQNVhIUDgyUTlwekViRnZVeXkyMnVBTFZn?oc=5",
-      "published_at": "2026-12-31T08:04:22-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Howl.Link",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
       "id": "9d3159250d28517e63b9",
       "title": "El Búho.pe. . AL VUELO | Casos de dengue sin freno, pacientes son atendidos en el suelo y hasta autoridades electas son hospitalizadas con cuadros severos\n#noticiasperu #ultimasnoticias #peru🇵🇪 #fyp #loultimo #peru #NoticiasHoy #Noticiashoyperu #loultimonoticiasperu #piura #lluvias #fenomenodelniño #afectadoslluvias #lluviastorrenciales #lluviashoy #huaico #emergencia #dengue - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRE8wbE1KZGVUQkVDdW1tbHhXWU9ZZWU0V2FBYUpxTUs0eU9KaUx2UFlocmhLODRodi1WcVJPbFBVeGtUR0UzcGk5MkZldFF1RWZNTS1YaWNxLUZUei12NmdhTlltanZlQ0FqcjZrSU1TZEhZQ2lUSVBRWHRoS1Y0eTJDMlNvS3I2Qk9SQW5Ta05PcEVRUkRuLVFDeFBTeUVJaERxNXR4cHFLVWxSelVhckVvakNud0Rmczgwd0dTNmI2aE42NV9yMFVmelFYSWloMFpYSUpvTQ?oc=5",
@@ -581,6 +545,18 @@
       "summary": ""
     },
     {
+      "id": "005a82e24dd8754a06a5",
+      "title": "Ministro de Salud se compromete a volver a San Martín en enero para trabajar con las nuevas autoridades - Diario Voces",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSThwREd4V05JLVAxaGtPOVJsU19iOGdNMVcwQ3pYaUY0YXpSeDVxRmdhQi14a21COFpGSFE3YkNsdjFHdmlKTGUzd2dlcTNGSEVBSDF5QzdheGdkSXFyRW0xcEFhZXpETkFxcWRKSUZNZDkyeVg4VEhsVVF6bDV2OXQtRnBuaWVxdFlnRThORUpXYzdWWU5uUGk0cnBseXUtZi1pUTMwUThLZ0JTMm9WWmhNTEIwNllGNW50dGlSVko4QXJLQkw1V3pIVQ?oc=5",
+      "published_at": "2026-12-31T07:13:37-05:00",
+      "region": "San Martín",
+      "category": "noticia",
+      "source": "Diario Voces",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "46298f322ba7da5d776c",
       "title": "Pasco: desborde del río Pichis inunda varias comunidades nativas de Puerto Bermúdez - Agencia Andina",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbGtCT0JrOEo0MmdEUUtpWVNmNU0zTXdxbk9IQlF6U2Vsbkx5dTJ1YUZUUnpOX3NBRTZ2UC1OY3VtTGJMR3RsUXB2RS1sUE1JdHNYUGh3SlVPRXlnYkZNYmFYTVBjT283dXJtSFFFTDVYQmpiaEtTTzZFOHhPemVUSlllY2dJTEN6WDdkckpOYWJETmdubHJCSGVZSHBCd1I2T2RBNUZvZ0ozNHFsNUJuSDduOW1fdzRCaGV0NHMtdTIzSjJ0?oc=5",
@@ -600,6 +576,18 @@
       "region": null,
       "category": "noticia",
       "source": "Punto Capital Noticias",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "8e37e7e6bf9aa04078cc",
+      "title": "Proyectan construir hospital de Carhuaz con inversión de S/ 246.7 millones - Diario de Chimbote",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX00zV2ROb0dWb3FTTVFJZ3ZURTc1WXMyS2ZKUFlBTUxDMlNraktpSnUtY1hNWGtndUszX3h6N1h5R0ZHOEh4RkhQbm1BbWR6UXRuOGVoVldlT2dmWUJ3aklVSGRfSUg0UEpZcmJ6YnU1ZFVvMDhpVEVYNDRTT2ZqYVNjbjI2a0VkVnByTE1rWk1CaWkzTzR3SzBUeGFPYldNMUpqOVJSYVFYWTZIUHZ1dXVsSW4?oc=5",
+      "published_at": "2026-12-31T05:11:17-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Diario de Chimbote",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -629,6 +617,18 @@
       "summary": ""
     },
     {
+      "id": "0c8f756a6a64f1446962",
+      "title": "Cuatro heridos deja feroz balacera en el Callao:... - Panamericana TV",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX28wLWFNa0FNbnpOcHFGdUFZQ2U5UnBBMXdVNGt6ejFrdGtCeTlHamV3UHJvWlV1VUU0VGM4YmN0VnJuanAzOURQUEZBQkRnT0VWMjFvSTFtSWJUQ2N2Zi1Nc1NKbDBVNGl3c3l6OGJPNXJJTlN1Sm5hZnduanJXUmdvT2EzU0x2aFJCWGp4SWNlZ0ZNX0R1d0ROTXlIV3pLb0c4Ujl4QlBzMXZ6VFNZMW1raEzSAboBQVVfeXFMUDRTMGNXWjBZanhKTUljdmRJS3ZYWUpiU3p3WTAyb1hTNFlxbmI4ZmpFWmRyUGVPdGpDRjZTaW9ud1JsY0E1WWcyQW9GcXRQcjkzUkpOdEdlRzhsYU9UVF9OVHBteFBmTk5KODIwQ1hIVjM4WDVTLTNNd2owX1Z3QXVvRENXRF95RkJNc1hqTWViUzZvU3JOcVdHWk43TjREMVFWQmFQTFEyNElieXM1MF8zNXkyYzBDc3p3?oc=5",
+      "published_at": "2026-12-31T03:51:29-05:00",
+      "region": "Callao",
+      "category": "noticia",
+      "source": "Panamericana TV",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
       "id": "d5a775aebf9e32728860",
       "title": "Anciano ingresa grave a hospital y encuentran dinero y arma entre sus pertenencias - Revelación.pe",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU1BkYWRmVU5sR3IxekY5R040Sk15Mi1vZGJfUmEwZlQ0b2dlWUtCV1NOR2xLUjV6b3BnU1phMk4xUXdqV1N1OG9VbEk5eUtPLUJXZ1h2TVlHUDJsRERjWUlocFlFZDlfVDVmZFZrZm9tV1Qwb3VtLXNYR1BIQkJxeDNPY1R6eE8wTEw1ZXhWV01pTUwxQ2Q1OXhPWUhvQmw3ck92OHJKMEtTb1RLdjFVRjJqWFhtU0hMR1pZSTdKNlo2enVOb1lDMjdkQVJka0Q5dVRJN090V0ZxQQ?oc=5",
@@ -636,18 +636,6 @@
       "region": null,
       "category": "noticia",
       "source": "Revelación.pe",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "6c6c068deb9aa51f3bac",
-      "title": "Diez historias de vida que dejó el 2026 en Junín y la Región - Diario Democracia",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdG11X1BibTVlTk5nZXV3dU9yMWtpMnhRdnNfNTg4TzJER1BpeUEtcXFFY2tKUloyM2F4MnpPOEJjTGhXR0pYTWZtWC1SeDhmNkdnOEZJTHF3dHlQOVJ5WWZDRU5DMldERVU0M002bTBXajd1ZVpwaDJ4UXBoS29NUHBsMEdfMHVZSnlYNUVEVUlZVUdmcE9YNkppdVZPZ2VpNG9NaTFpSC0?oc=5",
-      "published_at": "2026-12-31T01:10:06-05:00",
-      "region": "Junín",
-      "category": "noticia",
-      "source": "Diario Democracia",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -665,11 +653,11 @@
       "summary": ""
     },
     {
-      "id": "75c9a10372329e1be0cc",
-      "title": "Piura: al menos 100 familias del asentamiento humano 4 de Octubre piden cisternas tras inundación por lluvias - RPP Noticias",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd0pZc0c0T2FySkx4WFljZkJORUhjWFE5Q1FYWDZRUFNmUXRkQmhIemhGMENLQWRfaU1FaFdNUVg3MmY4RXQxUmNDZXlGV3J6MzFNZ3N3SVJ5V1dhVzhaR0lURkJMOGhLdlo1c1o5V0c3YXVMNHE4TEpfYzdzbmJfMmdOdjRpdVRJUnJIbHJndi15TTFjUklYYS01OG5JRnpuLTVMLVduVUlGRTJMbHYtU251XzZFRmh2eVBvcFVOT0pEV3ZESTdMM3NJVV9aTlVsY2c5Qy13OWpCTmI4NjNzb09ibHI?oc=5",
-      "published_at": "2026-12-31T00:54:21-05:00",
-      "region": "Piura",
+      "id": "0ba61873bd6c1ff409d3",
+      "title": "Un bus fue arrastrado tras activación de quebrada y un pasajero desapareció tras lanzarse por la ventana en Áncash - RPP Noticias",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSDE3N0ZYSE9HZ3ZyVm1RbHdId0tiZUFjNTI4YTJ4dGsxTGwzcDE4Uy14MGlXTkRzNTFyU2xPbEktak5fSFlrczUyZzNCSUFBVlZJeWpET1ZiR0MwbmVIdjV6bVZKVXRyZk9pSndsRXdFYXo3b2pHLXY3SXZKaUxKbWRGRnY3OW12bll2VWlqZVBXS1ptSFhHbkhCMWxHaWZsZDQ0OGVMdUY?oc=5",
+      "published_at": "2026-12-31T00:53:52-05:00",
+      "region": "Áncash",
       "category": "noticia",
       "source": "RPP Noticias",
       "origin": "Google News RSS; fuente original sin verificar",
@@ -696,18 +684,6 @@
       "region": "Tacna",
       "category": "noticia",
       "source": "Revelación.pe",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "ce260bb366b8fc2f118f",
-      "title": "Aumentan a 358 los fallecidos por dengue en Perú y los contagios se aproximan a los 200,000 - Gestión",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1dUeFpycHYyR1QtVHYxeDBsTVRsRUJOUVlOajR3bDBkYzVLSFNoSFFtQVJjRXhfM2dBT0daWV83QjBxdU41ZXppY2JLMGEzRnhoTUZkMDU3SnZKMGpfNlY1SENsdFN0NS01T1NjNEM3SHg2MjFkN3VNamFKS3dmaGlyVzkzVXJOM05vYzRfdTU2VktuYU13bTZydm5ZOHRZVTUtQ1VtQVRZVTBsZV84SENaZnlTMEpENjZLNkM0bkU?oc=5",
-      "published_at": "2026-12-31T00:30:00-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Gestión",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""

@@ -1,14 +1,63 @@
 {
   "date": "2026-12-31",
-  "checked_at": "2026-12-31T19:52:50.067657+00:00",
-  "status": "success",
+  "checked_at": "2027-01-01T00:33:31.977822+00:00",
+  "status": "partial",
   "coverage": "unverified_rss_discovery",
-  "sources_checked": 27,
+  "sources_checked": 24,
   "sources_total": 27,
-  "errors": [],
-  "candidate_count": 60,
+  "errors": [
+    {
+      "feed": "Nacional",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28salud+OR+hospital+OR+dengue+OR+epidemiologia%29+Peru+when%3A1d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    },
+    {
+      "feed": "Cajamarca",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Cajamarca%22+salud+OR+%22Cajamarca%22+dengue+OR+%22Cajamarca%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    },
+    {
+      "feed": "Junín",
+      "message": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Jun%C3%ADn%22+salud+OR+%22Jun%C3%ADn%22+dengue+OR+%22Jun%C3%ADn%22+hospital%29+when%3A2d&hl=es-419&gl=PE&ceid=PE%3Aes-419"
+    }
+  ],
+  "candidate_count": 58,
   "review_status": "automatically_filtered_unverified",
   "items": [
+    {
+      "id": "c00e972e77c7b85a17ca",
+      "title": "Dengue en Lambayeque: 192 muertos en 2026, entre ellos 20 menores de edad - Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOURSQVdKTHJvQUtHVGhRNTNWYTYwMDVkSU83UWh3eEMxTTFfQWRsdk9rOTNQREhzWXdsazFaNGJya0pZSVhDVGlBNnplMnNaZ005cWJjaFdTV3JjQ1haeTVKSU8yTWFwanU5cGxZVUJEVVI4UHNmU2JZNEt1NVNNR2VtdmU0dm1qWmV3WGczMUxEVndXNnZoUVhxa1VtbTdUaHdRN1p6ZFF1WVRCeVI2ZUZyTDVHUFNkS1UtZlR5QS3SAdQBQVVfeXFMT3ppREQxOHU1SDJDemRySFZzVDJLQ1FyY1V2ZmVZVEllZW5tMmhyWkR0YWtQZVVoRTc0X2ZacFpQR0Ezd2tRSFZicTZiZ0dLN09sYlZFV2hZVTJWRjBuVkVRdzJudUU4MGROeUJXcWdXS255Q2dwVkh1QV9YV0dvRmtvMzc0R0ZVbEhkRjRBQWV0VERxZDhDNmE5bEpzV1ZtbllldlhqN1R4N2RRMExSVUp3Y1ZQNWUwNl9LWXpld2dBTWo0NDUzclBSdTNsc0ZMb3pmakQ?oc=5",
+      "published_at": "2026-12-31T19:04:16-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "Diario Correo",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "5d10e1b1594faf098ed6",
+      "title": "Perú: aumentan 35% los casos de dengue entre médicos en diciembre, crece presión sobre hospitales - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNODB4OGtab05XVmhBY3BqREpXd1hCRjBDazNFeEVRSkF4MWZSTGhEa3lUX2dRbVJtVlJIdktnZm5jbzZGSnBmMk03aXFsSDZ0NURHUmgxVWpueHdKc1U2bDZ0M05MdXEtS3JfOTJhaWp3cW9vSnlwSFAzNmFXa3VpQlVVdXRseGNzeDRNNWdBQmwyNXJyMDFtdzRQVDdERnZMNDFHaVliSGFHd0tZaVdtRGlzU3JhSXFCYW1XbFh2MVNBUTZVaEl4TVZsLXhadDNkM0E3S0hXMmplM3BHQ2Q4cFkzTkpFeVVINGVlUFoyc3UwQQ?oc=5",
+      "published_at": "2026-12-31T18:15:05-05:00",
+      "region": null,
+      "category": "noticia",
+      "source": "Los Angeles Times",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
+    {
+      "id": "a5c1d927e6b599ae10d7",
+      "title": "Tragedia en Lambayeque: Se casó y un mes después falleció por dengue - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW5zWkJQY2Z5U1FUU0ZiZUtkdGxpbmdJMHZwT0pINVhFVU1ldGxQMmFBMWZfWTduN1FzdjFIcF9aanNNVjR3SXdpSTFhdmFOdmtBazdoMHF1Qk9WNVhGd3M0c0o5T0tnSVQtb3Z5ZWV6RnMwcldEV3o0ei1QYUhmbWJzNWpyM1lWeFJONklpSm50SXBJM29iUEE3UFpQMVdhUG5NRl8yTlR5dWF00gHHAUFVX3lxTE1EODVrVE1MVWRjd2tlLVN3SU5LUDZPZEJkUDVpc0R2OGNZd253cXhhVW1BcVBrYVhyN1dFa1JrOF9yMTZSeHF4VGlDWDdSWXdXaVVvcG02NVp4Z3RzUHd2ay03NUJMZE0weHotWHgyVVI0QUNQdjByT0Y2Z0M4T2RFMXFuYkRkeC11VXBjdnRuZEhPTndKQVRfODhkdUV5NDJSSmxyR1JUOVFRRFR6aXNzTXFCZWNUNFpFNERGcDZCMzd4MTBlOGc?oc=5",
+      "published_at": "2026-12-31T16:06:00-05:00",
+      "region": "Lambayeque",
+      "category": "noticia",
+      "source": "Infobae",
+      "origin": "Google News RSS; fuente original sin verificar",
+      "review_status": "unreviewed",
+      "summary": ""
+    },
     {
       "id": "9ace2304c831a01ebd91",
       "title": "Dengue en Perú dejó más de 400 fallecidos y encendió las alarmas sanitarias en 2026 - Infobae",
@@ -41,30 +90,6 @@
       "region": null,
       "category": "noticia",
       "source": "Infobae",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "59822155ad2c5c647073",
-      "title": "Crónicas de salud: El fango que nadie fiscaliza y la leptospirosis - El Peruano",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN0EwMmhRMmwwNmJCVHZLQS1HSDM2alQ3Mk9sWEpJZThxT3hXQ1dmR1M0aF9QQ1cxSzJHNWtVYWR1SkpWYVZ0a1NmOVBGcERscjFHWExLVWVTTkFNb2tjR2dkR3lTX0VIVlhsWUVEWWtJbV8yekZoNEQteUlfaDZCb1VwaWRRMGxYRXo1QVhHaWlvemlsYWZNX3VLSGM5aHdJRmxR?oc=5",
-      "published_at": "2026-12-31T12:46:00-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "El Peruano",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "1908180606177aa86fa7",
-      "title": "Vacunación contra el dengue: padres de familia esperan bajo el intenso sol durante última jornada del año en Miraflores | FOTOS - El Comercio Perú",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQaURuUnFwb3g0TUtuSjF5Q2E2QVFIUy1UeE5kZFdMd0p1Q3ZYakpZRjBuQlZTd0RtMjZaUVdlcENxTVhaX2U0eEpubURUb0t4d0tuZ0k5UWpFSkJLQktmeGZiOXVCaWJRR0ZYTUpoeFlKVXVKMEFraDBiQXpZY1NDTjdFLUh0TGtqdEliTVc2clc1REJCWnZnZlFvZjNuSUpOa3NFTVF2dVltSFFPYktZRkx1RmR5ZnlhTGtzQnFaR2tMc1lTYWxsVl9fLWVmSVhNRXRTb3EzZlFCVjZraEczZTRQYkZaekJaSUR1UXUzQ01zdVNQZkM4YU45eHpMREJyaURhUTRMb3JSLUM5cmpTVzdldWdOOVRWcktpUmFR0gGyAkFVX3lxTFBQLVh2dlNMdWdJVndfQ0pSX3ktbUxGdDJvOG1BQlJiZkV6cWl5M05mbGJSMmlrbXE2M2YzWHVoRlcwemxqZTdsaHVNdDR6bThDdTBpNlBOdjRBLWNXMG9pWTByMTZiNk83T3AtV00xWkdwZU54Y001NWZkdXIyOXQzeFpYQlc1SGdXWkF3YXlJVXlWS29yaFIxV3JLM293RmVlcG9WX1JITjdlTkNVemY2ZnBWUjYyamRuQ00yR21nY0VlNlNMN1NIeURrTnRfenVuNk9zcFBWRTNuNVh5dkVKYUlHTW4xSmg3a1paM3hnWE9VUnN6eUZRREo5OFN2OTB5VlM3d0xZSHpHOVptb0t4Q2VqU05GOV9NaU1CVm16d19PZFEtU0FuRlUyN21ScU5odw?oc=5",
-      "published_at": "2026-12-31T12:21:17-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "El Comercio Perú",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -133,7 +158,7 @@
       "id": "ceef4cc5b69d141771b0",
       "title": "Hospital Regional del Cusco deja camillas a la intemperie y enfrenta posible reducción de camas UCI - Evidencia.pe",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaHpFZWxGU2M2dThFbDNvazZhWjVlUzY3cXMtb1E1Tkc5U29JcGJIYnQzVkhraTJiOXRJT1hvNmVmMHB4UkdFa2tjSlQ4LWZFNlltRDdnVExCVjBtTWNiSE1tNzNlcHJIeXhwMTBKZmdEWG5CcXYwM3pGQU9ZY3lQZGFyY2RkZXhjYlBNUEYzejN2YWhwT0pOX1FtclBFWVo3ei16eWlQNHIxeWJY0gGyAUFVX3lxTE1Ld09JZjUwZHp5ZG5NVTF5bmZ5ZkpkRjN0bDg3VFl0TmtMckE3UEtMQUZtcS1TVXQ5ZjZnY3FocWtZa0k3RWlLdTZXU3c2Y3k3UzJFNXExU1hkTkZra3BnZU0xdlV5bHJLQ2UzLWpSckstWHo0SmtOeTlHZFNrTEZnd0Q5OHhTaHpyVDAtQ1RZRUhYZG9GSmlRaGlXaWxXT3FDRlNRRHpFRnpLSUF0dDBoWmc?oc=5",
-      "published_at": "2026-12-31T09:35:57-05:00",
+      "published_at": "2026-12-31T09:41:51-05:00",
       "region": "Cusco",
       "category": "noticia",
       "source": "Evidencia.pe",
@@ -149,18 +174,6 @@
       "region": null,
       "category": "noticia",
       "source": "Diario Correo",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "6d42b36333e8dd095fbf",
-      "title": "“Se agotan los susceptibles”: César Munayco dijo que casos de dengue podrían empezar a descender a partir de enero - RPP Noticias",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV0UzZEZiaU1UeU96cTFLcGZXbTVNUUFOLWtRWV9sTVFtVEIwdGttLWpfR0R4bkt0UVdtQWRjNFNuLWhFV1pOMkJrTkVrdzJ3MXRiV3hjU2tXdVlSZ1BsdjUzQzdTZ1FWeGhxVFA3Zk5PQUJGRVQ2NlRCT25XcmNabWZhelhWX1B6TGRPUHpCVWxNc0pSQlZCNXFKeVEyeXEtbFhidENvZDFyZnl2QjNfWV8zdUxGcWhYV012RVNXTzM4OG9zc0pYM3A3dw?oc=5",
-      "published_at": "2026-12-31T09:24:47-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "RPP Noticias",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
@@ -233,18 +246,6 @@
       "region": "Ica",
       "category": "noticia",
       "source": "Diario Correo",
-      "origin": "Google News RSS; fuente original sin verificar",
-      "review_status": "unreviewed",
-      "summary": ""
-    },
-    {
-      "id": "ce260bb366b8fc2f118f",
-      "title": "Aumentan a 358 los fallecidos por dengue en Perú y los contagios se aproximan a los 200,000 - Gestión",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1dUeFpycHYyR1QtVHYxeDBsTVRsRUJOUVlOajR3bDBkYzVLSFNoSFFtQVJjRXhfM2dBT0daWV83QjBxdU41ZXppY2JLMGEzRnhoTUZkMDU3SnZKMGpfNlY1SENsdFN0NS01T1NjNEM3SHg2MjFkN3VNamFKS3dmaGlyVzkzVXJOM05vYzRfdTU2VktuYU13bTZydm5ZOHRZVTUtQ1VtQVRZVTBsZV84SENaZnlTMEpENjZLNkM0bkU?oc=5",
-      "published_at": "2026-12-31T00:30:00-05:00",
-      "region": null,
-      "category": "noticia",
-      "source": "Gestión",
       "origin": "Google News RSS; fuente original sin verificar",
       "review_status": "unreviewed",
       "summary": ""
